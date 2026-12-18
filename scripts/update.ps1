@@ -84,9 +84,9 @@ try {
     foreach ($c in $commits) { foreach ($p in $trees[$c].Keys) { if ($p -notmatch $Protected) { [void]$all.Add($p); [void]$known.Add("$($trees[$c][$p]) $p") } } }
     $have = @($all | Where-Object { [IO.File]::Exists((Join-Path $Root $_)) }); $local = New-Object 'Collections.Generic.Dictionary[string,string]' ([StringComparer]::Ordinal)
     if ($have.Count) { $hs = (Invoke-Git "$gitArg --work-tree=`"$Root`" hash-object --no-filters --stdin-paths" (($have -join "`n") + "`n")).Split("`n"); for ($k = 0; $k -lt $have.Count; $k++) { $local[$have[$k]] = $hs[$k].Trim() } }
-    # установленная версия: записанная при прошлом обновлении либо самая похожая
+    # установленная версия: записанная при прошлом обновлении либо самая похожая (без скриптов: их могли скопировать отдельно; при равенстве старшая)
     $base = if ([IO.File]::Exists($Stamp)) { (Read-TextFile $Stamp).Trim() } else { '' }
-    if (-not $trees.ContainsKey($base)) { $best = -1; foreach ($c in $commits) { $n = 0; foreach ($p in $have) { if ((Pick $trees[$c] $p) -eq $local[$p]) { $n++ } }; if ($n -gt $best) { $best = $n; $base = $c } } }
+    if (-not $trees.ContainsKey($base)) { $best = -1; foreach ($c in $commits) { $n = 0; foreach ($p in $have) { if ($p -notmatch $Code -and (Pick $trees[$c] $p) -eq $local[$p]) { $n++ } }; if ($n -ge $best) { $best = $n; $base = $c } } }
     $treeBase = $trees[$base]
 
     $put = @(); $merge = @(); $del = @(); $keep = @()
