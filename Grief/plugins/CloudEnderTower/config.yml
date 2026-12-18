@@ -1,0 +1,66 @@
+world-name: "world_the_end"
+
+generation:
+  enabled: true
+  radius: 3000
+  spawn-exclusion-radius: 1200
+  auto-place-on-world-load: true
+  auto-place-start-delay-ticks: 80
+  auto-placements-per-tick: 2
+
+  towers:
+    ender_tower_1:
+      enabled: true
+      schematic: "plugins/CloudEnderTower/ender_tower_1.schem"
+      mode: "ISLAND"
+      limit: 20
+      target-candidate-multiplier: 20
+      cell-size: 750
+      chance: 0.45
+      paste-air: false
+      y-offset: 0
+      min-land-y: 45
+      max-land-y: 95
+      support-radius: 12
+      support-step: 4
+      min-support-points: 18
+      max-height-delta: 7
+      random-rotation: true
+    ender_tower_2:
+      enabled: true
+      schematic: "plugins/CloudEnderTower/ender_tower_2.schem"
+      mode: "VOID"
+      limit: 20
+      target-candidate-multiplier: 8
+      cell-size: 900
+      chance: 0.32
+      paste-air: false
+      min-y: 65
+      max-y: 100
+      void-radius: 28
+      random-rotation: true
+
+menus:
+  loot-editor:
+    title: "Награды башни: %type%"
+    size: 54
+
+messages:
+  no-perm: "&dБашни Энда &7» &fНедостаточно прав"
+  only-player: "&dБашни Энда &7» &cКоманда доступна только от лица игрока"
+  admin-usage: "&d&lБашни Энда:"
+  help-list: "&f/cloudendertower list"
+  help-tp: "&f/cloudendertower tp <номер>"
+  help-edit: "&f/cloudendertower edit <тип>"
+  help-reload: "&f/cloudendertower reload"
+  config-reloaded: "&dБашни Энда &7» &fКонфиг перезагружен"
+  config-reload-failed: "&dБашни Энда &7» &cНе удалось перезагрузить плагин, проверьте консоль"
+  edit-usage: "&dБашни Энда &7» &f/cloudendertower edit <тип>"
+  edit-type-not-found: "&dБашни Энда &7» &cТип башни не найден: &f%type%"
+  edit-opened: "&dБашни Энда &7» &fРедактор наград открыт: &d%type%"
+  edit-saved: "&dБашни Энда &7» &fНаграды башни &d%type% &fсохранены"
+  tower-not-found: "&dБашни Энда &7» &cБашня не найдена"
+  tower-teleport: "&dБашни Энда &7» &fТелепортация к башне &d%number%"
+  tower-list-header: "&dБашни Энда &7» &fАктивных башен: &d%count%"
+  tower-list-empty: "&dБашни Энда &7» &fАктивных башен нет"
+  tower-list-line: "&dБашни Энда &7» &d%number% &7- &f%type% %world% %x% %y% %z%"

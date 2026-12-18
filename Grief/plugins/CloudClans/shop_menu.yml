@@ -1,0 +1,677 @@
+spawner:
+  cow_egg:
+    name: '&fЯйцо призыва коровы'
+    material: 'COW_SPAWN_EGG'
+    slot: 10
+    price: 549
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &6549 &7коинов'
+      - ''
+    command: 'give %player% cow_spawn_egg 3'
+  chicken_egg:
+    name: '&fЯйцо призыва курицы'
+    material: 'CHICKEN_SPAWN_EGG'
+    slot: 11
+    price: 394
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &6394 &7коинов'
+      - ''
+    command: 'give %player% chicken_spawn_egg 3'
+  slime_egg:
+    name: '&fЯйцо призыва слизня'
+    material: 'SLIME_SPAWN_EGG'
+    slot: 12
+    price: 469
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &6469 &7коинов'
+      - ''
+    command: 'give %player% slime_spawn_egg 3'
+  villager_egg:
+    name: '&fЯйцо призыва крестьянина'
+    material: 'VILLAGER_SPAWN_EGG'
+    slot: 13
+    price: 349
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &6394 &7коинов'
+      - ''
+    command: 'give %player% villager_spawn_egg 3'
+  blaze_egg:
+    name: '&fЯйцо призыва всполоха'
+    material: 'BLAZE_SPAWN_EGG'
+    slot: 19
+    price: 399
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &6399 &7коинов'
+      - ''
+    command: 'give %player% blaze_spawn_egg 3'
+  shulker_egg:
+    name: '&fЯйцо призыва шалкера'
+    material: 'SHULKER_SPAWN_EGG'
+    slot: 20
+    price: 2499
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &62499 &7коинов'
+      - ''
+    command: 'give %player% shulker_spawn_egg 3'
+  sheep_egg:
+    name: '&fЯйцо призыва овцы'
+    material: 'SHEEP_SPAWN_EGG'
+    slot: 21
+    price: 429
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &6429 &7коинов'
+      - ''
+    command: 'give %player% sheep_spawn_egg 3'
+  enderman_egg:
+    name: '&fЯйцо призыва эндермена'
+    material: 'ENDERMAN_SPAWN_EGG'
+    slot: 22
+    price: 549
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &6549 &7коинов'
+      - ''
+    command: 'give %player% enderman_spawn_egg 3'
+  creeper_egg:
+    name: '&fЯйцо призыва крипера'
+    material: 'CREEPER_SPAWN_EGG'
+    slot: 28
+    price: 249
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &6249 &7коинов'
+      - ''
+    command: 'give %player% creeper_spawn_egg 3'
+  magma_cube_egg:
+    name: '&fЯйцо призыва магмового куба'
+    material: 'MAGMA_CUBE_SPAWN_EGG'
+    slot: 29
+    price: 699
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &6699 &7коинов'
+      - ''
+    command: 'give %player% magma_cube_spawn_egg 3'
+  wither_skeleton_egg:
+    name: '&fЯйцо призыва визер-скелета'
+    material: 'WITHER_SKELETON_SPAWN_EGG'
+    slot: 30
+    price: 1899
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &61899 &7коинов'
+      - ''
+    command: 'give %player% wither_skeleton_spawn_egg 3'
+  spawner_1:
+    name: '&fРассадник'
+    material: 'SPAWNER'
+    slot: 15
+    price: 179
+    count: 1
+    lore:
+      - ''
+      - '&fЦена: &6179 &7коинов'
+      - ''
+    command: 'give %player% spawner 1'
+  spawner_3:
+    name: '&fРассадник'
+    material: 'SPAWNER'
+    slot: 16
+    price: 289
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &6289 &7коинов'
+      - ''
+    command: 'give %player% spawner 3'
+  spawner_6:
+    name: '&fРассадник'
+    material: 'SPAWNER'
+    slot: 24
+    price: 499
+    count: 6
+    lore:
+      - ''
+      - '&fЦена: &6499 &7коинов'
+      - ''
+    command: 'give %player% spawner 6'
+  spawner_9:
+    name: '&fРассадник'
+    material: 'SPAWNER'
+    slot: 25
+    price: 679
+    count: 9
+    lore:
+      - ''
+      - '&fЦена: &6679 &7коинов'
+      - ''
+    command: 'give %player% spawner 9'
+  spawner_12:
+    name: '&fРассадник'
+    material: 'SPAWNER'
+    slot: 33
+    price: 849
+    count: 12
+    lore:
+      - ''
+      - '&fЦена: &6849 &7коинов'
+      - ''
+    command: 'give %player% spawner 12'
+  spawner_16:
+    name: '&fРассадник'
+    material: 'SPAWNER'
+    slot: 34
+    price: 1249
+    count: 16
+    lore:
+      - ''
+      - '&fЦена: &61249 &7коинов'
+      - ''
+    command: 'give %player% spawner 16'
+things:
+  crystall_1:
+    name: '&bКристалл Энда'
+    material: 'END_CRYSTAL'
+    slot: 10
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&fЦена: &629 &7коинов'
+      - ''
+    command: 'give %player% end_crystal 1'
+  crystall_3:
+    name: '&bКристалл Энда'
+    material: 'END_CRYSTAL'
+    slot: 19
+    price: 77
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &677 &7коинов'
+      - ''
+    command: 'give %player% end_crystal 3'
+  crystall_6:
+    name: '&bКристалл Энда'
+    material: 'END_CRYSTAL'
+    slot: 28
+    price: 165
+    count: 6
+    lore:
+      - ''
+      - '&fЦена: &6165 &7коинов'
+      - ''
+    command: 'give %player% end_crystal 6'
+  golden_apple_8:
+    name: '&bЗолотое яблоко'
+    material: 'GOLDEN_APPLE'
+    slot: 11
+    price: 69
+    count: 8
+    lore:
+      - ''
+      - '&fЦена: &669 &7коинов'
+      - ''
+    command: 'give %player% golden_apple 8'
+  ghast_tear:
+    name: '&fСлеза гаста'
+    material: 'GHAST_TEAR'
+    slot: 12
+    price: 46
+    count: 3
+    lore:
+      - ''
+      - '&fЦена: &646 &7коинов'
+      - ''
+    command: 'give %player% ghast_tear 3'
+  elytra:
+    name: '&eЭлитры'
+    material: 'ELYTRA'
+    slot: 13
+    price: 399
+    count: 1
+    lore:
+      - ''
+      - '&fЦена: &6339 &7коинов'
+      - ''
+    command: 'give %player% elytra 1'
+  arrow_damage_:
+    name: '&fСтрела вреда'
+    material: 'TIPPED_ARROW'
+    slot: 14
+    price: 69
+    count: 32
+    effect: 'HARM'
+    amplifier: 2
+    duration: 1
+    lore:
+      - '&cМоментальный урон II'
+      - ''
+      - '&fЦена: &669 &7коинов'
+      - ''
+    command: 'give %player% arrowdamagelevelii 32'
+  arrow_health:
+    name: '&fСтрела исцеления'
+    material: 'TIPPED_ARROW'
+    slot: 23
+    price: 99
+    count: 32
+    effect: 'HEAL'
+    amplifier: 2
+    duration: 1
+    lore:
+      - '&9Исцеление II'
+      - ''
+      - '&fЦена: &699 &7коинов'
+      - ''
+    command: 'give %player% arrowhealingii 32'
+  arrow_slowed:
+    name: '&fСтрела замедления'
+    material: 'TIPPED_ARROW'
+    slot: 32
+    price: 139
+    count: 32
+    effect: 'SLOW'
+    amplifier: 2
+    duration: 30
+    lore:
+      - '&cЗамедление (0:30)'
+      - ''
+      - '&fЦена: &6139 &7коинов'
+      - ''
+    command: 'give %player% arrowslow2 32'
+  arrow_slabka:
+    name: '&fСтрела слабости'
+    material: 'TIPPED_ARROW'
+    slot: 41
+    price: 99
+    count: 32
+    effect: 'WEAKNESS'
+    amplifier: 2
+    duration: 30
+    lore:
+      - '&cСлабость (0:30)'
+      - ''
+      - '&fЦена: &699 &7коинов'
+      - ''
+    command: 'give %player% arrowweak2 32'
+  beacon:
+    name: '&bМаяк'
+    material: 'BEACON'
+    slot: 37
+    price: 149
+    count: 1
+    lore:
+      - ''
+      - '&fЦена: &6149 &7коинов'
+      - ''
+    command: 'give %player% beacon 1'
+  apple_16:
+    name: '&fЯблоко'
+    material: 'APPLE'
+    slot: 38
+    price: 29
+    count: 16
+    lore:
+      - ''
+      - '&fЦена: &629 &7коинов'
+      - ''
+    command: 'give %player% apple 16'
+  enchanted_golden_apple:
+    name: '&dЗачарованное золотое яблоко'
+    material: 'ENCHANTED_GOLDEN_APPLE'
+    slot: 20
+    price: 99
+    count: 1
+    lore:
+      - ''
+      - '&fЦена: &699 &7коинов'
+      - ''
+    command: 'give %player% enchanted_golden_apple 1'
+  blaze_rod_32:
+    name: '&fСтержень ифрита'
+    material: 'BLAZE_ROD'
+    slot: 21
+    price: 66
+    count: 32
+    lore:
+      - ''
+      - '&fЦена: &666 &7коинов'
+      - ''
+    command: 'give %player% blaze_rod 32'
+  totem_of_undying:
+    name: '&eТотем бессмертия'
+    material: 'TOTEM_OF_UNDYING'
+    slot: 22
+    price: 65
+    count: 1
+    lore:
+      - ''
+      - '&fЦена: &665 &7коинов'
+      - ''
+    command: 'give %player% totem_of_undying 1'
+  carrot_64:
+    name: '&fМорковь'
+    material: 'CARROT'
+    slot: 29
+    price: 19
+    count: 64
+    lore:
+      - ''
+      - '&fЦена: &619 &7коинов'
+      - ''
+    command: 'give %player% carrot 64'
+  dragon_breath_16:
+    name: '&eДраконье дыханье'
+    material: 'DRAGON_BREATH'
+    slot: 30
+    price: 54
+    count: 16
+    lore:
+      - ''
+      - '&fЦена: &654 &7коинов'
+      - ''
+    command: 'give %player% dragon_breath 16'
+  chorus_fruit_16:
+    name: '&fПлод хоруса'
+    material: 'CHORUS_FRUIT'
+    slot: 31
+    price: 29
+    count: 32
+    lore:
+      - ''
+      - '&fЦена: &632 &7коинов'
+      - ''
+    command: 'give %player% chorus_fruit 32'
+  emerald_block_4:
+    name: '&fИзумрудный блок'
+    material: 'EMERALD_BLOCK'
+    slot: 15
+    price: 57
+    count: 4
+    lore:
+      - ''
+      - '&fЦена: &657 &7коинов'
+      - ''
+    command: 'give %player% emerald_block 4'
+  obsidian_32:
+    name: '&fОбсидиан'
+    material: 'OBSIDIAN'
+    slot: 16
+    price: 69
+    count: 32
+    lore:
+      - ''
+      - '&fЦена: &669 &7коинов'
+      - ''
+    command: 'give %player% obsidian 32'
+  iron_block_16:
+    name: '&fЖелезный блок'
+    material: 'IRON_BLOCK'
+    slot: 24
+    price: 129
+    count: 16
+    lore:
+      - ''
+      - '&fЦена: &6129 &7коинов'
+      - ''
+    command: 'give %player% iron_block 16'
+  gold_block_12:
+    name: '&fЗолотой блок'
+    material: 'GOLD_BLOCK'
+    slot: 25
+    price: 135
+    count: 12
+    lore:
+      - ''
+      - '&fЦена: &6135 &7коинов'
+      - ''
+    command: 'give %player% gold_block 12'
+  lapis_block_32:
+    name: '&fЛазуритовый блок'
+    material: 'LAPIS_BLOCK'
+    slot: 34
+    price: 89
+    count: 32
+    lore:
+      - ''
+      - '&fЦена: &689 &7коинов'
+      - ''
+    command: 'give %player% lapis_block 32'
+  bookshelf_8:
+    name: '&fКнижная полка'
+    material: 'BOOKSHELF'
+    slot: 43
+    price: 77
+    count: 8
+    lore:
+      - ''
+      - '&fЦена: &677 &7коинов'
+      - ''
+    command: 'give %player% bookshelf 8'
+shulker:
+  shulker_white:
+    name: '&6Шалкер'
+    material: 'WHITE_SHULKER_BOX'
+    slot: 12
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% white_shulker_box 1'
+  shulker_orange:
+    name: '&6Шалкер'
+    material: 'ORANGE_SHULKER_BOX'
+    slot: 13
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% orange_shulker_box 1'
+  shulker_magenta:
+    name: '&6Шалкер'
+    material: 'MAGENTA_SHULKER_BOX'
+    slot: 14
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% magenta_shulker_box 1'
+  shulker_light_blue:
+    name: '&6Шалкер'
+    material: 'LIGHT_BLUE_SHULKER_BOX'
+    slot: 20
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% light_blue_shulker_box 1'
+  shulker_yellow:
+    name: '&6Шалкер'
+    material: 'YELLOW_SHULKER_BOX'
+    slot: 21
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% yellow_shulker_box 1'
+  shulker_GREEN:
+    name: '&6Шалкер'
+    material: 'GREEN_SHULKER_BOX'
+    slot: 22
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% green_shulker_box 1'
+  shulker_pink:
+    name: '&6Шалкер'
+    material: 'PINK_SHULKER_BOX'
+    slot: 23
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% pink_shulker_box 1'
+  shulker_gray:
+    name: '&6Шалкер'
+    material: 'GRAY_SHULKER_BOX'
+    slot: 24
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% gray_shulker_box 1'
+  shulker_light_gray:
+    name: '&6Шалкер'
+    material: 'LIGHT_GRAY_SHULKER_BOX'
+    slot: 29
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% light_gray_shulker_box 1'
+  shulker_cyan:
+    name: '&6Шалкер'
+    material: 'CYAN_SHULKER_BOX'
+    slot: 30
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% cyan_shulker_box 1'
+  shulker_purple:
+    name: '&6Шалкер'
+    material: 'PURPLE_SHULKER_BOX'
+    slot: 31
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% purple_shulker_box 1'
+  shulker_blue:
+    name: '&6Шалкер'
+    material: 'BLUE_SHULKER_BOX'
+    slot: 32
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% blue_shulker_box 1'
+  shulker_brown:
+    name: '&6Шалкер'
+    material: 'BROWN_SHULKER_BOX'
+    slot: 33
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% brown_shulker_box 1'
+  shulker_green2:
+    name: '&6Шалкер'
+    material: 'GREEN_SHULKER_BOX'
+    slot: 39
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% green_shulker_box 1'
+  shulker_red:
+    name: '&6Шалкер'
+    material: 'RED_SHULKER_BOX'
+    slot: 40
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% red_shulker_box 1'
+  shulker_black:
+    name: '&6Шалкер'
+    material: 'BLACK_SHULKER_BOX'
+    slot: 41
+    price: 29
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &629 &7коинов'
+      - ''
+    command: 'give %player% black_shulker_box 1'
+kits:
+  nub:
+    name: '&bНуб'
+    material: 'LIGHT_BLUE_SHULKER_BOX'
+    slot: 20
+    price: 99
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &699 &7коинов'
+      - ''
+  pro:
+    name: '&aПро'
+    material: 'LIME_SHULKER_BOX'
+    slot: 22
+    price: 149
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &6149 &7коинов'
+      - ''
+  chiter:
+    name: '&cЧитер'
+    material: 'RED_SHULKER_BOX'
+    slot: 24
+    price: 199
+    count: 1
+    lore:
+      - ''
+      - '&f Цена: &6199 &7коинов'
+      - ''

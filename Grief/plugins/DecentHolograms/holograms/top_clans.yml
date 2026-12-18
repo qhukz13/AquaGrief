@@ -1,0 +1,32 @@
+location: world_spawn:66,500:60,000:22,500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: Топ кланов на сервере <#fabc00>&l%cloudapi_grief%</#f85a28>
+    height: 0.6
+  - content: '%cloudtops_clan_1%'
+    height: 0.3
+  - content: '%cloudtops_clan_2%'
+    height: 0.3
+  - content: '%cloudtops_clan_3%'
+    height: 0.3
+  - content: '%cloudtops_clan_4%'
+    height: 0.3
+  - content: '%cloudtops_clan_5%'
+    height: 0.3
+  - content: '%cloudtops_clan_6%'
+    height: 0.3
+  - content: '%cloudtops_clan_7%'
+    height: 0.3
+  - content: '%cloudtops_clan_8%'
+    height: 0.3
+  - content: '%cloudtops_clan_9%'
+    height: 0.3
+  - content: '%cloudtops_clan_10%'
+    height: 0.3
+  actions: {}

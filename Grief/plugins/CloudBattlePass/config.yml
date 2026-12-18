@@ -1,0 +1,150 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+  questDatabase: "quests"
+
+settings:
+  expForWeek: 950
+  expForDaily: 200
+  tokensForDaily: 20
+  tokensForWeek: 75
+  dayQuestValues:
+    - 64
+    - 128
+    - 256
+    - 512
+  weekQuestValues:
+    - 1024
+    - 2048
+    - 4096
+    - 8192
+
+quests:
+  exp:
+    name: 'Подобрать'
+    map:
+      DIAMOND_ORE: 'опыта'
+  
+  breakBlocks:
+    name: 'Сломать'
+    map:
+      DIAMOND_ORE: 'алмазной руды'
+      IRON_ORE: 'железной руды'
+      COAL_ORE: 'угольной руды'
+      GOLD_ORE: 'золотой руды'
+      EMERALD_ORE: 'изумрудной руды'
+      LAPIS_ORE: 'лазуритовой руды'
+      REDSTONE_ORE: 'редстоуновой руды'
+      STONE: 'камня'
+      SAND: 'песка'
+      COBBLESTONE: 'булыжника'
+      OAK_LOG: 'дубовых брёвен'
+      BIRCH_LOG: 'берёзовых брёвен'
+      SPRUCE_LOG: 'еловых брёвен'
+      WHEAT: 'пшеницы'
+      NETHER_QUARTZ_ORE: 'кварцевой руды'
+  
+  killMobs:
+    name: 'Убить'
+    map:
+      ZOMBIE: 'зомби'
+      SKELETON: 'скелетов'
+      CREEPER: 'криперов'
+      SPIDER: 'пауков'
+      ENDERMAN: 'эндерменов'
+      BLAZE: 'ифритов'
+      WITCH: 'ведьм'
+      PILLAGER: 'разбойников'
+      VINDICATOR: 'поборников'
+      EVOKER: 'заклинателей'
+      WITHER_SKELETON: 'скелетов-иссушителей'
+      PIGLIN: 'пиглинов'
+      HOGLIN: 'хоглинов'
+      DROWNED: 'утопленников'
+      PHANTOM: 'фантомов'
+  
+  eat:
+    name: 'Съесть'
+    map:
+      GOLDEN_APPLE: 'золотых яблок'
+      APPLE: 'яблок'
+      BREAD: 'хлеба'
+      COOKED_BEEF: 'жареной говядины'
+      COOKED_PORKCHOP: 'жареной свинины'
+      COOKED_CHICKEN: 'жареной курицы'
+      BAKED_POTATO: 'печёной картошки'
+      CARROT: 'моркови'
+      MELON_SLICE: 'ломтиков арбуза'
+      COOKIE: 'печенек'
+      PUMPKIN_PIE: 'тыквенных пирогов'
+  
+  craftItems:
+    name: 'Скрафтить'
+    map:
+      DIAMOND_CHESTPLATE: 'алмазных нагрудников'
+      DIAMOND_SWORD: 'алмазных мечей'
+      DIAMOND_PICKAXE: 'алмазных кирок'
+      IRON_CHESTPLATE: 'железных нагрудников'
+      IRON_SWORD: 'железных мечей'
+      IRON_PICKAXE: 'железных кирок'
+      BOW: 'луков'
+      ARROW: 'стрел'
+      SHIELD: 'щитов'
+      CRAFTING_TABLE: 'верстаков'
+      CHEST: 'сундуков'
+      FURNACE: 'печей'
+      TORCH: 'факелов'
+  
+  placeBlocks:
+    name: 'Поставить'
+    map:
+      DIAMOND_ORE: 'алмазной руды'
+      IRON_ORE: 'железной руды'
+      COAL_ORE: 'угольной руды'
+      STONE: 'камня'
+      COBBLESTONE: 'булыжника'
+      OAK_PLANKS: 'дубовых досок'
+      TORCH: 'факелов'
+      CRAFTING_TABLE: 'верстаков'
+      CHEST: 'сундуков'
+      FURNACE: 'печей'
+      GLASS: 'стекла'
+      BRICKS: 'кирпичей'
+  
+
+messages:
+  setUsage: '&bБоевой Пропуск &8» &fИспользуй: /cloudbattlepass set [Игрок] [Количество]'
+  updateUsage: '&bБоевой Пропуск &8» &fИспользуй: /cloudbattlepass update [dayQuests/weekQuests/allQuests]'
+  giveUsage: '&bБоевой Пропуск &8» &fИспользуй: /cloudbattlepass give [exp/premium] [Игрок] [Количество для exp]'
+  giveExpUsage: '&bБоевой Пропуск &8» &fИспользуй: /cloudbattlepass give exp [Игрок] [Количество]'
+  takeUsage: '&bБоевой Пропуск &8» &fИспользуй: /cloudbattlepass take [exp/premium] [Игрок] [Количество для exp]'
+  takeExpUsage: '&bБоевой Пропуск &8» &fИспользуй: /cloudbattlepass take exp [Игрок] [Количество]'
+  playerNotFound: '&bБоевой Пропуск &8» &cИгрок не найден'
+  successfullySet: '&bБоевой Пропуск &8» &aВы изменили опыт игрока &6%player% &aна &6%exp%'
+  successfullyAdd: '&bБоевой Пропуск &8» &aИгроку &6%player% &aдобавлено &6%exp% &aопыта'
+  successfullyUpdate: '&bБоевой Пропуск &8» &aКвесты успешно обновлены'
+  successfullyGive: '&bБоевой Пропуск &8» &aИгроку &6%player% &aвыдан премиум боевой пропуск'
+  successfullyTake: '&bБоевой Пропуск &8» &cУ игрока &6%player% &cзабран премиум боевой пропуск'
+  alreadyHasPremium: '&bБоевой Пропуск &8» &cУ игрока &6%player% &cуже есть премиум боевой пропуск'
+  alreadyHasDefault: '&bБоевой Пропуск &8» &cУ игрока &6%player% &cнет премиум боевого пропуска'
+  notDigit: '&bБоевой Пропуск &8» &cУровень не является цифрой'
+  questComplete: '&bБоевой Пропуск &8» &fЗадание &6%questName% &fвыполнено'
+  questReward: '&bБоевой Пропуск &8» &fВы получили &6%exp% &fопыта боевого пропуска'
+  tokensReward: '&bРомашки &7» &fВы получили &6%tokens% &fРомашек'
+  levelUp: '&bБоевой Пропуск &8» &fПоздравляем! Вы достигли &6%level% &fуровня'
+  configReload: '&bБоевой Пропуск &8» &aКонфиг перезагружен'
+  noPermission: '&bБоевой Пропуск &8» &cУ вас нет прав'
+  commandUsage: '&bБоевой Пропуск &8» &fИспользуй: /cloudbattlepass <reload/set/resetdb/update/give/take>'
+  pluginNotInitialized: '&bБоевой Пропуск &8» &cПлагин еще не инициализирован'
+  databaseReset: '&bБоевой Пропуск &8» &aСброс всех баз данных'
+  databaseResetSuccess: '&bБоевой Пропуск &8» &aВсе базы данных успешно сброшены'
+  databaseResetError: '&bБоевой Пропуск &8» &cОшибка при сбросе баз данных'
+  questUpdateError: '&bБоевой Пропуск &8» &cОшибка при обновлении квестов'
+  invalidAmount: '&bБоевой Пропуск &8» &cКоличество должно быть больше 0'
+  invalidPlayerName: '&bБоевой Пропуск &8» &cНеверное имя игрока'
+  negativeExp: '&bБоевой Пропуск &8» &cКоличество опыта не может быть отрицательным'
+  expTaken: '&bБоевой Пропуск &8» &aУ игрока &6%player% &aзабрано &6%exp% &aопыта'

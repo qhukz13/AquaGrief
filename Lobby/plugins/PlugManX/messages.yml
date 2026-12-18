@@ -1,0 +1,88 @@
+###
+# Custom Messaging File.
+#
+# Messaging can include any of the formatting codes found on http://minecraft.gamepedia.com/Formatting_codes and must use the '&' character to denote them.
+# Make sure to include the single quotes around the custom messages.
+# With new updates, this is subject to change and previous versions might not display information properly. Changes will be noted in the changelog.
+###
+
+prefix: '&7[&6PlugMan&7] '
+check:
+  header: '&fRetrieving plugin versions...'
+  not-found: '&fPlugin not installed - latest available version is "{0}".'
+  not-found-spigot: '&cCould not fetch plugin data - does the plugin exist as a Spigot Resource?'
+  out-of-date: '&cCurrent version (&4{0}&c) does not match latest version (&2{1}&c).'
+  out-of-date-player: '&cMight be Out-of-date (Installed -> Latest): {0}'
+  up-to-date: '&fPlugin seems to be up-to-date using version "{0}".'
+  up-to-date-player: '&6Seems to be Up-to-date (Installed): {0}'
+  file-done: '&fFile dump complete: {0}'
+  unknown: '&cVersion information is unknown.'
+  unknown-player: '&cUnknown (Installed): {0}'
+  not-available: '&cVersion information for {0} is unavailable.'
+disable:
+  all: '&fAll plugins have been disabled (excluding PlugMan).'
+  already-disabled: '&c{0} is already disabled.'
+  disabled: '&f{0} has been disabled.'
+dump:
+  dumped: '&fPlugins dumped to {0}.'
+  error: '&4Could not dump to file.'
+enable:
+  all: '&fAll plugins have been enabled.'
+  already-enabled: '&c{0} is already enabled.'
+  enabled: '&f{0} has been enabled.'
+error:
+  ignored: '&cPlugMan is configured to ignore that plugin.'
+  invalid-plugin: '&cThat is not a valid plugin.'
+  no-permission: '&cYou do not have permission to do this.'
+  specify-plugin: '&cYou must specify a plugin.'
+  specify-command: '&cYou must specify a command.'
+  paper-plugin: "&cPaper plugins are currently not supported, I'm sorry."
+  usage:
+    command: '&7- &fCommand: &7{0}'
+    description: '&7- &fDescription: &7{0}'
+    usage: '&7- &fUsage: &7{0}'
+help:
+  header: '&7--------------------- [&6 PlugMan &7] ---------------------'
+  help: '&7- &6/plugman help &f- &7Displays this.'
+  list: '&7- &6/plugman list [-v] &f- &7List all plugins (-v shows versions).'
+  dump: '&7- &6/plugman dump &f- &7Dump plugin names and versions to file.'
+  info: '&7- &6/plugman info <plugin> &f- &7Get info on a plugin.'
+  usage: '&7- &6/plugman usage <plugin> &f- &7List commands a plugin has registered.'
+  lookup: '&7- &6/plugman lookup <command> &f- &7Find the plugin a command is registered to.'
+  enable: '&7- &6/plugman enable <plugin|all> &f- &7Enable a plugin.'
+  disable: '&7- &6/plugman disable <plugin|all> &f- &7Disable a plugin.'
+  restart: '&7- &6/plugman restart <plugin|all> &f- &7Restart a plugin.'
+  load: '&7- &6/plugman load <plugin> &f- &7Load a plugin.'
+  reload: '&7- &6/plugman reload <plugin|all> &f- &7Reload a plugin.'
+  unload: '&7- &6/plugman unload <plugin> &f- &7Unload a plugin.'
+  check: '&7- &6/plugman check <plugin|all> [-f] &f- &7Check if a plugin is up-to-date (-f dumps to file for all).'
+info:
+  header: 'Plugin Information: {0}'
+  version: '&7- Version: &6{0}'
+  authors: '&7- Author(s): &6{0}'
+  status: '&7- Status: {0}'
+  depends: '&7- Depends: {0}'
+  softdepends: '&7- SoftDepends: &6{0}'
+list:
+  list: '&fPlugins ({0}): {1}'
+load:
+  already-loaded: '&c{0} is already loaded.'
+  cannot-find: '&cCould not find file and failed to search descriptions.'
+  invalid-description: '&cThat plugin has an invalid description.'
+  invalid-plugin: '&cThat file is not a valid plugin.'
+  loaded: '&f{0} has been loaded and enabled.'
+  plugin-dir: '&cPlugin directory not found.'
+lookup:
+  found: '&f/{0} is registered to {1}.'
+  not-found: '&cCommand "/{0}" not registered in any plugin.yml'
+reload:
+  all: '&fAll plugins have been reloaded.'
+  reloaded: '&f{0} has been reloaded.'
+restart:
+  all: '&fAll plugins have been restarted.'
+  restarted: '&f{0} has been restarted.'
+unload:
+  failed: '&cFailed to unload {0}.'
+  unloaded: '&f{0} has been unloaded.'
+usage:
+  usage: '&fCommands: &7{0}'

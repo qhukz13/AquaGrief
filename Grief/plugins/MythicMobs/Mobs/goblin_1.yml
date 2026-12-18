@@ -1,0 +1,27 @@
+goblin_1:
+  Type: ZOMBIE
+  Display: '&2Гоблин'
+  Health: 500
+  Damage: 32
+  AIGoalSelectors:
+  - 0 clear
+  - 1 meleeattack
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 players
+  Options:
+    Persistent: true
+    AlwaysShowName: false
+    PreventOtherDrops: true
+    KnockbackResistance: 0.15
+    MovementSpeed: 0.24
+    Collidable: true
+    Silent: false
+    FollowRange: 32
+    PreventSunburn: true
+  Skills:
+  - skill{s=goblin_1_attack;sync=true} @target ~onTimer:20
+  - skill{s=goblin_1_death} @self ~onDeath
+  - model{mid=goblin_1;i=true;step=1;ride=true} @self ~onSpawn
+  - model{mid=goblin_1;i=true;step=1;ride=true} @self ~onLoad

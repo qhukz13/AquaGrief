@@ -1,0 +1,27 @@
+id: growgarden_model
+is-processed: true
+allow-commands: true
+save: true
+enabled: false
+uuid: 9c640ed9-9b57-44dc-b392-c1c0fb8d1123
+world: world_spawn
+location:
+  x: 46.75
+  y: 56.0
+  z: -19.4
+  yaw: 135.0
+  pitch: 0.0
+type: player
+properties:
+  skin_cape: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  invisible: 'true'
+  model: growgarden
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+hologram:
+  lines: []
+actions: []

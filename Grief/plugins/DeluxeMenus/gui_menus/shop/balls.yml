@@ -1,0 +1,592 @@
+menu_title: '%cloudapi_menu_shop_balls%'
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7у администрации сервера'
+  fire:
+    material: player_head
+    model_data: 5003
+    slot: 12
+    display_name: '&c&lШар Огня'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда в руке'
+      - '&7Огнеупорность'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +2.5 Урон атаки'
+      - '&9 +0.3 Скорость атаки'
+      - '&9 +4 Макс. здоровье'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6199 &f%cloudapi_really%'
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] si give шар_огня 1 %player_name%'
+      - '[refresh]'
+  water:
+    material: player_head
+    model_data: 5005
+    slot: 13
+    display_name: '&9&lШар Воды'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7Подводное дыхание (01:00)'
+      - '&7Грация дельфина (00:10)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +30% Скорость передвижения'
+      - '&9 +12 Макс. здоровье'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6219 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 219'
+      - '[console] cashback give %player_name% points 219'
+      - '[console] si give шар_воды 1 %player_name%'
+      - '[refresh]'
+  earth:
+    material: player_head
+    model_data: 5002
+    slot: 14
+    display_name: '&6&lШар Земли'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7Спешка II (00:08)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +4.5 Броня'
+      - '&9 +2 Сопротивление отбрасыванию'
+      - '&9 +4 Прочность брони'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6189 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 189
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 189'
+      - '[console] cashback give %player_name% points 189'
+      - '[console] si give шар_земли 1 %player_name%'
+      - '[refresh]'
+  light:
+    material: player_head
+    model_data: 5004
+    slot: 21
+    display_name: '&e&lШар Света'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7В радиусе 16 блоков'
+      - '&7Светлячок (01:00)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +2 Урон атаки'
+      - '&9 +3.5 Удача'
+      - '&9 +3 Броня'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6189 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 189
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 189'
+      - '[console] cashback give %player_name% points 189'
+      - '[console] si give шар_света 1 %player_name%'
+      - '[refresh]'
+  order:
+    material: player_head
+    model_data: 5006
+    slot: 22
+    display_name: '&d&lШар Порядка'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7Регенерация II (00:08)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +20 Макс. здоровье'
+      - '&9 +2 Броня'
+      - '&9 +15% Скорость передвижения'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6229 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 229
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 229'
+      - '[console] cashback give %player_name% points 229'
+      - '[console] si give шар_порядка 1 %player_name%'
+      - '[refresh]'
+  chaos:
+    material: player_head
+    model_data: 5007
+    slot: 23
+    display_name: '&5&lШар Хаоса'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7В радиусе 8 блоков'
+      - '&7Слабость II (00:10)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +3 Урон атаки'
+      - '&9 +0.4 Скорость атаки'
+      - '&9 -10 Макс. здоровье'
+      - '&9 +2.5 Броня'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6249 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 249'
+      - '[console] cashback give %player_name% points 249'
+      - '[console] si give шар_хаоса 1 %player_name%'
+      - '[refresh]'
+  blood:
+    material: player_head
+    model_data: 5011
+    slot: 29
+    display_name: '&4&lШар Крови'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Пока во второй руке:'
+      - '&a+3.5 &7к броне'
+      - '&a+2 &7к урону'
+      - '&c-10% &7к скорости передвижения'
+      - ''
+      - '&7При нажатии SHIFT:'
+      - '&7В радиусе &615 &7блоков'
+      - '&cМоментальный урон 2'
+      - '&8Игнорирует броню'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6149 &f%cloudapi_really%'
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 149'
+      - '[console] cashback give %player_name% points 149'
+      - '[console] si give шар_крови 1 %player_name%'
+      - '[refresh]'
+  darkness:
+    material: player_head
+    model_data: 5010
+    slot: 30
+    display_name: '&5&lШар Тьмы'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Пока во второй руке:'
+      - '&a+2 &7к урону'
+      - '&a+30% &7к скорости передвижения'
+      - '&a+6 &7к максимальному здоровью'
+      - ''
+      - '&7При нажатии SHIFT:'
+      - '&7В радиусе &615 &7блоков'
+      - '&cТьма (00:06)'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6149 &f%cloudapi_really%'
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 149'
+      - '[console] cashback give %player_name% points 149'
+      - '[console] si give шар_тьмы 1 %player_name%'
+      - '[refresh]'
+  air:
+    material: player_head
+    model_data: 5001
+    slot: 31
+    display_name: '&f&lШар Воздуха'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7Левитация II (00:08)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +2.3 Урон атаки'
+      - '&9 +1.5 Отбрасывание атаки'
+      - '&9 +35% Скорость передвижения'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6199 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] si give шар_воздуха 1 %player_name%'
+      - '[refresh]'
+  lightning:
+    material: player_head
+    model_data: 5009
+    slot: 32
+    display_name: '&d&lШар Молнии'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Пока во второй руке:'
+      - '&a+3 &7к урону'
+      - '&a+25% &7к скорости передвижения'
+      - ''
+      - '&7При нажатии SHIFT:'
+      - '&9Скорость атаки +0.35 (00:08)'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6169 &f%cloudapi_really%'
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 169
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 169'
+      - '[console] cashback give %player_name% points 169'
+      - '[console] si give шар_молнии 1 %player_name%'
+      - '[refresh]'
+  ice:
+    material: player_head
+    model_data: 5008
+    slot: 33
+    display_name: '&b&lШар Льда'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Пока во второй руке:'
+      - '&a+10 &7к максимальному здоровью'
+      - '&a+2.5 &7к броне'
+      - ''
+      - '&7При нажатии SHIFT:'
+      - '&7В радиусе &68 &7блоков'
+      - '&cЗаморозка (00:04)'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6179 &f%cloudapi_really%'
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 179'
+      - '[console] cashback give %player_name% points 179'
+      - '[console] si give шар_льда 1 %player_name%'
+      - '[refresh]'
+  dhelper:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDA2NWI0OTU3NzdiYTg0MmQyMmRjYTY2M2U5Zjc5NjE3ZDhiZDliOTgzZDQyNGUzNmRkN2Q5OTMwNGJhMjUwOCJ9fX0=
+    slot: 36
+    display_name: '&6&lШар Д.Хелпера'
+    lore:
+      - '&cПроклятие утраты'
+      - '&7+7.0 к здоровью'
+      - '&7+0.6 к скорости атаки'
+      - '&7+3 к стойкости'
+      - ''
+      - '&7=========================='
+      - ''
+      - '&7Доступно в наборе: &6&lDHELPER '
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+  tiger:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmMxNjJjMTZlMDE0MzNiM2RhNjY3NGQ2NDJjM2VhYjRiZTllNmQ3MWUyMGEzMzI1NTY0YzRkMDNhODEyNjA2YSJ9fX0=
+    slot: 37
+    display_name: '&6&lТигринная голова'
+    lore:
+      - '&cПроклятие утраты'
+      - '&cКогда надето на голове:'
+      - '&6+2.5 к урону'
+      - '&6+25% к скорости'
+      - '&6+1 здоровье'
+      - ''
+      - '&7=========================='
+      - ''
+      - '&7Доступно в наборе: &6&lTIGER '
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+  diablo:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODI4N2IzOTdkYWY5NTE2YTBiZDc2ZjVmMWI3YmY5Nzk1MTVkZjNkNWQ4MzNlMDYzNWZhNjhiMzdlZTA4MjIxMiJ9fX0=
+    slot: 38
+    display_name: '&4&lШар Диабло'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +2 Урон атаки'
+      - '&9 +7 Макс. здоровье'
+      - '&9 +3 Прочность брони'
+      - ''
+      - '&7=========================='
+      - ''
+      - '&7Доступно в наборе: &4&lDIABLO'
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+  bunny:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGNhMDNmN2U2Mzg1MTJjNzBhNDRjNDI5OTQyZTc4YzM2YTNkYWY5ZDBhNTMyOThhOWU4NjYyYzJiNjMyZTEyOSJ9fX0=
+    slot: 39
+    display_name: '&8&lШар BUNNY'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Огнестойкость'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +21% Скорость передвижения'
+      - '&9 +3.9 Броня'
+      - ''
+      - '&7=========================='
+      - ''
+      - '&7Доступно в наборе: &0&lBUNNY '
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+  rabbit:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGYyYTUxNzM4NzkwNDMyOTAxNmE4ZTI1NmM0YjU1MTkyYTZjOWIxNzIwZTQ5YjVhNDQwMTkyNzZjOWMyZmJiMyJ9fX0=
+    slot: 40
+    display_name: '&e&lПасхальное яйцо'
+    lore:
+      - '&cПроклятие утраты'
+      - '&cКогда во второй руке:'
+      - '&e+3 к урону'
+      - '&e+5.5 к стойкости'
+      - '&e+6 к здоровью'
+      - ''
+      - '&7=========================='
+      - ''
+      - '&7Доступно в наборе: &f&lRABBIT '
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+  hydra:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTg5ZTgwNWJkNmYxNmVjYzI0NTJhZGQxOGU4Zjg2YTIxN2RlNjZmYjRiY2U0MTkwNDZmMWI5NjExYWJkOGYifX19
+    slot: 41
+    display_name: '&a&lГолова Гидры'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +5 Броня'
+      - '&9 +10 Макс. здоровье'
+      - '&9 +20% Скорость передвижения'
+      - ''
+      - '&7=========================='
+      - ''
+      - '&7Доступно в наборе: &2&lHYDRA '
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+  cobra:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRhMjgxM2Q0ZjVhY2Q2OWVkNTkwYzFkOGE0NDJiNTk1NTE5ZGNiYzBlMTcxOThhZGZhYWFhZjE1Zjg5YjAifX19
+    slot: 42
+    display_name: '&2&lГолова Кобры'
+    lore:
+      - '&cПроклятие утраты'
+      - '&7Когда во второй руке:'
+      - '&a+3.0 к Урону'
+      - '&a+20% к Скорости атаки'
+      - '&a+2.5 к Стойкости'
+      - '&aОтравляет врагов ядом '
+      - ''
+      - '&7=========================='
+      - ''
+      - '&7Доступно в наборе: &2&lCOBRA '
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+  god:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjZkNDI3YTg5YzRjYmZkOTk4ODI2YzY0MjViNjNiZmM3ZmJkMmVkZjgxZWI3ZjUyODE4NmJlNjZjNTQ1ZTc5In19fQ==
+    slot: 43
+    display_name: '&f&lШАР БОГА'
+    lore:
+      - '&cПроклятие утраты'
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7Сопротивление III (00:06)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +2.5 Урон атаки'
+      - '&9 +3 Броня'
+      - '&9 +25% Скорость передвижения'
+      - ''
+      - '&7=========================='
+      - ''
+      - '&7Доступно в наборе: &6&lGOD '
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+  pegas:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmU3OGM0NzYyNjc0ZGRlOGIxYTVhMWU4NzNiMzNmMjhlMTNlN2MxMDJiMTkzZjY4MzU0OWIzOGRjNzBlMCJ9fX0=
+    slot: 44
+    display_name: '&b&lГолова Пегаса'
+    lore:
+      - '&cПроклятие утраты'
+      - '&b&lПри нажатии SHIFT: '
+      - '&b&lВы получаете СКОРОСТЬ III (0:10)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +3.5 Броня'
+      - '&9 +7 Макс. здоровье'
+      - '&9 +2.5 Урон атаки'
+      - '&9 +0.2 Скорость атаки'
+      - ''
+      - '&7=========================='
+      - ''
+      - '&7Доступно в наборе: &6&lPEGAS '
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES

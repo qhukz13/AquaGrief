@@ -1,0 +1,48 @@
+menu_title: '%cloudapi_menu_rtp%'
+open_command: rtp
+size: 54
+items:
+  default:
+    material: ENDER_PEARL
+    slot: 20
+    display_name: '&6Близкая телепортация'
+    lore:
+      - ''
+      - ' &7Дальность: &61000 блоков'
+      - ' &7Опасность: &6Средняя'
+      - ' &7Доступно: &aВСЕМ'
+      - ''
+      - '&a➠ Нажмите, чтобы телепортироваться'
+    click_commands:
+      - '[close]'
+      - '[player] rtp default'
+  
+  near:
+    material: head-%player_name%
+    slot: 22
+    display_name: '&6Телепортация рядом с игроками'
+    lore:
+      - ''
+      - ' &7Дальность: &6по всей карте'
+      - ' &7Опасность: &cВысокая'
+      - ' &7Доступно: &7от &c&lIMPERATOR'
+      - ''
+      - '&a➠ Нажмите, чтобы телепортироваться'
+    click_commands:
+      - '[close]'
+      - '[player] rtp near'
+  
+  far:
+    material: ENDER_EYE
+    slot: 24
+    display_name: '&6Далёкая телепортация'
+    lore:
+      - ''
+      - ' &7Дальность: &62500 блоков'
+      - ' &7Опасность: &aНизкая'
+      - ' &7Доступно: &7от &9&lHERO'
+      - ''
+      - '&a➠ Нажмите, чтобы телепортироваться'
+    click_commands:
+      - '[close]'
+      - '[player] rtp far'

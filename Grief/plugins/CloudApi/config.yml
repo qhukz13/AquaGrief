@@ -1,0 +1,447 @@
+messages:
+  no-perm: '&bAquaGrief &7» &cУ вас нет прав'
+  admin-usage: '&bAquaGrief &7» &f/cloudapi reload'
+  reloaded: '&bAquaGrief &7» &aКонфиг перезагружен'
+
+symbols:
+  scoreboard_1:
+    enable: 'ꐁ'
+    disable: '»'
+  scoreboard_2:
+    enable: 'ꐀ'
+    disable: '»'
+  scoreboard_money:
+    enable: 'ꐂ'
+    disable: ''
+  scoreboard_really:
+    enable: 'ꐃ'
+    disable: ''
+  scoreboard_romashka:
+    enable: 'ꐄ'
+    disable: ''
+  scoreboard_ping:
+    enable: 'ꐅ'
+    disable: ''
+  money: 
+    enable: 'ꐂ'
+    disable: 'монет'
+  really: 
+    enable: 'ꐃ'
+    disable: 'аквиков'
+  exp:
+    enable: 'ꐇ'
+    disable: '&bОпыта'
+  romashka:
+    enable: 'ꐄ'
+    disable: '&5Ромашек'
+  default:
+    enable: ' ꔀ'
+    disable: '' 
+  youtube:
+      enable: 'ꔅ'
+      disable: '&#FA020E&lY&f&lT'
+
+  hero:
+    enable: 'ꔄ    '
+    disable: '&#0121F9&lH&#1436FA&lE&#284AFB&lR&#3B5FFC&lO'
+  titan:
+    enable: 'ꔈ    '
+    disable: '&#FBDA00&lT&#F1E200&lI&#E6EB00&lT&#DCF300&lA&#D1FB00&lN'
+  avenger:
+    enable: 'ꔒ  '
+    disable: '&#2BFB01&lA&#38FB1A&lV&#44FB33&lE&#51FB4D&lN&#5EFB66&lG&#6AFB7F&lE&#77FB98&lR'
+  overlord:
+    enable: 'ꔖ  ' 
+    disable: '&#40AFDA&lO&#37B9DF&lV&#2EC2E4&lE&#25CCE9&lR&#1BD6ED&lL&#12E0F2&lO&#09E9F7&lR&#00F3FC&lD'
+  magister:
+    enable: 'ꔠ  '
+    disable: '&#FC8F00&lM&#FC9609&lA&#FC9D12&lG&#FCA41B&lI&#FCAC25&lS&#FCB32E&lT&#FCBA37&lE&#FCC140&lR'
+  imperator:
+    enable: 'ꔤ  '
+    disable: '&#DA2E2E&lI&#DE3333&lM&#E33737&lP&#E73C3C&lE&#EB4040&lR&#EF4545&lA&#F44949&lT&#F84E4E&lO&#FC5252&lR'
+  dragon:
+    enable: 'ꔨ'
+    disable: '&#FA00E1&lD&#EF07E6&lR&#E30EEA&lA&#D815EF&lG&#CC1CF3&lO&#C123F8&lN'
+  god:
+    enable: 'ꕁ'
+    disable: '&6&lGOD'  
+  pegas:
+    enable: 'ꕉ'
+    disable: '&6&lPEGAS' 
+  dhelper:
+    enable: 'ꕠ'
+    disable: '&6&lD.HELPER'  
+  diablo:
+    enable: 'ꕅ'
+    disable: '&4&lDIABLO'
+
+  menu_hero:
+    enable: 'ꔄ'
+    disable: '&#0121F9&lH&#1436FA&lE&#284AFB&lR&#3B5FFC&lO'
+  menu_titan:
+    enable: 'ꔈ'
+    disable: '&#FBDA00&lT&#F1E200&lI&#E6EB00&lT&#DCF300&lA&#D1FB00&lN'
+  menu_avenger:
+    enable: 'ꔒ'
+    disable: '&#2BFB01&lA&#38FB1A&lV&#44FB33&lE&#51FB4D&lN&#5EFB66&lG&#6AFB7F&lE&#77FB98&lR'
+  menu_overlord:
+    enable: 'ꔖ' 
+    disable: '&#40AFDA&lO&#37B9DF&lV&#2EC2E4&lE&#25CCE9&lR&#1BD6ED&lL&#12E0F2&lO&#09E9F7&lR&#00F3FC&lD'
+  menu_magister:
+    enable: 'ꔠ'
+    disable: '&#FC8F00&lM&#FC9609&lA&#FC9D12&lG&#FCA41B&lI&#FCAC25&lS&#FCB32E&lT&#FCBA37&lE&#FCC140&lR'
+  menu_imperator:
+    enable: 'ꔤ'
+    disable: '&#DA2E2E&lI&#DE3333&lM&#E33737&lP&#E73C3C&lE&#EB4040&lR&#EF4545&lA&#F44949&lT&#F84E4E&lO&#FC5252&lR'
+  menu_dragon:
+    enable: 'ꔨ'
+    disable: '&#FA00E1&lD&#EF07E6&lR&#E30EEA&lA&#D815EF&lG&#CC1CF3&lO&#C123F8&lN'
+  menu_god:
+    enable: 'ꕁ'
+    disable: '&6&lGOD'  
+  menu_pegas:
+    enable: 'ꕉ'
+    disable: '&6&lPEGAS' 
+  menu_dhelper:
+    enable: 'ꕠ'
+    disable: '&6&lD.HELPER' 
+  
+  menu_seller:
+    enable: '&fꈁꀀꈂꍄꈂꀁꈃꄠ'
+    disable: 'Скупщик' 
+  menu_cases:
+    enable: '&fꈁꀀꈂꍕꈂꀁꈃꄁ'
+    disable: 'Кейсы'    
+  menu_contracts:
+    enable: '&fꈁꀀꈂꌄꈂꀁꈃꄄ'
+    disable: 'Контракты'     
+  menu_crafts:
+    enable: '&fꈁꀀꈂꌅꈂꀁꈃꄃ'
+    disable: 'Крафты'     
+  menu_donate:
+    enable: '&fꈁꀀꈂꍖꈂꀁꈃꄁ'
+    disable: 'Донат'     
+  menu_end_warderer:
+    enable: '&fꈁꀀꈂꍓꈂꀁꈃꄅ'
+    disable: 'Странник'     
+  menu_enderchest:
+    enable: '&fꈁꀀꈂꌄꈂꀁꈃꄆ'
+    disable: 'Эндерсундук'     
+  menu_events:
+    enable: '&fꈁꀀꈂꌇꈂꀁꈃꄃ'
+    disable: 'Ивенты'      
+  menu_guide:
+    enable: '&fꈁꀀꈂꌆꈂꀁꈃꄃ'
+    disable: 'Путеводитель'      
+  menu_jobs:
+    enable: '&fꈁꀀꈂꌕꈂꀁꈃꄉ'
+    disable: 'Работы'      
+  menu_kits:
+    enable: '&fꈁꀀꈂꌹꈂꀁꈃꄑ'
+    disable: 'Наборы'      
+  menu_main:
+    enable: '&fꈁꀀꈂꍔꈂꀁꈃꄀ'
+    disable: 'Меню'      
+  menu_rtp:
+    enable: '&fꈁꀀꈂꌧꈂꀁꈃꄕ'
+    disable: 'Рандомная телепортация'      
+  menu_server_warps:
+    enable: '&fꈁꀀꈂꌅꈂꀁ&rꈃꄂ'
+    disable: 'Серверные варпы'      
+  menu_shop:
+    enable: '&fꈁꀀꈂꌀꈂꀁꈃꄅ'
+    disable: 'Магазин'      
+  menu_warps:
+    enable: '&fꈁꀀꈂꌄꈂꀁꈃꄂ'
+    disable: 'Варпы'      
+  menu_craft_item:
+   enable: '&fꈁꀀꈂꍒꈂꀁꈃꄃ'
+   disable: 'Крафты'      
+  menu_plus:
+    enable: '&fꈁꀀꈂꌦꈂꀁꈃꄢ'
+    disable: 'Aqua+'      
+  menu_plus_buy:
+    enable: '&fꈁꀀꈂꌧꈂꀁꈃꄢ'
+    disable: 'Aqua+'      
+  menu_plus_accept:
+    enable: '&fꈁꀀꈂꌨꈂꀁꈃꄢ'
+    disable: 'Aqua+'     
+  menu_shop_auras:
+    enable: '&fꈁꀀꈂꌕꈂꀁꈃꄅ'
+    disable: 'Ауры'     
+  menu_shop_balls:
+    enable: '&fꈁꀀꈂꌑꈂꀁꈃꄅ'
+    disable: 'Шары'     
+  menu_shop_books:
+    enable: '&fꈁꀀꈂꍑꈂꀁꈃꄅ'
+    disable: 'Темный маг'     
+  menu_shop_grief:
+    enable: '&fꈁꀀꈂꍆꈂꀁꈃꄅ'
+    disable: 'Все для грифа'     
+  menu_shop_kits:
+    enable: '&fꈁꀀꈂꌶꈂꀁꈃꄅ'
+    disable: 'Наборы'     
+  menu_shop_potions:
+    enable: '&fꈁꀀꈂꌘꈂꀁꈃꄅ'
+    disable: 'Зелья'     
+  menu_shop_pve:
+    enable: '&fꈁꀀꈂꍆꈂꀁꈃꄅ'
+    disable: 'Все для PVE'     
+  menu_shop_season:
+    enable: '&fꈁꀀꈂꍑꈂꀁꈃꄅ'
+    disable: 'Сезоные предметы'     
+  menu_shop_spawners:
+    enable: '&fꈁꀀꈂꌒꈂꀁꈃꄅ'
+    disable: 'Спавнеры'     
+  menu_shop_weapons:
+    enable: '&fꈁꀀꈂꌰꈂꀁꈃꄅ'
+    disable: 'Инструменты'    
+  menu_battlepass:
+    enable: '&fꈁꀀꈂꌠꈂꀁꈃꄔ'
+    disable: 'Боевой пропуск'      
+  menu_potions:
+    enable: '&fꈁꀀꈂꌢꈂꀁꈃꄡ'
+    disable: 'Бафовар'     
+  menu_dealer:
+    enable: '&fꈁꀀꈂꍈꈂꀁꈃꄅ'
+    disable: 'Барыга'     
+  menu_casino:
+    enable: '&fꈁꀀꈂꌗꈂꀁꈃꄘ'
+    disable: 'Ставки'     
+  menu_case:
+    enable: '&fꈁꀀꈂꍅꈂꀁꈃꄖ'
+    disable: 'Кейс'      
+  menu_enderchestupgrade:
+    enable: '&fꈁꀀꈂꌖꈂꀁꈃꄆ'
+    disable: 'Эндерсундук'      
+  menu_enderchestbuy:
+    enable: '&fꈁꀀꈂꌄꈂꀁꈃꄆ'
+    disable: 'Эндерсундук'       
+  menu_quests:
+    enable: '&fꈁꀃ'
+    disable: 'Квесты'
+  menu_clan_shop:
+    enable: '&fꈁꀀꈂꌄꈂꀁꈃꄅ'
+    disable: 'Клановый магазин'
+  menu_clan_member:
+    enable: '&fꈁꀀꈂꌇꈂꀁꈃꄣ'
+    disable: 'Клан'
+  menu_clan_glow:
+    enable: '&fꈁꀀꈂꍁꈂꀁꈃꄣ'
+    disable: 'Клан'
+  menu_clan_kits:
+    enable: '&fꈁꀀꈂꌧꈂꀁꈃꄅ'
+    disable: 'Наборы'
+  menu_clan_info:
+    enable: '&fꈁꀀꈂꍁꈂꀁꈃꄣ'
+    disable: 'Клан'
+  menu_clan_things:
+    enable: '&fꈁꀀꈂꌧꈂꀁꈃꄅ'
+    disable: 'Клановый магазин'
+  menu_clan_thing:
+    enable: '&fꈁꀀꈂꌗꈂꀁꈃꄅ'
+    disable: 'Ресурсы'
+  menu_clan_shulker:
+    enable: '&fꈁꀀꈂꍆꈂꀁꈃꄅ'
+    disable: 'Шалкеры'
+  menu_clan_spawner:
+    enable: '&fꈁꀀꈂꍃꈂꀁꈃꄅ'
+    disable: 'Спавнеры'
+  menu_warp_accept:
+    enable: '&fꈁꀀꈂꌄꈂꀁꈃꄂ'
+    disable: 'Донатерские варпы'
+  menu_donatorwarps:
+    enable: '&fꈁꀀꈂꌅꈂꀁꈃꄂ'
+    disable: 'Донатерские варпы'
+  menu_prefix:
+    enable: '&fꈁꀀꈂꌲꈂꀁꈃꀐ'
+    disable: 'Префиксы'
+  menu_prefix_purchase:
+    enable: '&fꈁꀀꈂꌉꈂꀁꈃꀐ'
+    disable: 'Префиксы'
+  menu_market:
+    enable: '&fꈁꀀꈂꌗꈂꀁꈃꄤ'
+    disable: 'Маркет'
+  menu_market_my:
+    enable: '&fꈁꀀꈂꌗꈂꀁꈃꄤ'
+    disable: 'Маркет'
+  menu_market_purchase:
+    enable: '&fꈁꀀꈂꌉꈂꀁꈃꄤ'
+    disable: 'Маркет'
+  menu_auction:
+    enable: '&fꈁꀀꈂꌗꈂꀁꈃꄙ'
+    disable: 'Аукцион'
+  menu_auction_my:
+    enable: '&fꈁꀀꈂꌗꈂꀁꈃ§0ꄙ&r&r'
+    disable: 'Аукцион'
+  menu_auction_purchase:
+    enable: '&fꈁꀀꈂꌵꈂꀁꈃꄙ'
+    disable: 'Аукцион'
+  menu_auction_category:
+    enable: '&fꈁꀀꈂꌴꈂꀁꈃꄙ'
+    disable: 'Аукцион'
+  menu_killer:
+    enable: '&fꈁꀀꈂꍁꈂꀁꈃꄓ'
+    disable: 'Киллер'
+  menu_kit_preview:
+    enable: '&fꈁꀀꈂꍀꈂꀁꈃꄑ'
+    disable: 'Наборы'
+  menu_growgarden:
+    enable: '&fꈁꀀꈂꍉꈂꀁꈃꄥ'
+    disable: 'Гроу-Гарден'
+  menu_trader:
+    enable: '&fꈁꀀꈂꌅꈂꀁꈃꄇ'
+    disable: 'Торговец'
+  boss_1:
+    enable: '﬍'
+    disable: '&b&lБитва с Боссом &8| &41 Фаза &8| &bУбейте босса!'
+  boss_2:
+    enable: '﬌'
+    disable: '&b&lБитва с Боссом &8| &42 Фаза &8| &bУбейте босса!'
+  boss_3:
+    enable: '﬋'
+    disable: '&b&lБитва с Боссом &8| &43 Фаза &8| &bУбейте босса!'
+
+# название проекта во всех меню, табе и скорборде меняется здесь
+  grief:
+    enable: 'ГРИФ #1'
+    disable: 'ГРИФ #1'
+  server_menu:
+    enable: 'AquaGrief'
+    disable: 'AquaGrief'
+  server_scoreboard:
+    enable: 'AquaGrief'
+    disable: 'AquaGrief'
+  server_tab:
+    enable: 'AquaGrief'
+    disable: 'AquaGrief'
+  server_group:
+    enable: 'AquaGrief'
+    disable: 'AquaGrief'
+  server_shop:
+    enable: 'AquaGrief'
+    disable: 'AquaGrief'
+  server_1:
+    enable: 'AquaGrief'
+    disable: 'AquaGrief'
+  server_2:
+    enable: 'AquaGrief'
+    disable: 'AquaGrief'
+  server_case_1:
+    enable: 'AquaGrief'
+    disable: 'AquaGrief'
+  server_case_2:
+    enable: 'AquaGrief'
+    disable: 'AquaGrief'
+
+prefix:
+  placeholder: '%luckperms_prefix%'
+  replacements:
+    default:
+      enable: 'ꔀ'
+      disable: '&7ИГРОК'
+    hero:
+      enable: 'ꔄ'
+      disable: '&#0121F9&lH&#1436FA&lE&#284AFB&lR&#3B5FFC&lO'
+    titan:
+      enable: 'ꔈ'
+      disable: '&#FBDA00&lT&#F1E200&lI&#E6EB00&lT&#DCF300&lA&#D1FB00&lN'
+    avenger:
+      enable: 'ꔒ'
+      disable: '&#2BFB01&lA&#38FB1A&lV&#44FB33&lE&#51FB4D&lN&#5EFB66&lG&#6AFB7F&lE&#77FB98&lR'
+    overlord:
+      enable: 'ꔖ'
+      disable: '&#40AFDA&lO&#37B9DF&lV&#2EC2E4&lE&#25CCE9&lR&#1BD6ED&lL&#12E0F2&lO&#09E9F7&lR&#00F3FC&lD'
+    magister:
+      enable: 'ꔠ'
+      disable: '&#FC8F00&lM&#FC9609&lA&#FC9D12&lG&#FCA41B&lI&#FCAC25&lS&#FCB32E&lT&#FCBA37&lE&#FCC140&lR'
+    imperator:
+      enable: 'ꔤ'
+      disable: '&#DA2E2E&lI&#DE3333&lM&#E33737&lP&#E73C3C&lE&#EB4040&lR&#EF4545&lA&#F44949&lT&#F84E4E&lO&#FC5252&lR'
+    dragon:
+      enable: 'ꔨ'
+      disable: '&#FA00E1&lD&#EF07E6&lR&#E30EEA&lA&#D815EF&lG&#CC1CF3&lO&#C123F8&lN'
+    bull:
+      enable: 'ꔲ'
+      disable: '&#8A0091&lB&#AA0FB2&lU&#CB1DD4&lL&#EB2CF5&lL'
+    tiger:
+      enable: 'ꔶ'
+      disable: '&#F95B0E&lT&#F7630B&lI&#F56B07&lG&#F27304&lE&#F07B00&lR'    
+    bunny:
+      enable: 'ꕖ'
+      disable: '&#090909&lB&#1E1E1E&lU&#333333&lN&#484848&lN&#5D5D5D&lY'
+    hydra:
+      enable: 'ꕀ'
+      disable: '&#06611F&lH&#086C18&lY&#0B7712&lD&#0D820B&lR&#0F8D04&lA'    
+    dracula:
+      enable: 'ꕄ'
+      disable: '&#D2010F&lD&#CB010D&lR&#C4010B&lA&#BE0109&lC&#B70007&lU&#B00005&lL&#A90003&lA'
+    cobra:
+      enable: 'ꕈ'
+      disable: '&#00FC00&lC&#1CFC1C&lO&#39FC39&lB&#55FC55&lR&#71FC71&lA'    
+    god:
+      enable: 'ꕁ'
+      disable: '&6&lGOD'
+    vampire:
+      enable: 'ꕅ'
+      disable: '&c&lVAMPIRE'    
+    pegas:
+      enable: 'ꕉ'
+      disable: '&6&lPEGAS'
+    rabbit:
+      enable: 'ꕒ'
+      disable: '&#CECECE&lR&#D7D7D7&lA&#E0E0E0&lB&#E8E8E8&lB&#F1F1F1&lI&#FAFAFA&lT'    
+    dhelper:
+      enable: 'ꕠ'
+      disable: '&#ECC908&lD&#EDCD0C&l.&#EED011&lH&#EFD415&lE&#EFD819&lL&#F0DC1D&lP&#F1DF22&lE&#F2E326&lR'
+    media:
+      enable: 'ꔁ'
+      disable: '&#A375FA&lM&#A274F7&lE&#A073F4&lD&#9F72F0&lI&#9D71ED&lA'
+    youtube:
+      enable: 'ꔅ'
+      disable: '&#FA020E&lYou&f&lTube'
+    offhelper:
+      enable: '&fꔉ'
+      disable: '&7&lHELPER'
+    helper:
+      enable: 'ꔉ'
+      disable: '&#ECC908&lH&#EDCE0E&lE&#EED314&lL&#F0D91A&lP&#F1DE20&lE&#F2E326&lR' 
+    offmlmoder:
+      enable: '&fꔓ'
+      disable: '&7&lML.MODER'
+    mlmoder:
+      enable: 'ꔓ'
+      disable: '&#10997D&lM&#0E9B83&lL&#0B9D89&l.&#099F8F&lM&#07A296&lO&#05A49C&lD&#02A6A2&lE&#00A8A8&lR'
+    offmoder:
+      enable: '&fꔗ'
+      disable: '&7&lMODER'
+    moder:
+      enable: 'ꔗ'
+      disable: '&#0E47EC&lM&#1D51EB&lO&#2B5BEA&lD&#3A65E9&lE&#486FE8&lR' 
+    offmoderplus:
+      enable: '&fꔡ'
+      disable: '&7&lMODER+'
+    moderplus:
+      enable: 'ꔡ'
+      disable: '&#90087E&lM&#A50991&lO&#BB0AA4&lD&#D00CB6&lE&#E60DC9&lR&#FB0EDC&l+'  
+    offstmoder:
+      enable: '&fꔥ'
+      disable: '&7&lST.MODER'
+    stmoder:
+      enable: 'ꔥ'
+      disable: '&#0E47EC&lS&#164DEB&lT&#1F52EB&l.&#2758EA&lM&#2F5EEA&lO&#3764E9&lD&#4069E9&lE&#486FE8&lR'   
+    offglmoder:
+      enable: '&fꔩ'
+      disable: '&7&lGL.MODER'
+    glmoder:
+      enable: 'ꔩ'
+      disable: '&#5E00EE&lG&#6106EE&lL&#640BED&l.&#6711ED&lM&#6B17EC&lO&#6E1DEC&lD&#7122EB&lE&#7428EB&lR' 
+    mladmin:
+      enable: 'ꔳ'
+      disable: '&#09B5F8&lM&#1FBCF8&lL&#34C3F9&l.&#4ACAF9&lA&#5FD1FA&lD&#75D8FA&lM&#8ADFFB&lI&#A0E6FB&lN'
+    curator:
+      enable: 'ꔷ'
+      disable: '&#E1011C&lA&#E31323&lD&#E5262A&lM&#E73830&lI&#E94A37&lN'
+    admin:
+      enable: 'ꔷ'
+      disable: '&#E1011C&lA&#E31323&lD&#E5262A&lM&#E73830&lI&#E94A37&lN'

@@ -1,0 +1,250 @@
+name: dhelper
+cooldown: 7d
+permission: cloudkits.kit.dhelper
+items:
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_sword
+    count: 1
+    components:
+      minecraft:repair_cost: '7'
+      minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:sharpness":5,"minecraft:unbreaking":3}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:bow
+    count: 1
+    components:
+      minecraft:repair_cost: '31'
+      minecraft:enchantments: '{"minecraft:flame":1,"minecraft:infinity":1,"minecraft:power":5,"minecraft:punch":2,"minecraft:unbreaking":3}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_pickaxe
+    count: 1
+    components:
+      minecraft:repair_cost: '15'
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:fortune":3,"minecraft:mending":1,"minecraft:unbreaking":3}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_axe
+    count: 1
+    components:
+      minecraft:repair_cost: '3'
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:unbreaking":3}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_shovel
+    count: 1
+    components:
+      minecraft:repair_cost: '3'
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:unbreaking":3}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:shield
+    count: 1
+    components:
+      minecraft:unbreakable: '{}'
+      minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"Цыганский
+        щит",underlined:0b}],text:""}'
+      minecraft:enchantments: '{"minecraft:thorns":10}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:potion
+    count: 1
+    components:
+      minecraft:potion_contents: '{custom_color:16777215,custom_effects:[{duration:240,id:"minecraft:levitation",show_icon:1b}]}'
+      minecraft:custom_name: '{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Быстрее
+        ветра",underlined:0b}],text:""}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:end_crystal
+    count: 12
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:obsidian
+    count: 32
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:orange_concrete
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:yellow_concrete
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:diamond_block
+    count: 16
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:iron_block
+    count: 28
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:gold_block
+    count: 24
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:lapis_block
+    count: 24
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:acacia_log
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:golden_carrot
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:golden_apple
+    count: 42
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:glow_berries
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:chorus_fruit
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:orange_bundle
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:experience_bottle
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:experience_bottle
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:experience_bottle
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:ender_pearl
+    count: 16
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:ender_pearl
+    count: 16
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:ender_pearl
+    count: 16
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  armor:
+    helmet:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:netherite_helmet
+      count: 1
+      components:
+        minecraft:repair_cost: '15'
+        minecraft:enchantments: '{"minecraft:aqua_affinity":1,"minecraft:protection":4,"minecraft:respiration":3,"minecraft:unbreaking":3}'
+      schema_version: 1
+    chestplate:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:netherite_chestplate
+      count: 1
+      components:
+        minecraft:repair_cost: '3'
+        minecraft:enchantments: '{"minecraft:protection":4,"minecraft:unbreaking":3}'
+      schema_version: 1
+    leggings:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:netherite_leggings
+      count: 1
+      components:
+        minecraft:repair_cost: '7'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+      schema_version: 1
+    boots:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:netherite_boots
+      count: 1
+      components:
+        minecraft:repair_cost: '31'
+        minecraft:enchantments: '{"minecraft:depth_strider":3,"minecraft:feather_falling":4,"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+      schema_version: 1
+  offhand:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:player_head
+    count: 1
+    components:
+      minecraft:attribute_modifiers: '[{amount:0.599d,id:"legacy:348740eb-c095-4dfd-b8bc-17d0483dcfa0",operation:"add_value",slot:"offhand",type:"minecraft:attack_speed"},{amount:7.0d,id:"legacy:6af22ea3-aebf-4f52-918d-e985de8913e9",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:3.0d,id:"legacy:e66f3834-72ce-4c87-b766-080c3940a448",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+      minecraft:profile: '{id:[I;-517670834,-1580250097,-1255583716,-27102323],name:"",properties:[{name:"textures",signature:"NaIApUWIv8V4h35yrf7SZamju1QtacIDNZUoae2Oqt0e0vnUFV/6HAmseQumxATCUH9vEM5sjjMduJstzrvRFQ56u+mUU2P2mQkdQJEua6GXZT99glm60/kcbFkzYNcJ0wfdnZaB2Gfcl8zZGIHlFFmScZ8+fN8V+SQth0p6wOrQU9nTqlLEfoy7Zm5rPL+wpVi94zV80DyzkMaf2TxR3Un0ILfH574fTG0AVwz5FHQFpNJt/TUEpeyI8OTEY+9qF8cr1ZJoVi8U1n4ObLkysfB+0icT/7mNDuu0bjjJqxIGiVBWjuXT8nTpBCCxleRv8FtX8M1QIIRcSWXy9lEKoINeRLQCvXdj0b8BBnpKf/1vTVRT+K/up52Xjh9KJ+0cEf3zcAvgLMbNlXlGArzx1AxUO5PzRNOCsbOybv4biinB5vKDjR6rt9BkiftgrZfs5MpRmq8TokOunw7/oJ9bURGXixoAq3Rxuw1MS12YgTlyh9XZigFY9UA3VfEx1JbF7VuHdOe7pE+rF4TM5V1TxTZ4Cs+dWIlDDYDKb6uCL9GP+ySgwb7UYZbRIjBGLKlg1OQSIzZZTv5nLYxrefyCDJnkjzJlDgsWlcni5mnxmUgo5YIBd4FCZwgMxXy32PUtjtOoss3TMsrsBl9J6KFLcepv+wrHLrr+brChzWw1FbQ=",value:"ewogICJ0aW1lc3RhbXAiIDogMTY1OTg5MTQyNjYxMiwKICAicHJvZmlsZUlkIiA6ICJlMTI0Zjg0ZWExY2Y0YzBmYjUyOTUwMWNmZTYyNzM4ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJibG94bWFzdGVyMjAwMCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kMDY1YjQ5NTc3N2JhODQyZDIyZGNhNjYzZTlmNzk2MTdkOGJkOWI5ODNkNDI0ZTM2ZGQ3ZDk5MzA0YmEyNTA4IgogICAgfQogIH0KfQ=="}]}'
+      minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"+7.0
+        к здоровью",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"+0.6
+        к скорости атаки",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"+3
+        к стойкости",underlined:0b}],text:""}]'
+      minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers"]}'
+      minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+      minecraft:custom_name: '{extra:[{bold:1b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+        Д.Хелпера",underlined:0b}],text:""}'
+      minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"dhelper","cloudshards:dhelper_ball":""},"rw_item:id":"shar_dhelper"}'
+    schema_version: 1
+claim-access-line: '&fДоступен &6&lDHELPER'

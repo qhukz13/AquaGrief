@@ -1,0 +1,121 @@
+settings:
+  time: 300
+  minPlayersStart: 2
+
+schedule:
+  timezone: "Europe/Moscow"
+  monday:
+    - '07:45'
+    - '10:45'
+    - '13:45'
+    - '16:45'
+    - '19:45'
+    - '22:45'
+    - '01:45'
+  tuesday:
+    - '07:45'
+    - '10:45'
+    - '13:45'
+    - '16:45'
+    - '19:45'
+    - '22:45'
+    - '01:45'
+  wednesday:
+    - '07:45'
+    - '10:45'
+    - '13:45'
+    - '16:45'
+    - '19:45'
+    - '22:45'
+    - '01:45'
+  thursday:
+    - '07:45'
+    - '10:45'
+    - '13:45'
+    - '16:45'
+    - '19:45'
+    - '22:45'
+    - '01:45'
+  friday:
+    - '07:45'
+    - '10:45'
+    - '13:45'
+    - '16:45'
+    - '19:45'
+    - '22:45'
+    - '01:45'
+  saturday:
+    - '07:45'
+    - '10:45'
+    - '13:45'
+    - '16:45'
+    - '19:45'
+    - '22:45'
+    - '01:45'
+  sunday:
+    - '07:45'
+    - '10:45'
+    - '13:45'
+    - '16:45'
+    - '19:45'
+    - '22:45'
+    - '01:45'
+
+scoreboard:
+  title: "<#fabc00>&lГРИФ #1</#f85a28>"
+  start: "#faa709"
+  end: "#f86126"
+  lines:
+    - ""
+    - "{top_players}"
+    - ""
+    - "{my_position}"
+    - ""
+    - "{event_info_1}"
+    - "{event_info_2}"
+    - " {c}%cloudapi_scoreboard_2% &fЗа: {c}{timer}"
+    - ""
+  playerLine: " {c}%rel_cloudapi_scoreboard_1% &f{player_name}: {c}{score}"
+  lastPlayerSymbol: " {c}%rel_cloudapi_scoreboard_2%&f "
+  myPositionLine: " {c}%rel_cloudapi_scoreboard_2% &f{player_name}: {c}{score}"
+
+events:
+  move:
+    info:
+      - " {c}%cloudapi_scoreboard_1% &fПройдите как можно"
+      - " {c}%cloudapi_scoreboard_1% &fбольше блоков"
+  blocks:
+    info:
+      - " {c}%cloudapi_scoreboard_1% &fСломайте как можно"
+      - " {c}%cloudapi_scoreboard_1% &fбольше блоков"
+  eat:
+    info:
+      - " {c}%cloudapi_scoreboard_1% &fСьешьте как можно"
+      - " {c}%cloudapi_scoreboard_1% &fбольше еды"
+  damage:
+    info:
+      - " {c}%cloudapi_scoreboard_1% &fНанесите как можно"
+      - " {c}%cloudapi_scoreboard_1% &fбольше урона"
+  craft:
+    info:
+      - " {c}%cloudapi_scoreboard_1% &fСкрафтите как можно"
+      - " {c}%cloudapi_scoreboard_1% &fбольше предметов"
+
+reward:
+  command: "rubles add {winner} 500"
+
+messages:
+  usage:
+    - "&bСостязание &8» &f/cloudevents <start|stop|reload>"
+  notify:
+    - "&bСостязание &8» &7Игрок &6{winner} &7победил в состязании"
+    - "&bСостязание &8» &7Он получил приз в размере &6500 &7рублей"
+    - "&bСостязание &8» &7Поздравим победителя"
+  no-winner: "(никто)"
+  start: "&bСостязание &8» &6Ивент запущен"
+  stop: "&bСостязание &8» &6Ивент остановлен"
+  event-not-found: "&bСостязание &8» &cИвент не найден"
+  already-running: "&bСостязание &8» &cСостязание уже запущено"
+  not-running: "&bСостязание &8» &cСостязание не запущено"
+  no-permission: "&bСостязание &8» &cУ вас нет прав"
+  reload-success: "&bСостязание &8» &aКонфиг перезагружен"

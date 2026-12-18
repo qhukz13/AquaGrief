@@ -1,0 +1,19 @@
+spawn:
+  creator: impl
+  world: world_spawn
+  x: 32
+  y: 85
+  z: -8
+  x2: 28
+  y2: 85
+  z2: -8
+  depth: 1
+  direction: NORTH
+  material: SMOOTH_QUARTZ
+  filling: AIR
+  add: 0
+  blinking: true
+  changer: false
+  mode: NORMAL
+  cdt: 0
+  swt: 0

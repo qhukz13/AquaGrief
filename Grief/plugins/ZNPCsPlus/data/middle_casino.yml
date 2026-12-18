@@ -1,0 +1,27 @@
+id: middle_casino
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: a1607cfa-e6d0-42b6-950a-58afe37e1de0
+world: world_spawn
+location:
+  x: 117.5
+  y: 59.0
+  z: -5.5
+  yaw: 90.0
+  pitch: 0.0
+type: player
+properties:
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  force_body_rotation: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTYxOTU3MTgxMjUzNCwKICAicHJvZmlsZUlkIiA6ICIwNjNhMTc2Y2RkMTU0ODRiYjU1MjRhNjQyMGM1YjdhNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJkYXZpcGF0dXJ5IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQ2ZWMwOTQ4M2QyZTgwZGExZTgxYWI4NjhjNzIyZTBhZDBhYWMyYmJkNGNkNWFmNDIyMDhlZjIzNDc3N2Y0ODgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==;yICT50JTfOx0JkaUeS7st5+vlVqn3s0wNwQuqPfNVMYY3XdtvPMYpr7jW5RQ6SqVR8sSoucX7oWLisjW8YVrH9E6p6xUW/Gm7IndsLc8U1Uke1BdjcN90in/cTM+VD5YKk6A9QKIQPwojJPQyM0UHGVkqlt3agOtjLvTsiOZVTZGgmKX/PLHLIcS0vzI9nvbd7ZUw7wl4oGIIUD8LabdprlE/Ss7xU18qmqwQsnq4tZUK5r93lvpTmWrU2c84bGTlpgUcBGki0+/haGU3vv9SZJ3WBSbclshAGz69lIGnJZtcXFcBX7q5ju0qpJzGjOZEwwMkvYPyE4u+QjgmYmqb88LgZRCjbiEj7Y/ECPyBwl/tj7fjk+jw85a6qpXwTvb+jc3xaZlPty1nk/PoMyKKe9HHLxhhLxASgghp6zBScCuYRsXUwzimuwmn7QwpQdCobDOuOafzp4CDh89K84zRnwwBNDuOx5Ut6RSRLCsfbFhNlkOa5nrhtD0p7bHs7oRhdT83ALJxJT3TKc6U47U11VtKq/oCgn4QcYe3JUFzPK6aIBm4TeRiVdVaUtMYJzFlgdQerZfINEy5EAgD845SPXY1T9fl4uKFz7LOBlEU57GPW9qQ1RQ3NbJJFwakW31vEkxVjUGBFshX4IxaL0HSxrmg135kbMIqSkheLFuwVI=;
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+hologram:
+  lines:
+  - '&6&lСТАВКИ ДО 1.000.000'
+actions: []

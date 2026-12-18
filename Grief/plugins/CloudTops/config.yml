@@ -1,0 +1,16 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+
+settings:
+  update-interval: 180
+
+messages:
+  no-perm: '&bCloudTops &7» &cУ вас нет прав'
+  admin-usage: '&bCloudTops &7» &f/cloudtops reload|update'
+  reloaded: '&bCloudTops &7» &aКонфиг перезагружен'
+  updated: '&bCloudTops &7» &aТопы обновлены'

@@ -1,0 +1,32 @@
+location: world_spawn:-39,500:77,000:-5,500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: Топ убийц на сервере <#fabc00>&l%cloudapi_grief%</#f85a28>
+    height: 0.6
+  - content: '%cloudtops_kills_1%'
+    height: 0.3
+  - content: '%cloudtops_kills_2%'
+    height: 0.3
+  - content: '%cloudtops_kills_3%'
+    height: 0.3
+  - content: '%cloudtops_kills_4%'
+    height: 0.3
+  - content: '%cloudtops_kills_5%'
+    height: 0.3
+  - content: '%cloudtops_kills_6%'
+    height: 0.3
+  - content: '%cloudtops_kills_7%'
+    height: 0.3
+  - content: '%cloudtops_kills_8%'
+    height: 0.3
+  - content: '%cloudtops_kills_9%'
+    height: 0.3
+  - content: '%cloudtops_kills_10%'
+    height: 0.3
+  actions: {}

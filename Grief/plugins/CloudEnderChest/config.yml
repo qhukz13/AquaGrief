@@ -1,0 +1,104 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+  itemDatabase: "items"
+
+settings:
+  start-slots: 27
+  max-slots: 54
+  permissions:
+    admin: "cloudenderchest.admin"
+    open: "cloudenderchest.open"
+  commands:
+    back: "enderchestupgrade"
+
+menus:
+  ender:
+    title: "Эндер-Сундук Игрока %player%"
+  rows:
+    title: "%cloudapi_menu_enderchestupgrade%"
+  buy:
+    title: "%cloudapi_menu_enderchestbuy%"
+  items:
+    back:
+      material: "ARROW"
+      name: "&6Назад"
+      lore:
+        - ""
+      model-data: 10002
+      slot: 45
+    for-wipe:
+      material: "REDSTONE"
+      name: "&cУлучшить до след. вайпа"
+      lore:
+        - "&r"
+        - "   &fПокупаемая строка будет доступна"
+        - "   &fдо &cследующего вайпа"
+        - "&r"
+        - "   &fЦена улучшения: &c100 аквиков"
+        - "&r"
+        - "&aНажмите, чтобы улучшить эндерчест"
+      price: 100
+      slot: 21
+    forever:
+      material: "EMERALD"
+      name: "&cУлучшить навсегда"
+      lore:
+        - "&r"
+        - "   &fПокупаемая строка &cНЕ БУДЕТ"
+        - "   &fпропадать после вайпа"
+        - "&r"
+        - "   &fЦена улучшения: &c1000 аквиков"
+        - "&r"
+        - "&aНажмите, чтобы улучшить эндерчест"
+      price: 1000
+      slot: 23
+    unlocked-row:
+      name: "&c%row% Строка"
+      lore:
+        - "&r"
+        - "  &fДанная строка &aразблокирована"
+        - "&r"
+        - "  &fИстечение: &c%time%"
+        - "&r"
+        - "  &fВернитесь в &eЭндер-сундук&f,"
+        - "  &fчтобы положить туда предметы."
+        - "&r"
+    locked-row:
+      name: "&c%row% Строка"
+      lore:
+        - "&r"
+        - "  &fДанная строка &f&cзаблокирована"
+        - "&r"
+        - "  &fЦены разблокировки &c+9 слотов:"
+        - "  &fДо след. вайпа &8- &c100 аквиков"
+        - "  &fНавсегда &f&8- &f&c1000 аквиков"
+        - "&r"
+        - "  &f&cНажмите&f, чтобы увеличить"
+        - "  &fколичество строк в сундуке"
+        - "&r"
+
+messages:
+  no-perm: "&bЭндерчест &7» &cНедостаточно прав"
+  admin-usage: "&bЭндерчест &7» &f/cloudenderchest <give|reload|wipe|resetdb|check>"
+  resetdb-usage: "&bЭндерчест &7» &f/cloudenderchest resetdb"
+  give-usage: "&bЭндерчест &7» &f/cloudenderchest give <ник> <WIPE|FOREVER>"
+  check-usage: "&bЭндерчест &7» &f/cloudenderchest check <ник>"
+  enderchest-limit: "&bЭндерчест &7» &cУ игрока максимальный уровень эндер-сундука"
+  enderchest-busy: "&bЭндерчест &7» &cЭндер-сундук игрока %target% уже открыт. Попробуйте позже"
+  possible-types: "&bЭндерчест &7» &cДоступные типы: WIPE, FOREVER"
+  gived-successfully: "&bЭндерчест &7» &aВы расширили эндер-сундук игрока %target%. Теперь его размер: %size%"
+  wiped-successfully: "&bЭндерчест &7» &aБазы данных были вайпнуты"
+  cleared-successfully: "&bЭндерчест &7» &aБазы данных плагина полностью очищены"
+  not-enough-money: "&bЭндерчест &7» &cНедостаточно аквиков\n&bЭндерчест &7» &fПополнить баланс может администрация сервера"
+  reloaded: "&bЭндерчест &7» &aКонфиг перезагружен"
+  buyed-successfully: "&bЭндерчест &7» &fУспешная покупка"
+  buy-previous-row: "&bЭндерчест &7» &cКупите предыдущую строку"
+  unlocked-row: "&bЭндерчест &7» &cЭта строка уже разблокирована"
+  left-forever: "&cНикогда"
+  left-wipe: "&cВ следующем вайпе"
+  not-bought: "Не куплено"

@@ -1,0 +1,13 @@
+messages:
+  admin-usage: '&f/cloudpvpchest set <default|legendary> / handle <default|legendary> / remove <номер> / list / reload'
+  no-permission: '&cУ вас нет прав'
+  reloaded: '&aКонфиг перезагружен'
+  unknown-type: '&cНеизвестный тип сундука: %type%'
+  list-empty: '&cPvP-сундуки не найдены'
+  list-header: '&6Установленные PvP-сундуки: &f%amount%'
+  list-line: '&c#%number% &7%type% &8- &f%world% %x% %y% %z% &8/ &7до обновления: &f%time%'
+  invalid-number: '&cНомер должен быть числом'
+  chest-not-found: '&cСундук не найден'
+  remove-error: '&cОшибка при удалении сундука'
+  adjacent-normal-chest: '&cОбычный сундук нельзя ставить рядом с PvP-сундуком'
+  save-error: '&cОшибка при сохранении PvP-сундука'

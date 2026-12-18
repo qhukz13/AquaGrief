@@ -1,0 +1,130 @@
+# Plugin Message Prefix
+prefix: '&bАквики &7» '
+
+# Валюта
+currency-singular: рубль
+currency-plural: рублей
+currency-separator: ','
+currency-decimal: .
+number-abbreviation-thousands: тыс
+number-abbreviation-millions: млн
+number-abbreviation-billions: млрд
+
+# Разное
+no-permission: '&cУ вас нет прав для этого'
+only-player: '&cЭту команду может использовать только игрок'
+invalid-amount: '&cСумма должна быть положительным целым числом'
+unknown-player: '&cИгрок не найден: &6%player%'
+unknown-account: '&cАккаунт не найден: &6%account%'
+unknown-command: '&cНеизвестная команда: &6%input%'
+invalid-argument: '&cНеверный аргумент: %message%'
+command-usage: '&cИспользование: &6/%cmd% %args%'
+argument-handler-string: Строка не может быть пустой
+argument-handler-enum: 'Тип %enum% [%input%] не существует'
+argument-handler-enum-list: 'Тип %enum% [%input%] не существует. Доступные типы: %types%'
+argument-handler-value: 'Значение [%input%] недопустимо'
+votifier-voted: '&fСпасибо за голосование на %service% &6%amount% &fдобавлено на ваш баланс'
+leaderboard-empty-entry: Здесь можешь быть ты
+command-cooldown: '&cПодождите перед повторным использованием команды'
+
+# Основная команда
+base-command-color: '&f'
+base-command-help: '&fИспользуйте &6/%cmd% help &fдля просмотра команд'
+
+# Команда Help
+command-help-description: Показывает меню помощи
+command-help-title: '&fДоступные команды:'
+command-help-list-description: '&6/%cmd% %subcmd% %args% &f%desc%'
+command-help-list-description-no-args: '&6/%cmd% %subcmd% %args% &f%desc%'
+
+# Команда Give
+command-give-description: Выдать рубли игроку
+command-give-success: '&6%amount% &f%currency% выдано игроку &6%player%'
+command-give-received: '&fВы получили &6%amount% &f%currency%'
+
+# Команда Give All
+command-giveall-description: Выдать рубли всем игрокам онлайн
+command-giveall-success: '&6%amount% &f%currency% выдано всем игрокам онлайн'
+
+# Команда Take
+command-take-description: Забрать рубли у игрока
+command-take-success: '&6%amount% &f%currency% забрано у игрока &6%player%'
+command-take-taken: ''
+command-take-not-enough: '&cУ игрока &6%player% &cнедостаточно рублей'
+
+# Команда Look
+command-look-description: Посмотреть баланс игрока
+command-look-success: '&fБаланс игрока &6%player% &fсоставляет &6%amount% &f%currency%'
+
+# Команда Pay
+command-pay-description: Перевести рубли игроку
+command-pay-self: '&cВы не можете перевести рубли самому себе'
+command-pay-sent: '&fВы перевели &6%amount% &f%currency% игроку &6%player%'
+command-pay-received: '&fИгрок &6%player% &fперевёл вам &6%amount% &f%currency%'
+command-pay-lacking-funds: '&cУ вас недостаточно %currency%'
+command-pay-minimum-amount: '&cМинимальная сумма перевода: &6%amount% &f%currency%'
+
+# Команда Set
+command-set-description: Установить баланс игроку
+command-set-success: '&6%amount% &f%currency% установлено игроку &6%player%'
+
+# Команда Reset
+command-reset-description: Сбросить баланс игрока
+command-reset-success: '&fБаланс игрока &6%player% &fобнулён'
+
+# Команда Me
+command-me-description: Посмотреть свой баланс
+command-me-success: '&fВаш баланс: &6%amount% ℛ'
+
+# Команда Lead
+command-lead-description: Посмотреть топ игроков
+command-lead-title: '&fТоп игроков &7(Страница #%page%/%pages%)'
+command-lead-entry: '&6%position%). &f%player% &7- &6%amount% %currency%'
+command-lead-usage: '&cНеверная страница топа'
+
+# Команда Broadcast
+command-broadcast-description: Показать баланс игрока всем
+command-broadcast-message: '&fИгрок &6%player% &fимеет &6%amount% &f%currency%'
+
+# Команда Reload
+command-reload-description: Перезагрузить плагин
+command-reload-reloaded: '&aКонфигурация и языковые файлы были перезагружены'
+
+# Команда Export
+command-export-description: Экспортировать данные в storage.yml
+command-export-success: '&aДанные успешно экспортированы в storage.yml'
+command-export-warning: '&cВнимание: файл storage.yml уже существует. Если хотите перезаписать его, используйте &6/points export confirm&c'
+
+# Команда Import
+command-import-description: Импортировать данные из storage.yml
+command-import-success: '&aДанные успешно импортированы из storage.yml'
+command-import-no-backup: '&cНе удалось импортировать: storage.yml не существует. Вы можете создать его командой &6/points export&c'
+command-import-warning: '&cВнимание: эта операция удалит все данные из активной базы данных и заменит их содержимым storage.yml. Текущий тип базы данных: &6&o&l%type%&c. Если вы уверены, используйте &6/points import confirm&c'
+
+# Команда Convert
+command-convert-description: Импорт валюты из другого плагина
+command-convert-invalid: '&6%plugin% &cне является поддерживаемым плагином'
+command-convert-invalid-currency: '&6%currency% &cне является допустимой валютой'
+command-convert-currency-required: '&cВы должны указать валюту для конвертации'
+command-convert-success: '&aДанные валюты из &6%plugin% &aконвертируются'
+command-convert-failure: '&cПроизошла ошибка при конвертации данных. Проверьте консоль'
+command-convert-warning: '&cВнимание: эта операция удалит все данные из активной базы данных и заменит их данными из &6%plugin%&c. Если вы уверены, используйте &6/points convert %plugin% confirm&c'
+command-convert-warning-currency: '&cВнимание: эта операция удалит все данные из активной базы данных и заменит их данными из &6%plugin%&c. Если вы уверены, используйте &6/points convert %plugin% %currency% confirm&c'
+
+# Команда Account
+command-account-description: Создать или удалить аккаунт
+command-account-create-success: '&aАккаунт &6%account% &aуспешно создан'
+command-account-create-exists: '&cНе удалось создать аккаунт. Аккаунт &6%account% &cуже существует'
+command-account-create-name-invalid: '&cИмя аккаунта должно содержать от 3 до 16 символов и состоять только из букв, цифр и _'
+command-account-delete-success: '&aАккаунт &6%account% &aуспешно удалён'
+command-account-delete-does-not-exist: '&cАккаунт &6%account% &cне существует'
+command-account-delete-warning: '&cВнимание: эта операция удалит все данные аккаунта &6%account%&c. Если вы уверены, используйте &6/points account delete %account% confirm&c'
+
+# Команда Import Legacy
+command-importlegacy-description: Импортировать старую таблицу
+command-importlegacy-success: '&aСтарые данные из &6%table% &aуспешно импортированы'
+command-importlegacy-failure: '&cНе удалось импортировать данные из &6%table%&c. Таблица существует?'
+command-importlegacy-only-mysql: '&cЭта команда доступна только при включённом MySQL'
+
+# Команда Version
+command-version-description: Показать информацию о версии PlayerPoints

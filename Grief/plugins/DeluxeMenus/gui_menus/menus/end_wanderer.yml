@@ -1,0 +1,289 @@
+menu_title: '%cloudapi_menu_end_warderer%'
+size: 54
+items:
+  info:
+    material: BUBBLE_CORAL
+    enchantments:
+      - PROTECTION_ENVIRONMENTAL;1
+    item_flags: [HIDE_ENCHANTS]
+    model_data: 100
+    slot: 4
+    display_name: '&6Информация'
+    lore:
+      - ''
+      - '&fСобирайте &5Осколки Энда'
+      - '&fв новых строениях ЭндерМира — Корабле и Башне.'
+      - ''
+      - '&fА затем обменивайте их на нужные'
+      - '&fВам &5предметы &fили &5зелья.'
+      - ''
+
+  axe:
+    material: NETHERITE_AXE
+    model_data: 105
+    item_flags: [HIDE_ATTRIBUTES]
+    slot: 21
+    display_name: '&d&lЭндер-Топор'
+    lore:
+      - '&7Заговор огня II'
+      - '&7Острота VI'
+      - '&7Прочность III'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 25 &5Осколков Энда'
+      - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%cloudendershards_balance%'
+          output: 25
+          deny_commands:
+          - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%cloudendershards_balance%&7, нужно &e25'
+    click_commands:
+    - '[message] &5Странник &7» &fУспешная покупка!'
+    - '[console] cloudendershards take %player_name% 25'
+    - '[console] si give эндер_топор 1 %player_name%'
+    - '[refresh]'
+
+  trap:
+    material: HEART_OF_THE_SEA
+    model_data: 101
+    slot: 22
+    display_name: '&5&lЭндер Ловушка'
+    lore:
+      - '&CПроклятие утраты'
+      - ''
+      - '&7При нажатии ПКМ:'
+      - '&7Ставит ловушку вокруг игрока'
+      - '&9Запрещает телепортацию хорусом и перлами'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 10 &5Осколков Энда'
+      - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%cloudendershards_balance%'
+          output: 10
+          deny_commands:
+          - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%cloudendershards_balance%&7, нужно &e10'
+    click_commands:
+    - '[message] &5Странник &7» &fУспешная покупка!'
+    - '[console] cloudendershards take %player_name% 10'
+    - '[console] si give эндер_ловушка 1 %player_name%'
+    - '[refresh]'
+ 
+  helmet:
+    material: GOLDEN_HELMET
+    item_flags: [HIDE_ATTRIBUTES]
+    slot: 23
+    display_name: '&e&lНерушимый Шлем'
+    lore:
+      - '&7Защита V'
+      - '&7Подводное дыхание III'
+      - '&cПроклятие утраты'
+      - '&9Неразрушаемый'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 35 &5Осколков Энда'
+      - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%cloudendershards_balance%'
+          output: 35
+          deny_commands:
+          - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%cloudendershards_balance%&7, нужно &e35'
+    click_commands:
+    - '[message] &5Странник &7» &fУспешная покупка!'
+    - '[console] cloudendershards take %player_name% 35'
+    - '[console] si give нерушимый_шлем 1 %player_name%'
+    - '[refresh]'
+
+  speed:
+    display_name: '&bСкорость II'
+    slot: 37
+    material: POTION
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&fПолучить &bСкорость II &fна &b1 час'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 15 &5Осколков Энда'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%cloudendershards_balance%'
+          output: 15
+          deny_commands:
+          - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%cloudendershards_balance%&7, нужно &e15'
+    click_commands:
+    - '[message] &5Странник &7» &fУспешная покупка!'
+    - '[console] cloudendershards take %player_name% 15'
+    - '[console] effect give %player_name% speed 3600 1'
+    - '[refresh]'
+
+  invisibility:
+    display_name: '&bНевидимость'
+    slot: 38
+    material: POTION
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&fПолучить &bНевидимость &fна &b1 час'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 15 &5Осколков Энда'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%cloudendershards_balance%'
+          output: 15
+          deny_commands:
+          - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%cloudendershards_balance%&7, нужно &e15'
+    click_commands:
+    - '[message] &5Странник &7» &fУспешная покупка!'
+    - '[console] cloudendershards take %player_name% 15'
+    - '[console] effect give %player_name% invisibility 3600 0'
+    - '[refresh]'
+
+  fire_resistance:
+    display_name: '&bОгнестойкость'
+    slot: 39
+    material: POTION
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&fПолучить &bОгнестойкость II &fна &b1 час'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 15 &5Осколков Энда'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%cloudendershards_balance%'
+          output: 15
+          deny_commands:
+          - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%cloudendershards_balance%&7, нужно &e15'
+    click_commands:
+    - '[message] &5Странник &7» &fУспешная покупка!'
+    - '[console] cloudendershards take %player_name% 15'
+    - '[console] effect give %player_name% fire_resistance 3600 1'
+    - '[refresh]'
+
+  luck:
+    display_name: '&bУдача'
+    slot: 40
+    material: POTION
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&fПолучить &bУдача &fна &b1 час'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 10 &5Осколков Энда'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%cloudendershards_balance%'
+          output: 10
+          deny_commands:
+          - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%cloudendershards_balance%&7, нужно &e10'
+    click_commands:
+    - '[message] &5Странник &7» &fУспешная покупка!'
+    - '[console] cloudendershards take %player_name% 10'
+    - '[console] effect give %player_name% luck 3600 0'
+    - '[refresh]'
+
+  jump_boost:
+    display_name: '&bПрыгучесть'
+    slot: 41
+    material: POTION
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&fПолучить &bПрыгучесть &fна &b1 час'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 15 &5Осколков Энда'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%cloudendershards_balance%'
+          output: 15
+          deny_commands:
+          - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%cloudendershards_balance%&7, нужно &e15'
+    click_commands:
+    - '[message] &5Странник &7» &fУспешная покупка!'
+    - '[console] cloudendershards take %player_name% 15'
+    - '[console] effect give %player_name% jump_boost 3600 0'
+    - '[refresh]'
+
+  regeneration:
+    display_name: '&bРегенерация II'
+    slot: 42
+    material: POTION
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&fПолучить &bРегенерация II &fна &b1 час'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 25 &5Осколков Энда'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%cloudendershards_balance%'
+          output: 25
+          deny_commands:
+          - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%cloudendershards_balance%&7, нужно &e25'
+    click_commands:
+    - '[message] &5Странник &7» &fУспешная покупка!'
+    - '[console] cloudendershards take %player_name% 25'
+    - '[console] effect give %player_name% regeneration 3600 1'
+    - '[refresh]'
+
+  strength:
+    display_name: '&bСила II'
+    slot: 43
+    material: POTION
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&fПолучить &bСила II &fна &b1 час'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 15 &5Осколков Энда'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%cloudendershards_balance%'
+          output: 15
+          deny_commands:
+          - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%cloudendershards_balance%&7, нужно &e15'
+    click_commands:
+    - '[message] &5Странник &7» &fУспешная покупка!'
+    - '[console] cloudendershards take %player_name% 15'
+    - '[console] effect give %player_name% strength 3600 1'
+    - '[refresh]'

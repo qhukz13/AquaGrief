@@ -1,0 +1,936 @@
+shards:
+  green_tea:
+    name: §2§lЧашка Зелёного Чая
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-423883587,-1891350925,-1323055113,1283740280],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDIxNjhkZmM1MTNjMzFiMWUxYzJkODUzZTgxNjkwMTUzODFjODM3OGVlZTIyNGFlNmRiYjFlMTI0ODVlOWE5OCJ9fX0="}]}'
+        minecraft:attribute_modifiers: '[{amount:10.0d,id:"legacy:5176c851-1dec-49ce-9481-742ae5e8e721",operation:"add_value",slot:"offhand",type:"minecraft:luck"},{amount:20.0d,id:"legacy:7431f835-f2a6-4f0a-bc06-bd45d3fb7d3d",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:0.2d,id:"legacy:5f90784d-4644-4a96-93ff-b6fb0a8966ee",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"dark_green",italic:0b,obfuscated:0b,strikethrough:0b,text:"Чашка
+          Зелёного Чая",underlined:0b}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"green_tea","cloudshards:green_tea_ball":""},"rw_item:id":"season_4"}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: green_tea
+  bunny:
+    name: §8§lШар BUNNY
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:0.21d,id:"legacy:b32a8d81-c908-47cb-ab04-5c9b82d12edd",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"},{amount:3.9d,id:"legacy:be018bfa-f9f0-4b64-b912-73c7dfaf3baf",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+        minecraft:profile: '{id:[I;-710010162,-1864743471,-1161606683,1290310940],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGNhMDNmN2U2Mzg1MTJjNzBhNDRjNDI5OTQyZTc4YzM2YTNkYWY5ZDBhNTMyOThhOWU4NjYyYzJiNjMyZTEyOSJ9fX0="}]}'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Огнестойкость",underlined:0b}],text:""}]'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          BUNNY",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"bunny_ball","cloudshards:ball_meta":"bunny","cloudshards:bunny_ball":""}}'
+      schema_version: 1
+    modelData: 5101
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: bunny
+  cobra:
+    name: §2§lГолова Кобры
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-547408482,1599094980,-1115878118,1111329175],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRhMjgxM2Q0ZjVhY2Q2OWVkNTkwYzFkOGE0NDJiNTk1NTE5ZGNiYzBlMTcxOThhZGZhYWFhZjE1Zjg5YjAifX19"}]}'
+        minecraft:attribute_modifiers: '[{amount:3.0d,id:"legacy:cac3c5ec-1508-4d14-825d-628941dbea03",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:0.4d,id:"legacy:17795908-2efe-4eec-a1c0-31a5a0138e8c",operation:"add_value",slot:"offhand",type:"minecraft:attack_speed"},{amount:2.5d,id:"legacy:7d947872-0b8b-441e-9348-e1a435ee465f",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Когда
+          во второй руке:",underlined:0b}],text:""},{extra:[" ",{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+3.0
+          к Урону",underlined:0b}],text:""},{extra:[" ",{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+20%
+          к Скорости атаки",underlined:0b}],text:""},{extra:[" ",{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+2.5
+          к Стойкости",underlined:0b}],text:""},{extra:[" ",{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"Отравляет
+          врагов ядом",underlined:0b}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers"]}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"dark_green",italic:0b,obfuscated:0b,strikethrough:0b,text:"Голова
+          Кобры",underlined:0b}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"cobra_ball","cloudshards:ball_meta":"cobra","cloudshards:cobra_ball":""}}'
+      schema_version: 1
+    modelData: 5102
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: cobra
+  dhelper:
+    name: §6§lШар Д.Хелпера
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:0.599d,id:"legacy:348740eb-c095-4dfd-b8bc-17d0483dcfa0",operation:"add_value",slot:"offhand",type:"minecraft:attack_speed"},{amount:7.0d,id:"legacy:6af22ea3-aebf-4f52-918d-e985de8913e9",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:3.0d,id:"legacy:e66f3834-72ce-4c87-b766-080c3940a448",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+        minecraft:profile: '{id:[I;-517670834,-1580250097,-1255583716,-27102323],name:"",properties:[{name:"textures",signature:"NaIApUWIv8V4h35yrf7SZamju1QtacIDNZUoae2Oqt0e0vnUFV/6HAmseQumxATCUH9vEM5sjjMduJstzrvRFQ56u+mUU2P2mQkdQJEua6GXZT99glm60/kcbFkzYNcJ0wfdnZaB2Gfcl8zZGIHlFFmScZ8+fN8V+SQth0p6wOrQU9nTqlLEfoy7Zm5rPL+wpVi94zV80DyzkMaf2TxR3Un0ILfH574fTG0AVwz5FHQFpNJt/TUEpeyI8OTEY+9qF8cr1ZJoVi8U1n4ObLkysfB+0icT/7mNDuu0bjjJqxIGiVBWjuXT8nTpBCCxleRv8FtX8M1QIIRcSWXy9lEKoINeRLQCvXdj0b8BBnpKf/1vTVRT+K/up52Xjh9KJ+0cEf3zcAvgLMbNlXlGArzx1AxUO5PzRNOCsbOybv4biinB5vKDjR6rt9BkiftgrZfs5MpRmq8TokOunw7/oJ9bURGXixoAq3Rxuw1MS12YgTlyh9XZigFY9UA3VfEx1JbF7VuHdOe7pE+rF4TM5V1TxTZ4Cs+dWIlDDYDKb6uCL9GP+ySgwb7UYZbRIjBGLKlg1OQSIzZZTv5nLYxrefyCDJnkjzJlDgsWlcni5mnxmUgo5YIBd4FCZwgMxXy32PUtjtOoss3TMsrsBl9J6KFLcepv+wrHLrr+brChzWw1FbQ=",value:"ewogICJ0aW1lc3RhbXAiIDogMTY1OTg5MTQyNjYxMiwKICAicHJvZmlsZUlkIiA6ICJlMTI0Zjg0ZWExY2Y0YzBmYjUyOTUwMWNmZTYyNzM4ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJibG94bWFzdGVyMjAwMCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kMDY1YjQ5NTc3N2JhODQyZDIyZGNhNjYzZTlmNzk2MTdkOGJkOWI5ODNkNDI0ZTM2ZGQ3ZDk5MzA0YmEyNTA4IgogICAgfQogIH0KfQ=="}]}'
+        minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"+7.0
+          к здоровью",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"+0.6
+          к скорости атаки",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"+3
+          к стойкости",underlined:0b}],text:""}]'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Д.Хелпера",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers"]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"dhelper","cloudshards:dhelper_ball":""},"rw_item:id":"shar_dhelper"}'
+      schema_version: 1
+    modelData: 5103
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: dhelper
+  dracula:
+    name: §c§lГолова Дракулы
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-508385900,1989692854,-1861010143,685463060],name:"",properties:[{name:"textures",value:"ewogICJ0aW1lc3RhbXAiIDogMTY2NzAwNTExMDk4MCwKICAicHJvZmlsZUlkIiA6ICI1YjcyYmU5MGZiYjg0OGNiODFiZTNhMGVlNmNlOGUzZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJHb3JuZSIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yZTlhYzBjYzA1ZjUyODA1MTBmOTE2NzIxZDc4ODI5NTVjNjgzMTRjODkxNzBkZTgzNWQzZDMxNjQwNjAzZTliIgogICAgfQogIH0KfQ=="}]}'
+        minecraft:attribute_modifiers: '[{amount:4.5d,id:"legacy:e60b08a3-0b6c-4427-a60a-73ff1ed1d028",operation:"add_value",slot:"offhand",type:"minecraft:armor"},{amount:2.0d,id:"legacy:2265676b-b0a7-447a-b454-219c88b688f5",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:8.0d,id:"legacy:e446fdc1-580a-49e7-a66e-7b55c7a43b9d",operation:"add_value",slot:"offhand",type:"minecraft:max_health"}]'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Вампиризм",underlined:0b}],text:""}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Голова
+          Дракулы",underlined:0b}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"dracula_ball","cloudshards:ball_meta":"dracula","cloudshards:dracula_ball":""}}'
+      schema_version: 1
+    modelData: 5105
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: dracula
+  hydra:
+    name: §a§lГолова Гидры
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:5.0d,id:"legacy:a1e0974c-a7fc-4040-b532-0fdefab61a0c",operation:"add_value",slot:"offhand",type:"minecraft:armor"},{amount:10.0d,id:"legacy:c0614a86-db42-4315-83e0-480b1b4730ef",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:0.2d,id:"legacy:5214cb05-578a-4a65-8c10-d1cf175072a7",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"}]'
+        minecraft:profile: '{id:[I;-182249171,978603207,-1830213478,1190727371],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTg5ZTgwNWJkNmYxNmVjYzI0NTJhZGQxOGU4Zjg2YTIxN2RlNjZmYjRiY2U0MTkwNDZmMWI5NjExYWJkOGYifX19"}]}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"Голова
+          Гидры",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"hydra","cloudshards:hydra_ball":""},"rw_item:id":"shar_hydra"}'
+      schema_version: 1
+    modelData: 5104
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: hydra
+  rabbit:
+    name: §e§lПасхальное яйцо
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-1515986748,-1273999939,-1580337457,-1039990142],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGYyYTUxNzM4NzkwNDMyOTAxNmE4ZTI1NmM0YjU1MTkyYTZjOWIxNzIwZTQ5YjVhNDQwMTkyNzZjOWMyZmJiMyJ9fX0="}]}'
+        minecraft:attribute_modifiers: '[{amount:5.5d,id:"legacy:bbf2a99a-4b33-4c6f-b0d1-e929cd4d55f0",operation:"add_value",slot:"offhand",type:"minecraft:armor"},{amount:3.0d,id:"legacy:ddd090c9-7aa9-4384-87c6-0c8b6506bd55",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:6.0d,id:"legacy:f4ac282b-c7be-41b0-b381-febbdf4b9938",operation:"add_value",slot:"offhand",type:"minecraft:max_health"}]'
+        minecraft:lore: '[{extra:[{bold:0b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Когда
+          во второй руке:",underlined:0b}],text:""},{extra:[{bold:0b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"+3
+          к урону",underlined:0b}],text:""},{extra:[{bold:0b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"+5.5
+          к стойкости",underlined:0b}],text:""},{extra:[{bold:0b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"+6
+          к здоровью",underlined:0b}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers"]}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"Пасхальное
+          яйцо",underlined:0b}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"rabbit","cloudshards:rabbit_ball":""},"rw_item:id":"shar_rabbit"}'
+      schema_version: 1
+    modelData: 5106
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: rabbit
+  god:
+    name: §f§lШАР БОГА
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:3.0d,id:"legacy:dd55ef5a-cb19-4afc-ab61-0acb86f2f7ff",operation:"add_value",slot:"offhand",type:"minecraft:armor"},{amount:0.25d,id:"legacy:49ff474e-4772-4c00-aac1-5fe668b04aa2",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"},{amount:2.7d,id:"legacy:f46504df-3a96-4c38-9924-88f791eceb66",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"}]'
+        minecraft:profile: '{id:[I;-1776482730,1767852046,-1527864694,1292847257],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjZkNDI3YTg5YzRjYmZkOTk4ODI2YzY0MjViNjNiZmM3ZmJkMmVkZjgxZWI3ZjUyODE4NmJlNjZjNTQ1ZTc5In19fQ=="}]}'
+        minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Когда
+          во второй руке",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии SHIFT:",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Сопротивление
+          III (00:06)",underlined:0b}],text:""}]'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"ШАР
+          БОГА",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"god_ball","cloudshards:ball_meta":"god","cloudshards:god_ball":""}}'
+      schema_version: 1
+    modelData: 5108
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: god
+  pegas:
+    name: §b§lГолова Пегаса
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-684449654,-1503571996,-1294173563,-1838206265],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmU3OGM0NzYyNjc0ZGRlOGIxYTVhMWU4NzNiMzNmMjhlMTNlN2MxMDJiMTkzZjY4MzU0OWIzOGRjNzBlMCJ9fX0="}]}'
+        minecraft:attribute_modifiers: '[{amount:3.5d,id:"legacy:d11ee4cc-c379-4ad0-ae10-2f281f742f84",operation:"add_value",slot:"offhand",type:"minecraft:armor"},{amount:7.0d,id:"legacy:6d0608d9-ec73-4654-ba8d-1949a42e6bcb",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:2.5d,id:"legacy:6799d2c6-513d-4cbc-adef-401ed4d95cff",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:0.2d,id:"legacy:5d9db16a-b2ea-4b9b-a2e3-0da812f74a62",operation:"add_value",slot:"offhand",type:"minecraft:attack_speed"}]'
+        minecraft:lore: '[{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии на SHIFT:",underlined:0b}],text:""},{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Вы
+          получаете СКОРОСТЬ III (0:10)",underlined:0b}],text:""}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Голова
+          Пегаса",underlined:0b}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"pegas_ball","cloudshards:ball_meta":"pegas","cloudshards:pegas_ball":""}}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: pegas
+  vampire:
+    name: §c§lГолова Вампира
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:4.5d,id:"legacy:1fb33551-b028-437b-a9e8-8cdd001d031b",operation:"add_value",slot:"offhand",type:"minecraft:armor"},{amount:10.0d,id:"legacy:31f247b8-7b95-44b3-ad03-f7a6634b32af",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:2.0d,id:"legacy:d1979a6e-db73-48e9-aed1-5af895261224",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"}]'
+        minecraft:profile: '{id:[I;-33767296,-837269153,-1124992785,295809906],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjVhNzAwNzAwN2Q1YTM5NmQ2MDQ5YzcxYWI2ZmY1ZmVkYjZjYTNlMTc1M2IzZmQ2ZjEzYmI2OTQ2YTdlMGRhZiJ9fX0="}]}'
+        minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Вампиризм",underlined:0b}],text:""}]'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Голова
+          Вампира",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"vampire_ball","cloudshards:ball_meta":"vampire","cloudshards:vampire_ball":""}}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: vampire
+  tiger:
+    name: §6§lТигринная голова
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;1656447023,343492459,-1177365473,-1267449766],name:"",properties:[{name:"textures",signature:"uA3Lxl0eB1xzoOOeyrpA0WAIQ+ji7zZukwh80ySuxcprvSeekWzddsVmKhxyDyqjGjMcWnpxV9WN5iTr1/8n4Pv60c7iW88DayM2IhjdAOoAnyd7RmXwJaF2WE5zhqu0gNAWeOZhpETQ6fSXWWUKmLDCPrEJEg/J84VEYyzyBgY8Ahh12UgmvbcDT6apwJNR5cPxszfLOQyXxTh+GKy3OhDfgZWuztKBxoMsQQ8vbr3F8GlklK/9/vGzXd26odR09/Q4ajF1zKAoW26CJx5P6K1EFlPio/3/CUBwelh/zo2Nk25qMEVwjipxGqWi2tgCG9Sq9sWN4pfniZ2LDA4Qvz/jPuyAxcmjA4u2Sg37SNWuJ+cLIww19FZSF9RFTjuvyKC5zUY7UbdfZtgydJXZwOomiKY11RA5IHcsOlHYki1atbNBEln3RH2WQ/58skqkazDbVPxKTyZ7ngAcyKV4ComLKT4wKWCL/GGXKbdCnbavrtpwdFcakSsERd5xvgduHBM2krj2gfTEqHrPGvO2QzOLY27jR6VQ4yIKlKJFCbAEjH0o1/tpXoIb0SO1bQd7CJXJQ9/8XZudg8kYm7lQHrPyFJLiRtxvxyNws2wmWoDwEKDgKwNlRdmy9eHVQyBIy3slDP3in2M+1rMdFBwvajfWecC4FMGtxJ/1FwzlbQs=",value:"ewogICJ0aW1lc3RhbXAiIDogMTY0MDM0NTUwMTk5MSwKICAicHJvZmlsZUlkIiA6ICI2MmJiNjAyZjE0Nzk0NzZiYjlkMmQ0MWZiNDc0NDA1YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTb2NpYWxpc21vIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJjMTYyYzE2ZTAxNDMzYjNkYTY2NzRkNjQyYzNlYWI0YmU5ZTZkNzFlMjBhMzMyNTU2NGM0ZDAzYTgxMjYwNmEiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIzNDBjMGUwM2RkMjRhMTFiMTVhOGIzM2MyYTdlOWUzMmFiYjIwNTFiMjQ4MWQwYmE3ZGVmZDYzNWNhN2E5MzMiCiAgICB9CiAgfQp9"}]}'
+        minecraft:attribute_modifiers: '[{amount:2.5d,id:"legacy:d97bab60-e848-4db8-b975-69000d7ccf7f",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:0.25d,id:"legacy:8c7266c9-6799-410f-9fbe-3035b7fe5b5a",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"},{amount:2.0d,id:"legacy:717f5af9-cd81-4345-bf99-859b27877050",operation:"add_value",slot:"offhand",type:"minecraft:max_health"}]'
+        minecraft:lore: '[{extra:[{bold:0b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Когда
+          во второй руке:",underlined:0b}],text:""},{extra:[{bold:0b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"+2.5
+          к урону",underlined:0b}],text:""},{extra:[{bold:0b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"+25%
+          к скорости",underlined:0b}],text:""},{extra:[{bold:0b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"+1
+          здоровье",underlined:0b}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers"]}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"Тигринная
+          голова",underlined:0b}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"tiger","cloudshards:tiger_ball":""},"rw_item:id":"shar_tiger"}'
+      schema_version: 1
+    modelData: 5107
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: tiger
+  fire:
+    name: §c§lШар Огня
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:2.5d,id:"legacy:e04ffeaf-d4aa-4275-a48d-6605be366a7c",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:0.3d,id:"legacy:9d43c4e3-9e91-427b-a09e-3586a949d570",operation:"add_value",slot:"offhand",type:"minecraft:attack_speed"},{amount:4.0d,id:"legacy:a27abc74-eae0-45e6-bea9-f2263fe72a66",operation:"add_value",slot:"offhand",type:"minecraft:max_health"}]'
+        minecraft:profile: '{id:[I;30617025,1063210109,-2044431892,-1313034164],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Когда
+          в руке",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Огнеупорность",underlined:0b}],text:""}]'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Огня",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_model_data: '{floats:[5003.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"fire_ball","cloudshards:ball_meta":"fire","cloudshards:fire_ball":""}}'
+      schema_version: 1
+    modelData: 5003
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: fire
+  water:
+    name: §9§lШар Воды
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;1364903174,-1854322330,-1748318069,-1810937902],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:attribute_modifiers: '[{amount:0.3d,id:"legacy:5e8e6c22-c251-4750-8707-ca499ea60c1e",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"},{amount:12.0d,id:"legacy:ec6e5298-4af4-418f-8959-5d5db866d168",operation:"add_value",slot:"offhand",type:"minecraft:max_health"}]'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Когда
+          во второй руке",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии SHIFT:",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Подводное
+          дыхание (01:00)",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Грация
+          дельфина (00:10)",underlined:0b}],text:""}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"blue",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Воды",underlined:0b}],text:""}'
+        minecraft:custom_model_data: '{floats:[5005.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"water_ball","cloudshards:ball_meta":"water","cloudshards:water_ball":""}}'
+      schema_version: 1
+    modelData: 5005
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: water
+  air:
+    name: §f§lШар Воздуха
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:2.3d,id:"legacy:b01e8f6f-644e-464e-9623-12921c8c4189",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:0.35d,id:"legacy:96a0d16e-8938-456c-b30d-4abef131af63",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"},{amount:1.5d,id:"legacy:ae24a4c4-40fd-422f-9042-948208655253",operation:"add_value",slot:"offhand",type:"minecraft:attack_knockback"}]'
+        minecraft:profile: '{id:[I;212744515,1081952734,-2055109303,1683650891],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Когда
+          во второй руке",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии SHIFT:",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Левитация
+          II (00:08)",underlined:0b}],text:""}]'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Воздуха",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_model_data: '{floats:[5001.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"air_ball","cloudshards:air_ball":"","cloudshards:ball_meta":"air"}}'
+      schema_version: 1
+    modelData: 5001
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: air
+  order:
+    name: §d§lШар Порядка
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;1960588735,-389525879,-1798732778,-1470975727],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:attribute_modifiers: '[{amount:0.15d,id:"legacy:0e82b3b0-cdc5-438e-ba99-8aa394351ac9",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"},{amount:20.0d,id:"legacy:5757de70-b9c6-4cfa-9bf5-bcd7a9e801ec",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:2.0d,id:"legacy:7e8d347c-0296-4af0-a505-2e851a379f07",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Когда
+          во второй руке",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии SHIFT:",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Регенерация
+          II (00:08)",underlined:0b}],text:""}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Порядка",underlined:0b}],text:""}'
+        minecraft:custom_model_data: '{floats:[5006.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"order_ball","cloudshards:ball_meta":"order","cloudshards:order_ball":""}}'
+      schema_version: 1
+    modelData: 5006
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: order
+  light:
+    name: §e§lШар Света
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:2.0d,id:"legacy:8c1ee2b5-de85-48c0-8bf5-1571ff6b63f5",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:3.5d,id:"legacy:c8619f88-4901-4fb4-9a77-69b99a20aee4",operation:"add_value",slot:"offhand",type:"minecraft:luck"},{amount:3.0d,id:"legacy:00978198-bbb2-47b0-9a39-8c5a27c2131d",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+        minecraft:profile: '{id:[I;-451085211,-1837872137,-1830234202,-1834450042],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Когда
+          во второй руке",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии SHIFT:",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"В
+          радиусе 16 блоков",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Светлячок
+          (01:00)",underlined:0b}],text:""}]'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Света",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_model_data: '{floats:[5004.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"light_ball","cloudshards:ball_meta":"light","cloudshards:light_ball":""}}'
+      schema_version: 1
+    modelData: 5004
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: light
+  earth:
+    name: §6§lШар Земли
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-40460722,1412251697,-2044108695,-1393612371],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:attribute_modifiers: '[{amount:4.0d,id:"legacy:4ff57226-9b43-461e-9212-bebe98725b13",operation:"add_value",slot:"offhand",type:"minecraft:armor_toughness"},{amount:2.0d,id:"legacy:f98c13e4-7044-4aec-aa31-630d9015fb97",operation:"add_value",slot:"offhand",type:"minecraft:knockback_resistance"},{amount:4.5d,id:"legacy:d2ab5105-9ee6-4959-bc5e-cb3254276009",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Когда
+          во второй руке",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии SHIFT:",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Спешка
+          II (00:08)",underlined:0b}],text:""}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Земли",underlined:0b}],text:""}'
+        minecraft:custom_model_data: '{floats:[5002.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"earth_ball","cloudshards:ball_meta":"earth","cloudshards:earth_ball":""}}'
+      schema_version: 1
+    modelData: 5002
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: earth
+  chaos:
+    name: §5§lШар Хаоса
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:3.0d,id:"legacy:2b0934a7-f92b-43ae-8a27-5bd9297500e9",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:0.4d,id:"legacy:c7180ea5-6bd6-422f-b021-c26d5a07ec11",operation:"add_value",slot:"offhand",type:"minecraft:attack_speed"},{amount:10.0d,id:"legacy:37ce5e36-420b-44bc-bbcb-45a5122892e0",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:2.5d,id:"legacy:e217ae70-30b0-480f-ac98-3b78c7da76bb",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+        minecraft:profile: '{id:[I;-1974109737,-590460373,-1337973418,-289584941],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Когда
+          во второй руке",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии SHIFT:",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"В
+          радиусе 8 блоков",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Слабость
+          II (00:10)",underlined:0b}],text:""}]'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Хаоса",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_model_data: '{floats:[5007.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"chaos_ball","cloudshards:ball_meta":"chaos","cloudshards:chaos_ball":""}}'
+      schema_version: 1
+    modelData: 5007
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: chaos
+  pepsi:
+    name: §9§lШар Пепси
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-1538883244,-1057378200,1020329384,53423729],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJiYWU2ZGY5OWRjODJiZWFmNDlkMDY0ZGY3NGExYmJjMTVlOGUzNzY1MzMyNzY5MTJjOGM4ZmU1OWNiNGY0In19fQ=="}]}'
+        minecraft:attribute_modifiers: '[{amount:0.3d,id:"legacy:3935fb22-50b0-4cfe-9e3a-a6c7cb792b8b",operation:"add_value",slot:"offhand",type:"minecraft:attack_speed"},{amount:2.0d,id:"legacy:ae5e2a36-63cc-4c7a-bede-0dddcc635026",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:-0.25d,id:"legacy:baca1c80-9e15-49cb-a2c3-ff9038eab797",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"blue",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Пепси",underlined:0b}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"pepsi","cloudshards:pepsi_ball":""},"rw_item:id":"season_5"}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: pepsi
+  spider:
+    name: §c§lГолова Человека-Паука
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:2.5d,id:"legacy:9bf3db54-aac4-4642-a370-2d03bb0ff517",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:0.25d,id:"legacy:90bd894f-6027-48fd-95dc-89c8a4c2ef04",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"},{amount:0.3d,id:"legacy:764de0ac-d989-441c-8a3c-5b0d5845c6d6",operation:"add_value",slot:"offhand",type:"minecraft:attack_speed"},{amount:-8.0d,id:"legacy:4ea9cc44-dd6c-4c5f-b249-dbc2807bfed0",operation:"add_value",slot:"offhand",type:"minecraft:max_health"}]'
+        minecraft:profile: '{id:[I;2080793942,-524468218,-1541115779,1949756395],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTc0MGM5ZjkxYmM5YmFiYzYzM2JmYWQ0NWNhNWFkOWU5ZDYyZDk0YjdkNDM1OTM2OWYyNTBhOGI2NjA4In19fQ=="}]}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Голова
+          Человека-Паука",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"spider","cloudshards:spider_ball":"","cloudshards:spiderman_ball":''""''},"rw_item:id":"spiderman_head"}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: spider
+  redbull:
+    name: '§b§lШар Ред§4§lБулла '
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-892609184,-938653457,-1213534433,959917515],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTBlNDVjNDI1NzU2M2FkYTYzNGM3YTdjZjE2NjQxMDk4MjljNjE1ZGZhNDFhZGM2MzE3ZWNjOWYxM2FkIn19fQ=="}]}'
+        minecraft:attribute_modifiers: '[{amount:2.0d,id:"legacy:96966384-0e55-44e6-9929-dcee247f108b",operation:"add_value",slot:"offhand",type:"minecraft:armor"},{amount:3.0d,id:"legacy:538ccc83-26c0-4b4d-bcb8-a6ec2c9e37c4",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:-8.0d,id:"legacy:6d514a88-27aa-4911-b92e-9e72e525f2bd",operation:"add_value",slot:"offhand",type:"minecraft:max_health"}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Ред",underlined:0b},{bold:1b,color:"dark_red",italic:0b,text:"Булла "}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"redbull","cloudshards:redbull_ball":""},"rw_item:id":"season_1"}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: redbull
+  betman:
+    name: §8§lГолова БетМена
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:2.5d,id:"legacy:35bee3ae-e998-4204-a10d-a7d18a7bc58c",operation:"add_value",slot:"offhand",type:"minecraft:armor"},{amount:0.3d,id:"legacy:24b4e899-f6ae-4410-8313-c64c828b87ac",operation:"add_value",slot:"offhand",type:"minecraft:attack_speed"},{amount:1.5d,id:"legacy:db064081-bc26-4316-993a-74c184508be2",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"}]'
+        minecraft:profile: '{id:[I;2080793942,-524468218,-1541115779,1949756395],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAxODdkMjE4OTU0MWJhZjQ0NjlhZDc4YTE0ZjNhZTU1Mzk3OTliNmYyN2E3ZmFhYTU2OTdkN2U0ZjcifX19"}]}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Голова
+          БетМена",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"betman","cloudshards:batman_ball":''""'',"cloudshards:betman_ball":""},"rw_item:id":"batman_head"}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: betman
+  sprite:
+    name: §a§lШар Спрайта
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-152840317,-667684856,1179634833,605953982],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhhMzRkODZhN2JiMTNkNDVhZmRjNTBkM2RjZTVlZWQ5NWUxODQ0ZmJkZWUwY2NhNzUzYzZkMzM0NmUzMzllIn19fQ=="}]}'
+        minecraft:attribute_modifiers: '[{amount:2.0d,id:"legacy:04aebaf9-eab1-45ee-bf30-e11bb883c582",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:0.3d,id:"legacy:03c44c7b-4cc2-4329-abcc-64888ec9f642",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"},{amount:6.0d,id:"legacy:7d827328-4ea4-46b9-96e7-9b0f3d4433e8",operation:"add_value",slot:"offhand",type:"minecraft:max_health"}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Спрайта",underlined:0b}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"sprite","cloudshards:sprite_ball":""},"rw_item:id":"season_3"}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: sprite
+  thor:
+    name: §b§lГолова Тора
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:100.0d,id:"legacy:94324cd3-dbcd-4084-a46d-4844bfa5270d",operation:"add_value",slot:"offhand",type:"minecraft:luck"},{amount:100.0d,id:"legacy:6c76c145-8e07-4b76-9ecb-73e69f543598",operation:"add_value",slot:"offhand",type:"minecraft:flying_speed"},{amount:1.0d,id:"legacy:55220a5b-f297-47db-b222-d3663d14e63e",operation:"add_value",slot:"offhand",type:"minecraft:knockback_resistance"},{amount:4.0d,id:"legacy:bd7d8a3c-cfe4-4ab0-84a3-a9b41be44349",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:-10.0d,id:"legacy:36cfc072-156e-4e22-930d-3265ba605fe5",operation:"add_value",slot:"offhand",type:"minecraft:max_health"}]'
+        minecraft:profile: '{id:[I;2080793942,-524468218,-1541115779,1949756395],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmE5ZjgzMzI5YTJlNDc1YTc1MzM1YjM5NDlhYTRkMDU0ZjlkZTQxM2JmYjI4YWE2MGRlMmU1MjU5ZWNhYWQxIn19fQ=="}]}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Голова
+          Тора",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"thor","cloudshards:thor_ball":""},"rw_item:id":"thor_head"}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: thor
+  fanta:
+    name: §6§lШар Фанты
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-798376201,-207597832,-1616340951,-1153038005],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJlOTUwNWEzOGExNGQxNTEyYzc4OTJmYzQ0ZDNkN2NlNjMzOGIxYmYwZjkxMjM3MjFiMTIxYTE0YjA5NWEzIn19fQ=="}]}'
+        minecraft:attribute_modifiers: '[{amount:10.0d,id:"legacy:fa5fe45a-800d-4831-9b72-bad99c2498d2",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:4.0d,id:"legacy:12b7106c-69a4-4c08-b9cb-a26828c759b6",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Фанты",underlined:0b}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"fanta","cloudshards:fanta_ball":""},"rw_item:id":"season_2"}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: fanta
+  hulk:
+    name: §2§lГОЛОВА ХАЛКА
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:15.0d,id:"legacy:1bd36f77-218a-4bae-9450-7ea3ed0b8d15",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:3.0d,id:"legacy:0af5af27-f0ff-4d43-9e0a-00db1e8d69dd",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:0.5d,id:"legacy:9d6fca97-3009-48c1-b487-a1fdc5bc24f3",operation:"add_value",slot:"offhand",type:"minecraft:knockback_resistance"}]'
+        minecraft:profile: '{id:[I;2080793942,-524468218,-1541115779,1949756395],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2NkY2MyMzJjYTRiY2M0MjgyZWNjZDdlYzI1ODQ4ODE2ODFhNWZhNGRlZGJkNWU0YmEyYjhiNDdmMzY5ZGUifX19"}]}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"dark_green",italic:0b,obfuscated:0b,strikethrough:0b,text:"ГОЛОВА
+          ХАЛКА",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"hulk","cloudshards:hulk_ball":""},"rw_item:id":"halk_head"}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: hulk
+  ironman:
+    name: §e§lГолова Железного Человека
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;2080793942,-524468218,-1541115779,1949756395],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDA5MjFjZWJjZTE3NDFlNzg0NjQ0MGEyZmQzMmI4MjIxY2NlZmY0NTU4ZDJlN2VkMTk3ZmY0NDhkMWNhZmYzZSJ9fX0="}]}'
+        minecraft:attribute_modifiers: '[{amount:4.0d,id:"legacy:cf2e0ab0-a9a8-451a-91f9-409fa92493ea",operation:"add_value",slot:"offhand",type:"minecraft:armor"},{amount:10.0d,id:"legacy:e949fd31-4b5c-4d74-a6d7-185cef273697",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:-0.25d,id:"legacy:0349d3f8-09fc-4279-8e2c-f53f655017e0",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"Голова
+          Железного Человека",underlined:0b}],text:""}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"ironman","cloudshards:ironman_ball":""},"rw_item:id":"ironman_head"}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: ironman
+  cocacola:
+    name: §c§lШар КокаКолы
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:0.3d,id:"legacy:1c5d0fa5-c8fa-4756-b9df-358f991c2a37",operation:"add_value",slot:"offhand",type:"minecraft:attack_speed"},{amount:0.3d,id:"legacy:08d0294b-f9d0-4e99-84f5-19806be7fb76",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"},{amount:1.5d,id:"legacy:aa7e2a53-b699-4606-8866-96425a6b7db9",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:-1.5d,id:"legacy:2ce69d35-5ee4-4fdf-81a1-964afc4a2346",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+        minecraft:profile: '{id:[I;-1157208890,1574650735,-1377882779,1281476000],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjlmYTMxNjM1YTZiY2JkNjAwNjEzNTYxNTQ5YTMwYzE4ODg4ZWQ2MmZiMDViZjJkYTIzMTM5OGY4ODJlYTNkIn19fQ=="}]}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          КокаКолы",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"cocacola","cloudshards:cocacola_ball":""},"rw_item:id":"season_6"}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: cocacola
+  blood:
+    name: §4§lШар Крови
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-576073082,-1823328918,-2039479989,-662537071],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:attribute_modifiers: '[{amount:3.5d,id:"clouditems:blood_ball_armor",operation:"add_value",slot:"offhand",type:"minecraft:armor"},{amount:2.0d,id:"clouditems:blood_ball_damage",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:-0.1d,id:"clouditems:blood_ball_speed",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"}]'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Пока
+          во второй руке:",underlined:0b}],text:""},{extra:[{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+3.5
+          ",underlined:0b},{color:"gray",italic:0b,text:"к броне"}],text:""},{extra:[{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+2
+          ",underlined:0b},{color:"gray",italic:0b,text:"к урону"}],text:""},{extra:[{bold:0b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"-10%
+          ",underlined:0b},{color:"gray",italic:0b,text:"к скорости передвижения"}],text:""},"",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии SHIFT:",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"В
+          радиусе ",underlined:0b},{color:"gold",italic:0b,text:"15 "},{color:"gray",italic:0b,text:"блоков"}],text:""},{extra:[{bold:0b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Моментальный
+          урон 2",underlined:0b}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Игнорирует
+          броню",underlined:0b}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers"]}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"dark_red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Крови",underlined:0b}],text:""}'
+        minecraft:custom_model_data: '{floats:[5011.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"blood_ball","cloudshards:ball_meta":"blood","cloudshards:blood_ball":""}}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: blood
+  ice:
+    name: §b§lШар Льда
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:2.5d,id:"clouditems:ice_ball_armor",operation:"add_value",slot:"offhand",type:"minecraft:armor"},{amount:10.0d,id:"clouditems:ice_ball_health",operation:"add_value",slot:"offhand",type:"minecraft:max_health"}]'
+        minecraft:profile: '{id:[I;-576073082,-1823328918,-2039479989,-662537071],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Пока
+          во второй руке:",underlined:0b}],text:""},{extra:[{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+10
+          ",underlined:0b},{color:"gray",italic:0b,text:"к максимальному здоровью"}],text:""},{extra:[{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+2.5
+          ",underlined:0b},{color:"gray",italic:0b,text:"к броне"}],text:""},"",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии SHIFT:",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"В
+          радиусе ",underlined:0b},{color:"gold",italic:0b,text:"8 "},{color:"gray",italic:0b,text:"блоков"}],text:""},{extra:[{bold:0b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Заморозка
+          (00:04)",underlined:0b}],text:""}]'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Льда",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers"]}'
+        minecraft:custom_model_data: '{floats:[5008.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"ice_ball","cloudshards:ball_meta":"ice","cloudshards:ice_ball":""}}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: ice
+  dark:
+    name: §5§lШар Тьмы
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-576073082,-1823328918,-2039479989,-662537071],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:attribute_modifiers: '[{amount:2.0d,id:"clouditems:dark_ball_damage",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:0.3d,id:"clouditems:dark_ball_speed",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"},{amount:6.0d,id:"clouditems:dark_ball_health",operation:"add_value",slot:"offhand",type:"minecraft:max_health"}]'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Пока
+          во второй руке:",underlined:0b}],text:""},{extra:[{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+2
+          ",underlined:0b},{color:"gray",italic:0b,text:"к урону"}],text:""},{extra:[{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+30%
+          ",underlined:0b},{color:"gray",italic:0b,text:"к скорости передвижения"}],text:""},{extra:[{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+6
+          ",underlined:0b},{color:"gray",italic:0b,text:"к максимальному здоровью"}],text:""},"",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии SHIFT:",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"В
+          радиусе ",underlined:0b},{color:"gold",italic:0b,text:"15 "},{color:"gray",italic:0b,text:"блоков"}],text:""},{extra:[{bold:0b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Тьма
+          (00:06)",underlined:0b}],text:""}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers"]}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Тьмы",underlined:0b}],text:""}'
+        minecraft:custom_model_data: '{floats:[5010.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"dark_ball","cloudshards:ball_meta":"dark","cloudshards:dark_ball":""}}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: dark
+  lightning:
+    name: §d§lШар Молнии
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:attribute_modifiers: '[{amount:3.0d,id:"clouditems:lightning_ball_damage",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:0.25d,id:"clouditems:lightning_ball_speed",operation:"add_multiplied_base",slot:"offhand",type:"minecraft:movement_speed"}]'
+        minecraft:profile: '{id:[I;-576073082,-1823328918,-2039479989,-662537071],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Пока
+          во второй руке:",underlined:0b}],text:""},{extra:[{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+3
+          ",underlined:0b},{color:"gray",italic:0b,text:"к урону"}],text:""},{extra:[{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"+25%
+          ",underlined:0b},{color:"gray",italic:0b,text:"к скорости передвижения"}],text:""},"",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+          нажатии SHIFT:",underlined:0b}],text:""},{extra:[{bold:0b,color:"blue",italic:0b,obfuscated:0b,strikethrough:0b,text:"Скорость
+          атаки +0.35 (00:08)",underlined:0b}],text:""}]'
+        minecraft:custom_name: '{extra:[{bold:1b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Шар
+          Молнии",underlined:0b}],text:""}'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers"]}'
+        minecraft:custom_model_data: '{floats:[5009.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"lightning_ball","cloudshards:ball_meta":"lightning","cloudshards:lightning_ball":""}}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: lightning
+  diablo:
+    name: §4§lШар Диабло
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-1321562133,-2047457180,-1573515618,539782460],properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODI4N2IzOTdkYWY5NTE2YTBiZDc2ZjVmMWI3YmY5Nzk1MTVkZjNkNWQ4MzNlMDYzNWZhNjhiMzdlZTA4MjIxMiJ9fX0="}]}'
+        minecraft:attribute_modifiers: '[{amount:2.0d,id:"aquagrief:diablo_damage",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:7.0d,id:"aquagrief:diablo_health",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:3.0d,id:"aquagrief:diablo_toughness",operation:"add_value",slot:"offhand",type:"minecraft:armor_toughness"}]'
+        minecraft:lore: '[{color:"red",italic:0b,text:"Проклятие утраты"},{italic:0b,text:""},{color:"gray",italic:0b,text:"При
+          экипировке в левой руке:"},{color:"blue",italic:0b,text:" +2 Урон атаки"},{color:"blue",italic:0b,text:"
+          +7 Макс. здоровье"},{color:"blue",italic:0b,text:" +3 Прочность брони"}]'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers"]}'
+        minecraft:custom_name: '{bold:1b,color:"dark_red",italic:0b,text:"Шар Диабло"}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"diablo","cloudshards:diablo_ball":""}}'
+      schema_version: 1
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: diablo

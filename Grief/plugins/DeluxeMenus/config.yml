@@ -1,0 +1,103 @@
+# DeluxeMenus 1.14.2-MODERN-10 main configuration file
+#
+# A full wiki on how to use this plugin can be found at:
+# https://wiki.helpch.at/helpchat-plugins/deluxemenus
+
+use_admin_commands_in_menus_list: false
+menus_list_page_size: 10
+metas_list_page_size: 15
+debug: HIGHEST
+check_updates: false
+gui_menus:
+  menu:
+    file: menus/menu.yml
+  shop:
+    file: menus/shop.yml
+  donate:
+    file: menus/donate.yml
+  cases:
+    file: menus/cases.yml
+  kits:
+    file: menus/kits.yml
+  enderchest:
+    file: menus/enderchest.yml
+  rtp:
+    file: menus/rtp.yml
+  guide:
+    file: menus/guide.yml
+  contracts:
+    file: menus/contracts.yml
+  jobs:
+    file: menus/jobs.yml
+  events:
+    file: menus/events.yml
+  warps:
+    file: menus/warps.yml
+  server_warps:
+    file: menus/server_warps.yml
+  plus_menu:
+    file: plus/menu.yml
+  plus_buy:
+    file: plus/buy.yml
+  plus_1_month:
+    file: plus/1_month.yml
+  plus_3_month:
+    file: plus/3_month.yml
+  plus_6_month:
+    file: plus/6_month.yml
+  plus_buy_cases:
+    file: plus/cases.yml
+  shop_auras:
+    file: shop/auras.yml
+  shop_pve:
+    file: shop/pve.yml
+  shop_books:
+    file: shop/books.yml
+  shop_balls:
+    file: shop/balls.yml
+  shop_spawners:
+    file: shop/spawners.yml
+  shop_season:
+    file: shop/season.yml
+  shop_grief:
+    file: shop/grief.yml
+  shop_weapons:
+    file: shop/weapons.yml
+  shop_potions:
+    file: shop/potions.yml
+  shop_kits:
+    file: shop/kits.yml
+  end_wanderer:
+    file: menus/end_wanderer.yml
+  crafts:
+    file: menus/crafts.yml
+  craft_witch_brewing_stand:
+    file: crafts/craft_witch_brewing_stand.yml
+  craft_faster_wind:
+    file: crafts/craft_faster_wind.yml
+  craft_clear_arrow:
+    file: crafts/craft_clear_arrow.yml
+  craft_speed_pickaxe:
+    file: crafts/craft_speed_pickaxe.yml
+  craft_super_shears:
+    file: crafts/craft_super_shears.yml
+  craft_lucky_pickaxe:
+    file: crafts/craft_lucky_pickaxe.yml
+  craft_trap:
+    file: crafts/craft_trap.yml
+  craft_anti_fly:
+    file: crafts/craft_anti_fly.yml
+  craft_farm_sword:
+    file: crafts/craft_farm_sword.yml
+  craft_farm_ball:
+    file: crafts/craft_farm_ball.yml
+  craft_spawner:
+    file: crafts/craft_spawner.yml
+  craft_combination_furnace:
+    file: crafts/craft_combination_furnace.yml
+  craft_sekira:
+    file: crafts/craft_sekira.yml
+  craft_woodcutter:
+    file: crafts/craft_woodcutter.yml
+  craft_kratos_axe:
+    file: crafts/craft_kratos_axe.yml

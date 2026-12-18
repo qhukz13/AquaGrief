@@ -1,0 +1,53 @@
+STRINGS:
+  PREFIX: '&bРомашки &7»'
+
+ERROR:
+  no-permission: '&cНет прав: %permission%'
+  only-player: '&cЭта команда доступна только игрокам'
+  invalid-amount: '&cНеверное количество: %input%'
+  player-not-found: '&cИгрок %input% не найден'
+  invalid-sub-command: '{PREFIX} &7Неизвестная подкоманда &6%input%&7. Используйте &6/%command%'
+  balance-not-enough: '&cНедостаточно токенов. Не хватает %needed%'
+  balance-overflow: '&cИтоговый баланс выходит за допустимые пределы'
+  data-not-enough: '&cДанные о балансе ещё не загружены'
+  target-is-self: '&cНельзя отправить токены самому себе'
+  operation-busy: '&cС этим балансом уже выполняется операция. Повторите попытку через несколько секунд'
+  storage-failed: '&cОперацию не удалось надёжно сохранить. Повторите попытку позже'
+  reload-failed: '&cПерезагрузка не удалась. Смотрите консоль'
+
+COMMAND:
+  token:
+    usage:
+      - '&bРомашки &7» &f/token balance <ник>'
+      - '&bРомашки &7» &f/token send <ник> <количество>'
+      - '&bРомашки &7» &f/token top'
+    send: '{PREFIX} &fВы отправили &6%amount% токенов &fигроку %player%'
+    receive: '{PREFIX} &fВы получили &6%amount% токенов &fот игрока %player%'
+    balance: '{PREFIX} &fВаш баланс: &6%tokens%'
+    balance-other: '{PREFIX} &fБаланс &6%player% &fсоставляет &6%tokens%'
+    balance-top:
+      next-update: '{PREFIX} &fСледующее обновление через: &6%remaining%'
+      header: '&7&m*]------[* &fТоп &610 &fбалансов &7&m*]------[*'
+      display-format: '&f%rank%. &6%name% &f— &6%tokens%'
+      footer: '&7&m*]----------------------------------------[*'
+  tokenmanager:
+    usage:
+      - '&bРомашки &7» &f/tokenmanager add <ник> <количество>'
+      - '&bРомашки &7» &f/tokenmanager remove <ник> <количество>'
+      - '&bРомашки &7» &f/tokenmanager set <ник> <количество>'
+      - '&bРомашки &7» &f/tokenmanager giveall <количество>'
+      - '&bРомашки &7» &f/tokenmanager reload'
+    add: '{PREFIX} &fДобавлено &6%amount% &fтокенов игроку &6%player%'
+    remove: '{PREFIX} &fУдалено &6%amount% &fтокенов у игрока &6%player%'
+    set: '{PREFIX} &fБаланс игрока &6%player% &fустановлен на &6%amount%'
+    giveall: '{PREFIX} &fВыдано &6%amount% &fтокенов для &6%players% &fигроков'
+    reload: '{PREFIX} &fКонфигурация успешно перезагружена'
+  sub-command-usage: "{PREFIX} &fИспользование команды: '&6/%command% %usage%&f'"
+  add: '{PREFIX} &6%amount% &fтокенов было добавлено на ваш баланс'
+  remove: '{PREFIX} &6%amount% &fтокенов было снято с вашего баланса'
+
+PLACEHOLDER:
+  rank:
+    unranked: 'Нет в рейтинге'
+  top:
+    no-data: 'Нет данных'

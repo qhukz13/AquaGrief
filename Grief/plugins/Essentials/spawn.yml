@@ -1,0 +1,9 @@
+spawns:
+  default:
+    world: e9add15c-298f-4600-8c2f-470b0dc93b74
+    world-name: world_spawn
+    x: 0.5
+    y: 69.0
+    z: 0.5
+    yaw: -90.0
+    pitch: 0.0

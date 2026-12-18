@@ -1,0 +1,72 @@
+r:
+  min-args: 1
+  cooldowns:
+    '*': 5s
+  aliases: [ reply ]
+m:
+  min-args: 2
+  cooldowns:
+    '*': 5s
+  aliases: [ msg ]
+t:
+  min-args: 2
+  cooldowns:
+    '*': 5s
+  aliases: [ tell ]
+w:
+  min-args: 2
+  cooldowns:
+    '*': 5s
+  aliases: [ whisper ]
+bc:
+  min-args: 1
+  cooldowns:
+    '*': 5m
+  aliases: [ broadcast ]
+pm:
+  min-args: 2
+  cooldowns:
+    '*': 5s
+  aliases: []
+heal:
+  cooldowns:
+    '*': 1m
+  aliases: [ feed ]
+ext:
+  cooldowns:
+    '*': 1m
+  aliases: []
+time:
+  cooldowns:
+    '*': 5m
+  aliases: 
+    - day
+    - night
+weather:
+  cooldowns:
+    '*': 5m
+  aliases: 
+    - sun
+    - rain
+pay:
+  min-args: 2
+  cooldowns:
+    '*': 5s
+  aliases: []
+tpa:
+  min-args: 1
+  cooldowns:
+    '*': 30s
+  aliases: [ call ]
+lightning:
+  cooldowns:
+    '*': 5m
+  aliases: [ thor ]
+killer:
+  cooldowns:
+    '*': 10s
+  aliases: []
+sw:
+  cooldowns:
+    '*': 3s
+  aliases: []

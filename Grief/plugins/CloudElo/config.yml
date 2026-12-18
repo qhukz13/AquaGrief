@@ -1,0 +1,55 @@
+database:
+  type: SQLite
+  sqlite-file: elo.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: cloudelo
+    username: root
+    password: ''
+
+elo:
+  default: 1000
+  minimum: 0
+  reward:
+    minimum: 10
+    maximum: 50
+    random-jitter: 4
+
+anti-boost:
+  pair-cooldown-hours: 6
+  block-same-ip: true
+  minimum-total-playtime-minutes: 15
+  minimum-session-minutes: 3
+
+settings:
+  top-refresh-seconds: 30
+  api-top-cache-size: 50
+
+titles:
+  '0': '&7Новичок'
+  '1100': '&6Бронза'
+  '1250': '&fСеребро'
+  '1400': '&eЗолото'
+  '1600': '&bПлатина'
+  '1800': '&3Алмаз'
+  '2000': '&dМастер'
+
+messages:
+  no-permission: '&bCloudElo &7» &cУ вас нет прав'
+  players-only: '&bCloudElo &7» &cКоманда доступна только игроку'
+  player-not-found: '&bCloudElo &7» &cИгрок не найден'
+  invalid-page: '&bCloudElo &7» &cНеверный номер страницы'
+  database-error: '&bCloudElo &7» &cНе удалось загрузить данные'
+  top-empty: '&7В топе пока нет игроков'
+  top-header: '&6=== Топ ELO &7(стр. %page%) &6==='
+  top-line: '&e%position%. &f%player% &7— &a%elo% %title%'
+  elo-format:
+    - '&6=== ELO: &e%player% &6==='
+    - '&7Рейтинг: &a%elo% &f%title%'
+    - '&7Позиция: &e#%position%'
+    - '&7Убийств: &a%kills% &7/ Смертей: &c%deaths% &7/ К/Д: &e%kd%'
+  elo-gained: '&bCloudElo &7» &a+%points% ELO &7(&f%elo% %title%&7)'
+  elo-lost: '&bCloudElo &7» &c-%points% ELO &7(&f%elo% %title%&7)'
+  notify-on-cooldown: false
+  pair-cooldown: '&bCloudElo &7» &cЗа этого игрока ELO пока не начисляется. Осталось: %minutes% мин.'

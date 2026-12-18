@@ -1,0 +1,88 @@
+###
+# Eigene Nachrichten-Datei.
+#
+# Nachrichten können Formatierungscodes enthalten, die auf http://minecraft.gamepedia.com/Formatting_codes gefunden werden können, und müssen das '&' Zeichen verwenden, um sie zu kennzeichnen.
+# Stelle sicher, dass du die einfachen Anführungszeichen um die Nachrichten setzt.
+# Bei neuen Updates kann sich dies ändern, und frühere Versionen zeigen die Informationen möglicherweise nicht richtig an. Änderungen werden im Changelog vermerkt.
+###
+
+prefix: '&7[&6PlugMan&7] '
+check:
+  header: '&fRufe Plugin-Versionen ab...'
+  not-found: '&fPlugin nicht installiert - neueste verfügbare Version ist "{0}".'
+  not-found-spigot: '&cKonnte Plugin-Daten nicht abrufen - existiert das Plugin als Spigot-Ressource?'
+  out-of-date: '&cAktuelle Version (&4{0}&c) stimmt nicht mit neuester Version (&2{1}&c) überein.'
+  out-of-date-player: '&cKönnte veraltet sein (Installiert -> Neueste): {0}'
+  up-to-date: '&fPlugin scheint auf dem neuesten Stand zu sein mit Version "{0}".'
+  up-to-date-player: '&6Scheint auf dem neuesten Stand zu sein (Installiert): {0}'
+  file-done: '&fDatei dump abgeschlossen: {0}'
+  unknown: '&cVersionsinformationen sind unbekannt.'
+  unknown-player: '&cUnbekannt (Installiert): {0}'
+  not-available: '&cVersionsinformationen für {0} sind nicht verfügbar.'
+disable:
+  all: '&fAlle Plugins wurden deaktiviert (außer PlugMan).'
+  already-disabled: '&c{0} ist bereits deaktiviert.'
+  disabled: '&f{0} wurde deaktiviert.'
+dump:
+  dumped: '&fPlugins wurden in {0} abgelegt.'
+  error: '&4Konnte nicht in Datei ablegen.'
+enable:
+  all: '&fAlle Plugins wurden aktiviert.'
+  already-enabled: '&c{0} ist bereits aktiviert.'
+  enabled: '&f{0} wurde aktiviert.'
+error:
+  ignored: '&cPlugMan ist darauf konfiguriert, dieses Plugin zu ignorieren.'
+  invalid-plugin: '&cDies ist kein gültiges Plugin.'
+  no-permission: '&cDu hast hierzu keine Berechtigung.'
+  specify-plugin: '&cBitte gib ein Plugin an.'
+  specify-command: '&cBitte gib einen Befehl an.'
+  paper-plugin: '&cPaper-Plugins werden derzeit leider nicht unterstützt.'
+  usage:
+    command: '&7- &fBefehl: &7{0}'
+    description: '&7- &fBeschreibung: &7{0}'
+    usage: '&7- &fVerwendung: &7{0}'
+help:
+  header: '&7--------------------- [&6 PlugMan &7] ---------------------'
+  help: '&7- &6/plugman help &f- &7Zeigt dies an.'
+  list: '&7- &6/plugman list [-v] &f- &7Listet alle Plugins auf (-v zeigt Versionen).'
+  dump: '&7- &6/plugman dump &f- &7Listet Plugin-Namen und Versionen in Datei auf.'
+  info: '&7- &6/plugman info <plugin> &f- &7Informationen zu einem Plugin abrufen.'
+  usage: '&7- &6/plugman usage <plugin> &f- &7Listet die von einem Plugin registrierten Befehle auf.'
+  lookup: '&7- &6/plugman lookup <command> &f- &7Ermittelt, zu welchem Plugin ein Befehl registriert ist.'
+  enable: '&7- &6/plugman enable <plugin|all> &f- &7Aktiviert ein Plugin.'
+  disable: '&7- &6/plugman disable <plugin|all> &f- &7Deaktiviert ein Plugin.'
+  restart: '&7- &6/plugman restart <plugin|all> &f- &7Startet ein Plugin neu.'
+  load: '&7- &6/plugman load <plugin> &f- &7Lädt ein Plugin.'
+  reload: '&7- &6/plugman reload <plugin|all> &f- &7Lädt ein Plugin neu.'
+  unload: '&7- &6/plugman unload <plugin> &f- &7Entlädt ein Plugin.'
+  check: '&7- &6/plugman check <plugin|all> [-f] &f- &7Überprüft, ob ein Plugin aktuell ist (-f legt alle in Datei ab).'
+info:
+  header: 'Plugin-Informationen: {0}'
+  version: '&7- Version: &6{0}'
+  authors: '&7- Autor(en): &6{0}'
+  status: '&7- Status: {0}'
+  depends: '&7- Abhängigkeiten: {0}'
+  softdepends: '&7- Soft-Abhängigkeiten: &6{0}'
+list:
+  list: '&fPlugins ({0}): {1}'
+load:
+  already-loaded: '&c{0} ist bereits geladen.'
+  cannot-find: '&cKonnte Datei nicht finden und konnte Beschreibungen nicht durchsuchen.'
+  invalid-description: '&cDas Plugin hat eine ungültige Beschreibung.'
+  invalid-plugin: '&cDiese Datei ist kein gültiges Plugin.'
+  loaded: '&f{0} wurde geladen und aktiviert.'
+  plugin-dir: '&cPlugin-Verzeichnis nicht gefunden.'
+lookup:
+  found: '&f/{0} ist bei {1} registriert.'
+  not-found: '&cDer Befehl "/{0}" ist in keiner plugin.yml registriert.'
+reload:
+  all: '&fAlle Plugins wurden neu geladen.'
+  reloaded: '&f{0} wurde neu geladen.'
+restart:
+  all: '&fAlle Plugins wurden neu gestartet.'
+  restarted: '&f{0} wurde neu gestartet.'
+unload:
+  failed: '&cKonnte {0} nicht entladen.'
+  unloaded: '&f{0} wurde entladen.'
+usage:
+  usage: '&fBefehle: &7{0}'

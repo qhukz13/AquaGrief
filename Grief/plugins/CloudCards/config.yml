@@ -1,0 +1,32 @@
+settings:
+  max-cards-per-chest: 1
+  info-max-results: 50
+  blocked-worlds: []
+
+spawn:
+  enabled: true
+  chance: 10.0
+  only-chest-loot-tables: false
+  loot-tables: []
+  blocked-loot-tables: []
+  weights:
+    green: 60
+    blue: 30
+    red: 10
+
+messages:
+  no-permission: "&bКарты &7» &cУ вас нет прав"
+  usage: "&bКарты &7» &f/cloudcards <give|info|reload|generate>"
+  usage-give: "&bКарты &7» &f/cloudcards give <ник> <green|blue|red>"
+  usage-generate: "&bКарты &7» &f/cloudcards generate [мир]"
+  usage-info: "&bКарты &7» &f/cloudcards info [мир]"
+  player-not-found: "&bКарты &7» &cИгрок не найден"
+  world-not-found: "&bКарты &7» &cМир не найден"
+  invalid-type: "&bКарты &7» &cТакой карты нет. Доступно: &agreen&7, &9blue&7, &cred"
+  inventory-full: "&bКарты &7» &cИнвентарь игрока заполнен"
+  generate-success: "&bКарты &7» &aГенерация выполнена. Контейнеров: &f{containers}&a, карт: &f{cards}"
+  info-empty: "&bКарты &7» &cКлюч-карты не найдены"
+  info-header: "&bКарты &7» &fКлюч-карт: &6{cards}&f, мест: &6{locations}"
+  info-line: "&bКарты &7» &f{cards} &7- &e{world} &f{x} {y} {z} &7({container})"
+  info-more: "&bКарты &7» &7Показано &f{shown}&7 из &f{total}"
+  reload-success: "&bКарты &7» &aКонфиг перезагружен"

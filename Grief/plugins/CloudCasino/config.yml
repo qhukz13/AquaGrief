@@ -1,0 +1,161 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  rouletteDatabase: "roulettes"
+
+settings:
+  maxPlayers: 28
+  playersForStart: 3
+  timeForGiveaway: 120
+
+casino:
+  slots:
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+  types:
+    cheap:
+      bank: 10000
+    middle:
+      bank: 1000000
+    rich:
+      bank: 10000000
+  menu:
+    title: '%cloudapi_menu_casino%'
+    info:
+      material: CLOCK
+      modelData: 10001
+      slot: 4
+      name: '&6-- ИНФОРМАЦИЯ --'
+      lore:
+        - ''
+        - '&6▪ &fБанк: &6%bank%$'
+        - '&6▪ &fДо розыгрыша: &6%time% сек.'
+        - ''
+        - '&fЧтобы поставить ставку,'
+        - '&fпропишите: &6/bet (Сумма)'
+    player:
+      name: '&6%player%'
+      lore:
+        - ''
+        - '&6▪ &fСтавка: &6%bet%$'
+        - '&6▪ &fШанс на победу: &6~%chance%%'
+        - ''
+
+roulette:
+  buttonMaterial: DARK_OAK_BUTTON
+  cooldown: 15
+  firstJackpot: 10000000
+  spinTime: 2
+  spinInterval: 2
+  spinSound: ''
+  sounds:
+    spin:
+      name: BLOCK_NOTE_BLOCK_HAT
+      volume: 0.1
+      pitch: 1.5
+    stop:
+      name: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.1
+      pitch: 2.0
+  threeInRow: 10000
+  twoInRow: 5000
+  win:
+    time: 2
+    interval: 5
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  jackpot:
+    time: 3
+    interval: 5
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+
+croupies:
+  cheap_casino: cheap_casino
+  middle_casino: middle_casino
+  rich_casino: rich_casino
+
+npc:
+  maxDistance: 3.5
+
+messages:
+  no-perm: '&bКазино &7» &cУ вас нет прав'
+  only-player: '&bКазино &7» &cКоманда доступна только от лица игрока'
+  admin-usage: '&bКазино &7» &f/cloudcasino create|clear|reload|set'
+  unknown-command: '&bКазино &7» &cНеизвестная подкоманда'
+  reloaded: '&bКазино &7» &aКонфиг перезагружен'
+  create-usage: '&bКазино &7» &f/cloudcasino create <ставка>'
+  create-bet-number: '&bКазино &7» &cСтавка должна быть числом'
+  create-bet-positive: '&bКазино &7» &cСтавка должна быть больше 0'
+  inventory-full: '&bКазино &7» &cОсвободите место в инвентаре'
+  roulette-item-name: '&6Рулетка'
+  roulette-item-lore: '&aСтавка: %bet%'
+  roulette-given: '&bКазино &7» &aВы получили рулетку со ставкой: %bet%'
+  roulette-cleared: '&bКазино &7» &aРулетки очищены'
+  roulette-clear-error: '&bКазино &7» &cНе удалось очистить рулетки'
+  set-usage: '&bКазино &7» &f/cloudcasino set roulette <номер> <JACKPOT/DEFAULT>'
+  roulette-number-format: '&bКазино &7» &cНомер рулетки должен быть числом'
+  roulette-not-found: '&bКазино &7» &cРулетка с таким номером не найдена'
+  roulette-type-format: '&bКазино &7» &cТип должен быть DEFAULT или JACKPOT'
+  roulette-edit-opened: '&bКазино &7» &aПоложите баннеры для рулетки %number% типа %type%'
+  roulette-already-here: '&bКазино &7» &cВ этой точке уже есть рулетка'
+  roulette-save-error: '&bКазино &7» &cНе удалось сохранить рулетку'
+  roulette-created: '&bКазино &7» &aРулетка с номером %number% сохранена. Выберите 3 локации для баннеров'
+  roulette-create-cancelled: '&cСоздание рулетки отменено: рулетка не найдена'
+  place-banner: '&bКазино &7» &cПоставьте баннер'
+  banner-pattern-required: '&bКазино &7» &cБаннер должен иметь рисунок'
+  banner-world-error: '&bКазино &7» &cБаннеры должны быть в том же мире, что и рулетка'
+  banner-location-exists: '&bКазино &7» &cЭта локация баннера уже выбрана'
+  banner-locations-save-error: '&bКазино &7» &cНе удалось сохранить локации баннеров'
+  banner-locations-done: '&bКазино &7» &aВсе локации выбраны'
+  banner-location-set: '&bКазино &7» &aЛокация установлена. Осталось: %left%'
+  jackpot-banner-required: '&bКазино &7» &cПоложите баннер для джекпота'
+  jackpot-banner-saved: '&bКазино &7» &aБаннер джекпота сохранён'
+  jackpot-banner-save-error: '&bКазино &7» &cНе удалось сохранить баннер джекпота'
+  banners-pattern-required: '&bКазино &7» &cВсе предметы должны быть баннерами с рисунками'
+  roulette-banners-required: '&bКазино &7» &cПоложите баннеры для рулетки'
+  roulette-banners-saved: '&bКазино &7» &aБаннеры рулетки сохранены'
+  roulette-banners-save-error: '&bКазино &7» &cНе удалось сохранить баннеры рулетки'
+  roulette-invalid-bet: '&bКазино &7» &cРулетка настроена с некорректной ставкой'
+  roulette-not-configured: '&bКазино &7» &cПопросите администратора настроить баннеры рулетки'
+  roulette-jackpot-overflow: '&bКазино &7» &cДжекпот рулетки переполнен'
+  roulette-save-refund: '&bКазино &7» &cНе удалось сохранить рулетку. Ставка возвращена'
+  betMoreThanMax: '&bКазино &7» &cСумма ставки выше допустимой'
+  notEnoughMoney: '&bКазино &7» &cНедостаточно средств'
+  playersLimit: '&bКазино &7» &cМаксимальное число ставок сделано'
+  betNotDigit: '&bКазино &7» &cУказанная сумма не является числом'
+  betUsage: '&bКазино &7» &fИспользование команды: &e/bet [Сумма]'
+  farFromCroupier: '&bКазино &7» &cПодойдите к крупье поближе'
+  successfullyBet: '&bКазино &7» &aСтавка успешно поставлена'
+  winPlayer: '&bКазино &7» &fИгрок &e%player% &fвыиграл &6%prize%$ &fу крупье &e%croupier% &7(Шанс - ~%chance%%)'
+  rouletteNotMoney: '&bКазино &7» &cНедостаточно средств'
+  rouletteOccupied: '&bКазино &7» &cСлот занят'
+  rouletteCooldown: '&bКазино &7» &cПодождите %time% сек перед использованием слота'
+  rouletteWin: '&bКазино &7» &fВы выиграли: &6%prize%'

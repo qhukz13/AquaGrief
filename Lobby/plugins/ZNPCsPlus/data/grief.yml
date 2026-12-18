@@ -1,0 +1,30 @@
+id: grief
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: 2cbde555-63cf-4e25-a349-d03b8d15ff98
+world: world
+location:
+  x: 0.5
+  y: 64.0
+  z: -27.5
+  yaw: 0.0
+  pitch: 0.0
+type: player
+properties:
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTYzNjEzNzU2MTU0OSwKICAicHJvZmlsZUlkIiA6ICIyMWUzNjdkNzI1Y2Y0ZTNiYjI2OTJjNGEzMDBhNGRlYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJHZXlzZXJNQyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kYTdhZGVlN2JlZWE3YzdlODNkMzFiZWNlZTUyM2I0ZjIwNDYzN2E2M2U5ODZiZDI3NjVhYzIzODQ0YWJhZDE1IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=;jDSVfduyoFG0Av229hNU9CHxos6gymXMgSFMzerY9tL3OdrjRYl17DvZt9FuijMzOxCklTYBJiWdvAMzmMIn9h7xHLtkcfrWLrIql4Ipv0rdZ3sfZAwKsQpRDt6ljl9wAzmmALidKWjjJPHs+XcmbxgfJMdYT7LLO+iM+6sBI9hqpGm+0txMQhEYe8FCvIxN+viMOeu5mgIMRKfm716Jf66IVZnMaQVKt+QcChqLhUCTJNlKCxRK08z8mOm0k1oqazTQbgZRL2NTzmkTK3A0leOqE1g3UmDdjlrClVY+0kbT0yP9gMx+cjaQhQLHP6K8i7VLI+Cl7DN/iMxfHrTLWFar7hmku5Y7LJ2zxt3NN2kerqm/os1jGN2S4t3KwNi3YQy3cgPSPuRn5IqefX+niIbd1RMWlhFPqhSUmTn7PWIWyZREQDOfzO6ZtN7pFfBTHD9nwFtzt/6ZO9KqzLL3W/2VK+8jme8WgdyVq5lsfssE4zpPg8PZoMfjXVQWwMqym/5hNVl25OLKoO2+Z4+KsHVB2clpya8Y1ISppqMTJ74E8tOj9VdA6+vUkVf41VjzksuMUEPhddIQeyXFCn+m56CvWaAEvmjiHU+SMhgP62DsAHZywLw+qlg0eCODaJ6m1Ac/oI6qaPEFsm8A98v+sCs7fH83lAYHsCC5NabBZ7M=;
+  skin_left_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  skin_left_leg: 'true'
+  glow: GOLD
+  skin_right_leg: 'true'
+  skin_right_sleeve: 'true'
+  force_body_rotation: 'true'
+hologram:
+  lines:
+  - '&fОнлайн: &6&l%bungee_grief%&7/&6&l%bungee_total%'
+  - '&6&lГРИФ ВЫЖИВАНИЕ'
+actions:
+- lol.pyr.znpcsplus.interaction.consolecommand.ConsoleCommandAction;ZG0gb3BlbiBtYWluICVwbGF5ZXJfbmFtZSU=;1000;RIGHT_CLICK;0

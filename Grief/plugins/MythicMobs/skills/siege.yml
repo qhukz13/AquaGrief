@@ -1,0 +1,90 @@
+# Скиллы мобов осады и гномов.
+#
+# Раньше конфиги мобов ссылались на goblin_1_attack, goblin_1_death и т.д.,
+# но самих скиллов не существовало нигде — MythicMobs писал 15 ошибок при
+# каждом старте, а мобы били только базовым уроном без спец-атак.
+#
+# ЧИСЛА ПОДОБРАНЫ ОТ БАЗОВОГО УРОНА МОБА (Damage в его конфиге):
+#   goblin_1/2 и dwarf_1/2 — Damage 32, спец-атака ~40% от него
+#   goblin_3 (босс)        — Damage 50, спец-атака сильнее и с эффектом
+# Спец-атака висит на ~onTimer:20, то есть срабатывает раз в секунду при
+# наличии цели, поэтому урон намеренно меньше обычного удара — иначе мобы
+# становятся вдвое сильнее задуманного.
+#
+# Всё это правится здесь без перекомпиляции: меняй amount и применяй /mm reload.
+
+# ---------- ГОБЛИНЫ ----------
+
+goblin_1_attack:
+  Cooldown: 3
+  Conditions:
+  - targetwithin{d=6}
+  Skills:
+  - damage{amount=13} @target
+  - effect:particles{p=crit;amount=8;speed=0.05;hS=0.3;vS=0.3} @target
+  - sound{s=entity.zombie.attack_iron_door;v=0.8;p=1.3} @self
+
+goblin_1_death:
+  Skills:
+  - effect:particles{p=cloud;amount=20;speed=0.08;hS=0.4;vS=0.4} @self
+  - sound{s=entity.zombie.death;v=1;p=1.1} @self
+
+goblin_2_attack:
+  Cooldown: 3
+  Conditions:
+  - targetwithin{d=6}
+  Skills:
+  - damage{amount=13} @target
+  - effect:particles{p=crit;amount=8;speed=0.05;hS=0.3;vS=0.3} @target
+  - sound{s=entity.zombie.attack_iron_door;v=0.8;p=1.2} @self
+
+goblin_2_death:
+  Skills:
+  - effect:particles{p=cloud;amount=20;speed=0.08;hS=0.4;vS=0.4} @self
+  - sound{s=entity.zombie.death;v=1;p=1} @self
+
+# Вождь гоблинов: Health 5000, Damage 50 — атака бьёт по площади.
+goblin_3_attack:
+  Cooldown: 4
+  Conditions:
+  - targetwithin{d=8}
+  Skills:
+  - damage{amount=20} @EntitiesInRadius{r=4}
+  - effect:particles{p=largeexplode;amount=3;speed=0;hS=0.5;vS=0.3} @self
+  - sound{s=entity.ravager.roar;v=1;p=0.8} @self
+
+goblin_3_death:
+  Skills:
+  - effect:particles{p=largeexplode;amount=6;speed=0;hS=1;vS=0.6} @self
+  - effect:particles{p=cloud;amount=40;speed=0.1;hS=0.8;vS=0.6} @self
+  - sound{s=entity.ravager.death;v=1;p=0.9} @self
+
+# ---------- ГНОМЫ ----------
+
+dwarf_1_attack:
+  Cooldown: 3
+  Conditions:
+  - targetwithin{d=6}
+  Skills:
+  - damage{amount=13} @target
+  - effect:particles{p=crit;amount=6;speed=0.05;hS=0.25;vS=0.25} @target
+  - sound{s=entity.iron_golem.attack;v=0.9;p=1.1} @self
+
+dwarf_1_death:
+  Skills:
+  - effect:particles{p=crit;amount=15;speed=0.08;hS=0.35;vS=0.35} @self
+  - sound{s=entity.iron_golem.death;v=1;p=1} @self
+
+dwarf_2_attack:
+  Cooldown: 3
+  Conditions:
+  - targetwithin{d=6}
+  Skills:
+  - damage{amount=13} @target
+  - effect:particles{p=crit;amount=6;speed=0.05;hS=0.25;vS=0.25} @target
+  - sound{s=entity.iron_golem.attack;v=0.9;p=1} @self
+
+dwarf_2_death:
+  Skills:
+  - effect:particles{p=crit;amount=15;speed=0.08;hS=0.35;vS=0.35} @self
+  - sound{s=entity.iron_golem.death;v=1;p=0.95} @self

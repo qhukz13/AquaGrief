@@ -1,0 +1,64 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &efarm"
+    slot: 26
+    material: WRITTEN_BOOK
+    
+  combination_furnace:
+    material: FURNACE
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 24
+    display_name: '&5Комбинированая Печь'
+    lore:
+      - '&7Имеет &6100% &7шанс удвоить ресурс'
+      - '&7Работает на &630% &7быстрее'
+      - '&7Потребляет &cочень много &7топлива'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efarm'
+      - '&eНажмите для просмотра'
+  
+  daylight_detector:
+    material: DAYLIGHT_DETECTOR
+    slots:
+     - 11
+     - 13
+    
+  furnace:
+    material: FURNACE
+    slot: 12
+  
+  blast_furnace:
+    material: BLAST_FURNACE
+    slot: 20
+  
+  nether_star:
+    material: NETHER_STAR
+    slot: 21
+       
+  smoker:
+    material: SMOKER
+    slot: 22
+ 
+  bubble_coral:
+    display_name: '&5Осколок Энда'
+    material: BUBBLE_CORAL
+    model_data: 100
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    slots:
+     - 29
+     - 30
+     - 31

@@ -1,0 +1,27 @@
+id: cheap_casino
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: 5b42dced-a6fe-455f-b5a7-7b06fe6e66a3
+world: world_spawn
+location:
+  x: 117.5
+  y: 59.0
+  z: 6.5
+  yaw: 90.99271
+  pitch: 1.1998852
+type: player
+properties:
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  force_body_rotation: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTY0MDI4NjQzNzAzNywKICAicHJvZmlsZUlkIiA6ICJmZDYwZjM2ZjU4NjE0ZjEyYjNjZDQ3YzJkODU1Mjk5YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZWFkIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg4ZjRhMDFmOTE0NTM1ZGE0YmFlZDNlZWViYjUwZDU4ZTlhYzI2YTU3NWE5MjJiODc0YjE3MDEwZmUxM2IwZTUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==;feUdbR4epwdAfr1mQy17CW32IABuyyHoai3s64yP4LHbi7laQHo1PFIsDWcxCGq4AUraxcjo+RgiARL7oQ8r70p5xBOItyf+Q0vQvuU3VPOPAj/DgwTS2qCGS7ymgZBLpJNwjr2unrAishv8suyd1nftsjcwByMA6145+zVHdan3aWonIBlo2Oe9l8+ez1fHi6WLALZWM4uAueOnZoPDcH3w1oa0PGC3d8GL+PNFCDTOx1shUHgd3aiwxy1PH9cOH/qhMNohF3WETCB81nYKl8KKCkIUTWz7WK17ka34cTOoeGL6QgKHXJrVVWIzfQa7nGrDlLy8tOKegFGV19Z+HlYJfJy0jykzLNLPILv2GNAhrDusmd0F7tZoy6i8q39tE+V+atIUyt3CMBlRHvn7AWlAuFueNxy7wOHt++QLBC9r5jG7LHpuGL+aBuYn2MgJIWEuHhPDr2K4oqGgbbcAr4NKiz1DaMr9TG4NB34p9KofiAXYSje0DAePr4TMucsn17rhbkdR0GLS9FcYxxwHFhyGsPSU+selou7XxnnRAGmSi/WHY6Z2FYXU86bLHV5ImG1H3M+GMWyMTP+ijOISN+HvwkMansKAOqgPQEewxVEcGAaodZxYf9IE7jFNfrhayIKfpQuS7rCkYr+JF0mtfVVJJDieQAduTHR+UObhhjo=;
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+hologram:
+  lines:
+  - '&6&lСТАВКИ ДО 10.000'
+actions: []

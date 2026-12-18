@@ -1,0 +1,7 @@
+common: []
+legendary:
+- ==: org.bukkit.inventory.ItemStack
+  DataVersion: 4671
+  id: minecraft:netherite_sword
+  count: 1
+  schema_version: 1

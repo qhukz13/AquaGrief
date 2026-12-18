@@ -1,0 +1,28 @@
+id: battlepass
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: 005a0f3d-c96b-4c38-b94a-847f55b02a82
+world: world_spawn
+location:
+  x: -4.5
+  y: 69.0
+  z: 6.5
+  yaw: -129.91455
+  pitch: -1.6500214
+type: player
+properties:
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  force_body_rotation: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTY4NzU1MjMzNjQwMywKICAicHJvZmlsZUlkIiA6ICI1OGQ2YmFhYTQ5ZjA0Nzg2OGE1MzE1ZWViYmU0YWIwMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJfemFpZGdyaWRfIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE3YTY0NDcwYWRiY2E1YWQ2YmQ3NjBmMWM5NjEzMDY3NmQwM2MyNzA0YmI0ZjFmNDQwNGMxYTFlNDZmMThlMWIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==;F/zJjDpRfIxpukSt0scmvTYIhKcvMmqF4M5chfdSvQrMNVp3VyiE/uj1FHG1uvYkfDBcaxcWjkNn1B7Fdw/4PYW+lqcxoWyWopYCvErJ7G1DDfqc628Ru8ZoXY4na8voH1na+BIOcqgMfm7aYDdr/WXf25D2Y/X496312qxWM/kwH1Wjp5ibvCJ8V+D2CHdHDSOlDQ2WIbP/KDUq24QPoj0RWMdnY4G5wkXJS0wxTghbZo6DIPZ6CTrbBowo3WwJHkpEJ5s/OoMOjDq4crjW3xAknjk0tMWkG/RKBvR2UKdFFLvEQ8LgaVz1SHuD2v8Edd+STfR5sIy/7dIv1xUK1DAksaRWKvJSVYo44hdSi4NOFPfjFMLTVs2WCJszjV0xfcZHYL1QIJcmjqLk9g3u7ifS3aiaV1NeKTRjG2/x6U/76wBGoXsAM770Bas3f3zQCgvCN175Ds8KXac26mxrXMlMJsG8g4FKKkkspkFBH/gWqtSiLUaHyvbV9McVBgQoHdF0iArzMSIFxE8Zq6p2qquAQs3fnypl7ub86HBK3xsMUPw2yRyztMOaucfwbUveRj6F9ALsOs6WfO64ARdrZlniFSn22wGdbp03+ywfKNPweMCJWo40C7jW/C8HW7KwD1gQUg7yzIQeLYglRd8lIs+0fpMQve7922kLESsh1Xs=;
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+hologram:
+  lines:
+  - '&9&lБоевой пропуск'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;YmF0dGxlcGFzcw==;1000;RIGHT_CLICK;0

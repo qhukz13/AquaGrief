@@ -1,0 +1,61 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &efish"
+    slot: 26
+    material: WRITTEN_BOOK
+  
+  anti_fly:
+    display_name: '&5Анти Полет'
+    slot: 24
+    material: FIREWORK_STAR
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&9Запрещает полеты в радиусе 16 блоков'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efish'
+      - '&eНажмите для просмотра'
+  
+  enchanted_golden_apple:
+    material: ENCHANTED_GOLDEN_APPLE
+    slots:
+     - 12
+     - 30
+     
+  firework_rocket:
+    material: FIREWORK_ROCKET
+    slots:
+     - 20
+     - 22
+  
+  nether_star:
+    material: NETHER_STAR
+    slots:
+     - 11
+     - 31
+     
+  bubble_coral:
+    display_name: '&5Осколок Энда'
+    material: BUBBLE_CORAL
+    model_data: 100
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    slots:
+     - 13
+     - 21
+     - 29

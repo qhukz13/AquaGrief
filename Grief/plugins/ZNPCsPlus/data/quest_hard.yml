@@ -1,0 +1,30 @@
+id: quest_hard
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: 81a96d34-1ce4-4f2d-9391-656d9638a799
+world: world_spawn
+location:
+  x: 8.5
+  y: 64.0
+  z: -27.5
+  yaw: 45.0
+  pitch: 0.0
+type: player
+properties:
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  force_body_rotation: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTcwNDMwOTg1MDEzNSwKICAicHJvZmlsZUlkIiA6ICJiM2E3NjExNGVmMzI0ZjYyYWM4NDRiOWJmNTY1NGFiOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNcmd1eW1hbnBlcnNvbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82MmEwZmQ3YmJjNjI5NjA3YjY0MWZiZGNhYTljYTQ2ZmFmZWI3ZmRmY2Y5NzcxYWM1YzM2ZjMwNTUxNjNjNDkzIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=;gzdsGZ4K77sBnUcQTf8zluY9pMtJb6UG67w1B9gaaaNOthLaT46LZS0ERvXxklgUiHioM3vj74vmAlXZRk0rCEN+W1dpGWz0BgrfXXO/7F3DogAtb2PB49Xkgj45ZVVM82V6BJYP9b/cRxk6vaPlDPYc+ksA+y736vS4RDgNRJ/eIMTKM7sIUFmGiM+CaclL91D97ElQTKODgRdrsOpqBMR6msq5/9DmGl89t3xhYSaf+F9N2VVC7CwQJODGGZVEtrm7r9x2EBU1ZTu+wEifjQr4s/lOStY0KBOe7mgkhD/DVX8rNECsbo3TybgXgob1N8EpOOJ+PsPY87rDxElX34b9MRmCVSrX3Ox1LixEdNsoYnNStmiDzdwStzlJdbOwocSWSKj2I9RZd9gJGHfRfBtCuuO3Vy3JohzkGSgy7q5/nQg2GlTJHpe0PzLVVAWhs2FPwbk89epJnke6tbnyxStL48fXo0pnvL5kkxP+ky2rSaq+M369iatDUooWd2UBPXNhvZow4HeajuEQbC0aK22R7iOtUKdxBbyiAjoI1CYfXveimRvmW7NJ2FjuaFLPpuT/SGAxoKkj88EaekuikSRcHgzYuXOXS2J0BvepuKClK3xeUKoKKJqO9c1yv91nXRnSnpYBX0yZJwtMzqWck7P6onmFMHadzlYmLTleXyg=;
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+hologram:
+  lines:
+  - |-
+    &c&lТяжелый
+    &2&lРавшан 2.15
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;cXVlc3QgaGFyZA==;1000;RIGHT_CLICK;0

@@ -1,0 +1,58 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &ealch"
+    slot: 26
+    material: WRITTEN_BOOK
+    
+  faster_wind:
+    display_name: '&f&lБыстрее ветра'
+    slot: 24
+    material: POTION
+    nbt_int: CustomPotionColor:15658476
+    item_flags: [HIDE_ENCHANTS, HIDE_ADDITIONAL_TOOLTIP]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&cЛевитация II (0:12)'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &ealch'
+
+  feather:
+    material: FEATHER
+    slots:
+     - 11
+     - 13  
+  
+  ender_pearl:
+    material: ENDER_PEARL
+    slot: 12    
+  
+  ghast_tear:
+    material: GHAST_TEAR
+    slots:
+     - 20
+     - 22
+  
+  glass_bottle:
+    material: GLASS_BOTTLE
+    slot: 21
+  
+  nether_star:
+    material: NETHER_STAR
+    slot: 30
+     
+  diamond_boots:
+    material: DIAMOND_BOOTS
+    slots:
+     - 29
+     - 31

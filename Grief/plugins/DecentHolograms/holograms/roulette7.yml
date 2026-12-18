@@ -1,0 +1,16 @@
+location: world_spawn:114,500:63,000:12,500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6&lТри в ряд'
+    height: 0.5
+  - content: '&b&lТекущий джекпот: &6%cloudcasino_jackpot_7%'
+    height: 0.25
+  - content: '&b&lСтавка: &r&61.000'
+    height: 0.3
+  actions: {}

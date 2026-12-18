@@ -1,0 +1,223 @@
+entity:
+  1-round:
+    type-mobs:
+      '1':
+        count: 2
+        mob: goblin_1
+        damage: 32.0
+        health: 500.0
+        cords:
+          '1':
+            x: 19
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '2':
+            x: 25
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '3':
+            x: 13
+            y: 63
+            z: 1978
+            yaw: 0
+            pitch: 0
+          '4':
+            x: 19
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0
+          '5':
+            x: 25
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0
+      '2':
+        count: 2
+        mob: goblin_2
+        damage: 32.0
+        health: 500.0
+        cords:
+          '1':
+            x: 19
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '2':
+            x: 25
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '3':
+            x: 13
+            y: 63
+            z: 1978
+            yaw: 0
+            pitch: 0
+          '4':
+            x: 19
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0
+          '5':
+            x: 25
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0
+  2-round:
+    type-mobs:
+      '1':
+        count: 2
+        mob: goblin_1
+        damage: 32.0
+        health: 500.0
+        cords:
+          '1':
+            x: 19
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '2':
+            x: 25
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '3':
+            x: 13
+            y: 63
+            z: 1978
+            yaw: 0
+            pitch: 0
+          '4':
+            x: 19
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0
+          '5':
+            x: 25
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0
+      '2':
+        count: 2
+        mob: goblin_2
+        damage: 32.0
+        health: 500.0
+        cords:
+          '1':
+            x: 19
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '2':
+            x: 25
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '3':
+            x: 13
+            y: 63
+            z: 1978
+            yaw: 0
+            pitch: 0
+          '4':
+            x: 19
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0
+          '5':
+            x: 25
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0
+  3-round:
+    type-mobs:
+      '1':
+        count: 3
+        mob: goblin_1
+        damage: 32.0
+        health: 500.0
+        cords:
+          '1':
+            x: 19
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '2':
+            x: 25
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '3':
+            x: 13
+            y: 63
+            z: 1978
+            yaw: 0
+            pitch: 0
+          '4':
+            x: 19
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0
+          '5':
+            x: 25
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0
+      '2':
+        count: 3
+        mob: goblin_2
+        damage: 32.0
+        health: 500.0
+        cords:
+          '1':
+            x: 19
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '2':
+            x: 25
+            y: 63
+            z: 1974
+            yaw: 0
+            pitch: 0
+          '3':
+            x: 13
+            y: 63
+            z: 1978
+            yaw: 0
+            pitch: 0
+          '4':
+            x: 19
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0
+          '5':
+            x: 25
+            y: 63
+            z: 1984
+            yaw: 0
+            pitch: 0

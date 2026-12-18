@@ -1,0 +1,53 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+
+settings:
+  expiration-check-minutes: 1
+
+commands:
+  activate:
+    - 'lp user {player} permission set plus.active'
+    - 'lp user {player} permission set cloudclans.discount'
+    - 'lp user {player} permission set cloudwarps.setwarp'
+    - 'lp user {player} permission set cloudquests.skipquest'
+    - 'lp user {player} permission set cloudutils.cashback'
+    - 'cloudbattlepass give premium {player}'
+  expire:
+    - 'lp user {player} permission unset plus.active'
+    - 'lp user {player} permission unset plus.bonus.yes'
+    - 'lp user {player} permission unset cloudclans.discount'
+    - 'lp user {player} permission unset cloudwarps.setwarp'
+    - 'lp user {player} permission unset cloudquests.skipquest'
+    - 'lp user {player} permission unset cloudutils.cashback'
+    - 'cloudbattlepass take premium {player}'
+
+placeholders:
+  status-active: '&aАктивна'
+  status-inactive: '&cНеактивна'
+  symbol-active: '&6&l+'
+  no-subscription: '&6Нет подписки'
+
+messages:
+  no-perm: '&bПодписка &7» &cУ вас нет прав'
+  reloaded: '&bПодписка &7» &aКонфиг перезагружен'
+  admin-usage: '&bПодписка &7» &f/cloudplus give|take|look|reload'
+  usage-give: '&bПодписка &7» &f/cloudplus give <игрок> <срок>'
+  usage-take: '&bПодписка &7» &f/cloudplus take <игрок>'
+  usage-look: '&bПодписка &7» &f/cloudplus look <игрок>'
+  looked: '&bПодписка &7» &fПодписка игрока &6{player} &fпродлится еще &6{time}'
+  player-not-found: '&bПодписка &7» &cИгрок не найден'
+  invalid-duration: '&bПодписка &7» &cНеверный срок подписки'
+  database-error: '&bПодписка &7» &cОшибка базы данных. Изменение не выполнено'
+  give-success: '&bПодписка &7» &aВы выдали подписку &6Aqua+ &aигроку &6{player} &aна &6{duration}'
+  give-notify: '&bПодписка &7» &aВам была выдана подписка &6Aqua+ &aна &6{duration}'
+  extend-success: '&bПодписка &7» &aВы продлили подписку &6Aqua+ &aигроку &6{player} &aна &6{duration}'
+  extend-notify: '&bПодписка &7» &aВаша подписка &6Aqua+ &aпродлена на &6{duration}'
+  take-success: '&bПодписка &7» &cВы забрали подписку &6Aqua+ &cу игрока &6{player}'
+  take-notify: '&bПодписка &7» &cУ вас забрали подписку &6Aqua+'
+  no-subscription: '&bПодписка &7» &cУ игрока &6{player} &cнет Aqua+'
+  expire-notify: '&bПодписка &7» &cВаша подписка &6Aqua+ &cистекла'

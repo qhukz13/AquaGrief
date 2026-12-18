@@ -1,0 +1,119 @@
+# ForcePack Velocity config
+
+geyser = false
+verify-resource-packs = true
+update-gui = true
+update-gui-speed = 1000
+force-invalid-size = false
+force-constant-download = false
+disable-commands-until-loaded = false
+exclude-commands = []
+bypass-permission = true
+enable-mc-164316-fix = true
+use-new-force-pack-screen = false
+try-to-stop-fake-accept-hacks = true
+delay-pack-sending-by = 0
+debug = false
+
+[web-server]
+enabled = false
+protocol = "http://"
+server-ip = "localhost"
+port = 8080
+port-on-url = true
+
+[unload-pack]
+enable = false
+url = "https://www.convallyria.com/files/BlankPack.zip"
+hash = "42A57218DE3B86A3DC38D1B422FE9BF2633BE653"
+generate-hash = false
+exclude = []
+
+[global-pack]
+enable = false
+
+
+# =========================
+# Server: lobby
+# =========================
+
+[servers.lobby]
+resourcepack.urls = ["http://127.0.0.1:25568/AquaGrief-ResourcePack.zip"]
+resourcepack.hashes = ["1fdfc5937a8fb8172a57d3d7981064d7c14a30be"]
+resourcepack.generate-hash = false
+resourcepack.prompt = "Ресурс-пак AquaGrief: меню, иконки и предметы. Рекомендуем принять."
+
+[servers.lobby.actions.ACCEPTED]
+kick = false
+commands = []
+
+[servers.lobby.actions.DOWNLOADED]
+kick = false
+commands = []
+
+[servers.lobby.actions.SUCCESSFUL]
+kick = false
+commands = []
+
+[servers.lobby.actions.DECLINED]
+kick = false
+commands = []
+
+[servers.lobby.actions.FAILED_DOWNLOAD]
+kick = false
+commands = []
+
+[servers.lobby.actions.FAILED_RELOAD]
+kick = false
+commands = []
+
+[servers.lobby.actions.INVALID_URL]
+kick = false
+commands = []
+
+[servers.lobby.actions.DISCARDED]
+kick = false
+commands = []
+
+
+# =========================
+# Server: grief
+# =========================
+
+[servers.grief]
+resourcepack.urls = ["http://127.0.0.1:25568/AquaGrief-ResourcePack.zip"]
+resourcepack.hashes = ["1fdfc5937a8fb8172a57d3d7981064d7c14a30be"]
+resourcepack.generate-hash = false
+resourcepack.prompt = "Ресурс-пак AquaGrief: меню, иконки и предметы. Рекомендуем принять."
+
+[servers.grief.actions.ACCEPTED]
+kick = false
+commands = []
+
+[servers.grief.actions.DOWNLOADED]
+kick = false
+commands = []
+
+[servers.grief.actions.SUCCESSFUL]
+kick = false
+commands = []
+
+[servers.grief.actions.DECLINED]
+kick = false
+commands = []
+
+[servers.grief.actions.FAILED_DOWNLOAD]
+kick = false
+commands = []
+
+[servers.grief.actions.FAILED_RELOAD]
+kick = false
+commands = []
+
+[servers.grief.actions.INVALID_URL]
+kick = false
+commands = []
+
+[servers.grief.actions.DISCARDED]
+kick = false
+commands = []

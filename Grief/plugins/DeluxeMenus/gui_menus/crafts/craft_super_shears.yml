@@ -1,0 +1,63 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &emine"
+    slot: 26
+    material: WRITTEN_BOOK
+    
+  super_shears:
+    display_name: '&6&lСупер Ножницы &7- &63 &7использований'
+    slot: 24
+    material: SHEARS
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&7Эффективность 25'
+      - '&7Этими ножницами можно &6ломать &7спавнера'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &emine'
+      - '&eНажмите для просмотра'
+  
+  respawn_anchor:
+    material: RESPAWN_ANCHOR
+    slots:
+     - 11
+     - 13
+
+  beacon:
+    material: BEACON
+    slot: 12
+  
+  netherite_ingot:
+    material: NETHERITE_INGOT
+    slot: 20
+    
+  nether_star:
+    material: NETHER_STAR
+    slot: 21
+
+  experience_bottle:
+    material: EXPERIENCE_BOTTLE
+    slot: 22
+  
+  fire_charge:
+    material: FIRE_CHARGE
+    slot: 29
+  
+  shears:
+    material: SHEARS
+    slot: 30
+  
+  fishing_rod:
+    material: FISHING_ROD
+    slot: 31

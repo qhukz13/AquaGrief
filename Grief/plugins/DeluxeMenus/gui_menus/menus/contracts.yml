@@ -1,0 +1,35 @@
+menu_title: '%cloudapi_menu_contracts%'
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] menu'
+      
+  info:
+    material: basehead-ewogICJ0aW1lc3RhbXAiIDogMTc4MjUzNTc4MjIyMywKICAicHJvZmlsZUlkIiA6ICJhNjZhYTBmNDEyZWM0NDExODBmYWE2ZmM4OWQ3MGVkYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTb25pa0J1bWUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTNkYWNiOGUxZGI2Mzk5NjcxNzU2ODI5YjJjODg2YmI4MjczODY4OWM2NjE0OWVkODkwMmYzOWI3YzQ3NjNhMyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9 
+    slot: 21
+    display_name: '&r'
+    lore:
+      - '&e&l❖ &6Цель для убийства'
+      - ''
+      - '&6➥ &7Последняя цель которую вы взяли '
+      - ''
+    click_commands:
+      - '[player] contract info'
+  
+  get:
+    material: IRON_SWORD
+    item_flags: [HIDE_ATTRIBUTES]
+    slot: 23
+    display_name: '&r'
+    lore:
+      - '&e&l❖ &6Взять контракт'
+      - ''
+      - '&6➥ &7Вознаграждение за &7успешное выполнение: '
+      - '   &e2.000 &7монет   '
+    click_commands:
+      - '[player] contract get'

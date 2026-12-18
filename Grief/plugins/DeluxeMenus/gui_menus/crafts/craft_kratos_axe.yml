@@ -1,0 +1,64 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &ewood"
+    slot: 26
+    material: WRITTEN_BOOK
+    
+  kratos_axe:
+    display_name: '&c&lТопор Кратоса'
+    slot: 24
+    material: NETHERITE_AXE
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&7Заговор огня II'
+      - '&7Острота VI'
+      - '&7Прочность III'
+      - ''
+      - '&7Когда в руке'
+      - '&cЗамедление II'
+      - ''      
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &ewood'
+      - '&eНажмите для просмотра'  
+  
+  netherite_sword:
+    material: NETHERITE_SWORD
+    slot: 11
+    
+  netherite_axe:
+    material: NETHERITE_AXE
+    slot: 31
+    
+  spawner:
+    material: SPAWNER
+    slot: 21
+  
+  nether_star:
+    material: NETHER_STAR
+    slots:
+     - 13
+     - 29 
+  
+  bubble_coral:
+    display_name: '&5Осколок Энда'
+    material: BUBBLE_CORAL
+    model_data: 100
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    slots:
+     - 12
+     - 20
+     - 22
+     - 30

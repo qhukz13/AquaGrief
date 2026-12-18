@@ -1,0 +1,346 @@
+menu_title: '%cloudapi_menu_shop_books%'
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+  
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7у администрации сервера'
+  
+  wisdom:
+    material: ENCHANTED_BOOK
+    slot: 12
+    display_name: '&6Чародейская книга'
+    lore:
+      - '&7Мудрец'
+      - ''
+      - '&fЦена:&6 249 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 249'
+      - '[console] cashback give %player_name% points 249'
+      - '[console] cloudenchants give WISDOM_BOOK %player_name%'
+      - '[refresh]'
+  
+  drill:
+    material: ENCHANTED_BOOK
+    slot: 13
+    display_name: '&6Чародейская книга'
+    lore:
+      - '&7Бур (Копает 3х3)'
+      - ''
+      - '&fЦена:&6 449 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 449
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 449'
+      - '[console] cashback give %player_name% points 449'
+      - '[console] cloudenchants give DRILL_BOOK %player_name%'
+      - '[refresh]'
+  
+  woodcutter:
+    material: ENCHANTED_BOOK
+    slot: 14
+    display_name: '&6Чародейская книга'
+    lore:
+      - '&7Лесник'
+      - ''
+      - '&fЦена:&6 319 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 319
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 319'
+      - '[console] cashback give %player_name% points 319'
+      - '[console] cloudenchants give WOODCUTTER_BOOK %player_name%'
+      - '[refresh]'
+  
+  lighter:
+    material: ENCHANTED_BOOK
+    slot: 21
+    display_name: '&6Чародейская книга'
+    lore:
+      - '&7Светлячок (Подсвечивает игрока)'
+      - ''
+      - '&fЦена:&6 349 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 349
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 349'
+      - '[console] cashback give %player_name% points 349'
+      - '[console] cloudenchants give LIGHTNER_BOOK %player_name%'
+      - '[refresh]'
+  
+  telepation:
+    material: ENCHANTED_BOOK
+    slot: 22
+    display_name: '&6Чародейская книга'
+    lore:
+      - '&7Телепатия'
+      - ''
+      - '&fЦена:&6 199 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] cloudenchants give TELEPATION_BOOK %player_name%'
+      - '[refresh]'
+  
+  stealer:
+    material: ENCHANTED_BOOK
+    slot: 23
+    display_name: '&6Чародейская книга'
+    lore:
+      - '&7Грабитель'
+      - ''
+      - '&fЦена:&6 589 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 589
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 589'
+      - '[console] cashback give %player_name% points 589'
+      - '[console] cloudenchants give STEALER_BOOK %player_name%'
+      - '[refresh]'
+  runa_1:
+    material: rib_armor_trim_smithing_template
+    slot: 30
+    display_name: '&cРуна Силы'
+    lore:
+      - '&7Применяется к:'
+      - '&9 Доспехам'
+      - '&7Материалы:'
+      - '&9 Слитки и кристаллы'
+      - '&7Эффект за полный сет:'
+      - '&9 Сила II'
+      - ''
+      - '&8Нужна на всех 4 частях брони'
+      - ''
+      - '&fЦена:&6 409 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 409
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 409'
+      - '[console] cashback give %player_name% points 409'
+      - '[console] cloudenchants give rune_strength %player_name%'
+      - '[refresh]'
+  runa_2:
+    material: flow_armor_trim_smithing_template
+    slot: 31
+    display_name: '&bРуна Скорости'
+    lore:
+      - '&7Применяется к:'
+      - '&9 Доспехам'
+      - '&7Материалы:'
+      - '&9 Слитки и кристаллы'
+      - '&7Эффект за полный сет:'
+      - '&9 Скорость II'
+      - ''
+      - '&8Нужна на всех 4 частях брони'
+      - ''
+      - '&fЦена:&6 399 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 399
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 399'
+      - '[console] cashback give %player_name% points 399'
+      - '[console] cloudenchants give rune_speed %player_name%'
+      - '[refresh]'
+  runa_3:
+    material: snout_armor_trim_smithing_template
+    slot: 32
+    display_name: '&8Руна Сопротивления'
+    lore:
+      - '&7Применяется к:'
+      - '&9 Доспехам'
+      - '&7Материалы:'
+      - '&9 Слитки и кристаллы'
+      - '&7Эффект за полный сет:'
+      - '&9 Сопротивление II'
+      - ''
+      - '&8Нужна на всех 4 частях брони'
+      - ''
+      - '&fЦена:&6 409 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 409
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 409'
+      - '[console] cashback give %player_name% points 409'
+      - '[console] cloudenchants give rune_resistance %player_name%'
+      - '[refresh]'
+  runa_4:
+    material: dune_armor_trim_smithing_template
+    slot: 39
+    display_name: '&fРуна Регенерации'
+    lore:
+      - '&7Применяется к:'
+      - '&9 Доспехам'
+      - '&7Материалы:'
+      - '&9 Слитки и кристаллы'
+      - '&7Эффект за полный сет:'
+      - '&9 Регенерация II'
+      - ''
+      - '&8Нужна на всех 4 частях брони'
+      - ''
+      - '&fЦена:&6 299 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 299
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 299'
+      - '[console] cashback give %player_name% points 299'
+      - '[console] cloudenchants give rune_regeneration %player_name%'
+      - '[refresh]'
+  runa_5:
+    material: spire_armor_trim_smithing_template
+    slot: 40
+    display_name: '&dРуна Прилива Здоровья'
+    lore:
+      - '&7Применяется к:'
+      - '&9 Доспехам'
+      - '&7Материалы:'
+      - '&9 Слитки и кристаллы'
+      - '&7Эффект за полный сет:'
+      - '&9 Прилив здоровья II'
+      - ''
+      - '&8Нужна на всех 4 частях брони'
+      - ''
+      - '&fЦена:&6 219 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 219'
+      - '[console] cashback give %player_name% points 219'
+      - '[console] cloudenchants give rune_health_boost %player_name%'
+      - '[refresh]'
+  runa_6:
+    material: bolt_armor_trim_smithing_template
+    slot: 41
+    display_name: '&6Руна Огнестойкости'
+    lore:
+      - '&7Применяется к:'
+      - '&9 Доспехам'
+      - '&7Материалы:'
+      - '&9 Слитки и кристаллы'
+      - '&7Эффект за полный сет:'
+      - '&9 Огнестойкость I'
+      - ''
+      - '&8Нужна на всех 4 частях брони'
+      - ''
+      - '&fЦена:&6 119 &f%cloudapi_really%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 119'
+      - '[console] cashback give %player_name% points 119'
+      - '[console] cloudenchants give rune_fire_resistance %player_name%'
+      - '[refresh]'

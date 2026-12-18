@@ -1,0 +1,25 @@
+id: growgarden
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: 03ca490f-76dd-47a4-9c87-090a4810b525
+world: world_spawn
+location:
+  x: 47.5
+  y: 56.0
+  z: -19.5
+  yaw: 171.76306
+  pitch: 81.900276
+type: slime
+properties:
+  invisible: 'true'
+hologram:
+  lines:
+  - '&6⚡ &e&lГроу Гарден &6⚡ 3.75'
+  - |-
+    &b◆ &f&lОбменяй опыт на награды &b◆
+    &7Играй и получай опыт
+    Выбирай лучшие награды 2.5
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;Z2c=;1000;RIGHT_CLICK;0

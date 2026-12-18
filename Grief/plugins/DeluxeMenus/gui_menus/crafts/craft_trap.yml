@@ -1,0 +1,54 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &efish"
+    slot: 26
+    material: WRITTEN_BOOK
+    
+  trap:
+    display_name: '&b&lЛовушка'
+    slot: 24
+    material: HEART_OF_THE_SEA
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7При нажатии ПКМ:'
+      - '&9Ставит ловушку вокруг игрока'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efish'
+      - '&eНажмите для просмотра'
+      
+  blue_stained_glass:
+    material: BLUE_STAINED_GLASS
+    slots:
+     - 11
+     - 13
+     - 29
+     - 31
+  
+  chorus_flower:
+    material: CHORUS_FLOWER
+    slots:
+     - 20
+     - 22
+     - 30
+  
+  nether_star:
+    material: NETHER_STAR
+    slot: 12
+
+  heart_of_the_sea:
+    material: HEART_OF_THE_SEA
+    slot: 21

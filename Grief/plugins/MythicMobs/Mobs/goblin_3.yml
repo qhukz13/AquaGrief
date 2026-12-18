@@ -1,0 +1,27 @@
+goblin_3:
+  Type: ZOMBIE
+  Display: '&e&lКороль гоблинов'
+  Health: 5000
+  Damage: 50
+  AIGoalSelectors:
+  - 0 clear
+  - 1 meleeattack
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 players
+  Options:
+    Persistent: true
+    AlwaysShowName: false
+    PreventOtherDrops: true
+    KnockbackResistance: 0.15
+    MovementSpeed: 0.24
+    Collidable: true
+    Silent: false
+    FollowRange: 32
+    PreventSunburn: true
+  Skills:
+  - skill{s=goblin_3_attack;sync=true} @target ~onTimer:20
+  - skill{s=goblin_3_death} @self ~onDeath
+  - model{mid=goblin_3;i=true;step=1;ride=true} @self ~onSpawn
+  - model{mid=goblin_3;i=true;step=1;ride=true} @self ~onLoad

@@ -1,0 +1,250 @@
+database:
+  type: "SQLite" # Доступны: SQLite, MySQL
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+
+settings:
+  listingDurationHours: 24
+  maxItemsDefault: 5
+  itemsPerPage: 28
+
+gui:
+  auction:
+    title: "%cloudapi_menu_auction"
+    slots: [10,11,12,13,14,15,16,19,20,21,22,23,24,25,28,29,30,31,32,33,34,37,38,39,40,41,42,43]
+
+  my:
+    title: "%cloudapi_menu_auction_my%"
+    slots: [10,11,12,13,14,15,16,19,20,21,22,23,24,25,28,29,30,31,32,33,34,37,38,39,40,41,42,43]
+
+  confirm:
+    title: "%cloudapi_menu_auction_purchase%"
+    itemSlot: 22
+    confirmSlots: [19,20,28,29]
+    cancelSlots: [24,25,33,34]
+
+  category:
+    title: "%cloudapi_menu_auction_category%"
+
+buttons:
+  sort:
+    slot: 3
+    material: HOPPER
+    customModelData: 10006
+    name: "&6&lСортировка"
+    lore:
+      - "&7Нажмите, чтобы изменить сортировку"
+      - "{sortTypes}"
+
+  refresh:
+    slot: 4
+    material: SNOWBALL
+    customModelData: 10005
+    name: "&6&lОбновить аукцион"
+    lore:
+      - "&7Нажмите, чтобы &6обновить"
+      - "&7список товара"
+
+  category:
+    slot: 5
+    material: COMPARATOR
+    customModelData: 10007
+    name: "&6&lВыбрать категорию"
+    lore:
+      - "&7Нажмите, чтобы выбрать категорию"
+      - "&7Сейчас выбрана: {current}"
+
+  myItems:
+    slot: 49
+    material: OAK_DOOR
+    customModelData: 10004
+    name: "&6&lВаши Товары"
+    lore:
+      - " &7Истекшие товары: &6{expired}"
+      - " &7Товары на продаже: &6{active}&7/&6{max}"
+      - ""
+      - "&6Нажмите, чтобы посмотреть свои товары"
+
+  nextPage:
+    slot: 53
+    material: ARROW
+    customModelData: 10003
+    name: "&6&lСледующая страница"
+    lore:
+      - "&7Нажмите, чтобы перейти на"
+      - "&6следующую &7страницу"
+
+  prevPage:
+    slot: 45
+    material: ARROW
+    customModelData: 10002
+    name: "&6&lПредыдущая страница"
+    lore:
+      - "&7Нажмите, чтобы перейти на"
+      - "&6предыдущую &7страницу"
+
+  back:
+    slot: 49
+    material: OAK_DOOR
+    customModelData: 10004
+    name: "&6&lГлавная"
+    lore:
+      - "&f"
+
+  confirm:
+    material: LIME_STAINED_GLASS_PANE
+    name: "&6&lКупить"
+    lore:
+      - "&f"
+
+  cancel:
+    material: RED_STAINED_GLASS_PANE
+    name: "&c&lОтмена"
+    lore:
+      - "&f"
+
+categories:
+  ALL:
+    slot: 10
+    material: BARRIER
+    name: "&6&lВсе Предметы"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+
+  ARMOR:
+    slot: 13
+    material: TOTEM_OF_UNDYING
+    name: "&6&lБроня"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+
+  WEAPONS:
+    slot: 16
+    material: BOW
+    name: "&6&lОружие"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+
+  TOOLS:
+    slot: 19
+    material: DIAMOND_PICKAXE
+    name: "&6&lИнструменты"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+
+  HEADS:
+    slot: 22
+    material: PLAYER_HEAD
+    name: "&6&lШары&8/&6&lГоловы"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+
+  SPAWNERS:
+    slot: 25
+    material: SPAWNER
+    name: "&6&lСпавнера"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+
+  ENCHANTS:
+    slot: 28
+    material: ENCHANTED_BOOK
+    name: "&6&lЗачарования"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+
+  FOOD:
+    slot: 31
+    material: APPLE
+    name: "&6&lЕда"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+
+  POTIONS:
+    slot: 34
+    material: POTION
+    name: "&6&lЗелья"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+
+itemDisplay:
+  lore:
+    - ""
+    - " &7Продавец: &6{seller} {status}"
+    - " &7Цена: &6{price}"
+    - " &7Истекает через: &6{time}"
+    - ""
+    - " &6{clickAction}"
+  status:
+    online: "&7(&aОнлайн&7)"
+    offline: "&7(&cОффлайн&7)"
+  clickAction: "Нажмите, чтобы купить"
+
+myItemsDisplay:
+  lore:
+    - ""
+    - " &7Цена: &6{price}"
+    - " &7Истекает через: &6{time}"
+    - ""
+    - " &6{clickAction}"
+  clickAction: "Нажмите, чтобы снять с продажи"
+
+sortTypes:
+  NEWEST: "▪ Сначала новые"
+  OLDEST: "▪ Сначала старые"
+  CHEAPEST: "▪ Сначала дешевые"
+  EXPENSIVE: "▪ Сначала дорогие"
+
+messages:
+  onlyPlayers: "&bАукцион &7» &cДанная команда доступна только для игрока"
+  usage:
+    - "&bАукцион &7» &6&lАукцион"
+    - "&bАукцион &7» &6/auction &7- открыть товары"
+    - "&bАукцион &7» &6/auction search [Предмет] &7- поиск по аукциону"
+    - "&bАукцион &7» &6/auction sell (Цена) &7- выставить предмет на продажу"
+    - "&bАукцион &7» &6/auction my &7- просмотреть свои товары"
+  adminUsage: "&bАукцион &7» &f/cloudauction reload/resetdb"
+  noPerms: "&bАукцион &7» &cУ вас нет прав"
+  reloadCmd: "&bАукцион &7» &aКонфиг перезагружен"
+  resetdbCmd: "&bАукцион &7» &aБаза данных очищена"
+  noItemInHand: "&bАукцион &7» &cВозьмите предмет в руку, который хотите продать"
+  maxItemsReached: "&bАукцион &7» &cВы достигли лимита на продажу предметов"
+  itemListed: "&bАукцион &7» &aВы успешно выставили предмет на продажу"
+  invalidPrice: "&bАукцион &7» &cЦена указана некорректно"
+  itemPurchased: "&bАукцион &7» &aВы успешно купили предмет"
+  itemSold: "&bАукцион &7» &6{buyer} &fкупил у вас &6{item} &fза &6{price}$"
+  notEnoughMoney: "&bАукцион &7» &cНедостаточно средств для совершения этой покупки"
+  cantBuyOwnItem: "&bАукцион &7» &cВы не можете купить свой же товар"
+  itemAlreadySold: "&bАукцион &7» &cЭтот предмет уже был продан"
+  inventoryFull: "&bАукцион &7» &cУ вас полный инвентарь"
+  itemExpired: "&bАукцион &7» &cСрок действия этого предмета истек"
+  itemReturned: "&bАукцион &7» &aПредмет возвращен в ваш инвентарь"
+  itemExpiredReturned: "&bАукцион &7» &aСрок действия товара истек, предмет возвращен в инвентарь"
+  inventoryFullPending: "&bАукцион &7» &cИнвентарь полон"
+  expiredItemsReturned: "&bАукцион &7» &aИстекшие предметы с аукциона возвращены в ваш инвентарь"
+  expiredItemClaimed: "&bАукцион &7» &aВы забрали истекший предмет"
+  itemNotFound: "&bАукцион &7» &cПредмет не найден"
+  notYourItem: "&bАукцион &7» &cЭто не ваш предмет"
+  itemNotExpired: "&bАукцион &7» &cЭтот предмет еще не истек"
+  specifyPrice: "&bАукцион &7» &cУкажите цену для продажи"
+  specifySearch: "&bАукцион &7» &cУкажите запрос для поиска"
+
+time:
+  expired: "Истекло"
+  days: " д."
+  hours: " ч."
+  minutes: " мин."
+  seconds: " сек."
+
+groupPermissions:
+  - "cloudauction.default.2"
+  - "cloudauction.hero.5"
+  - "cloudauction.titan.7"
+  - "cloudauction.avenger.9"
+  - "cloudauction.overlord.14"
+  - "cloudauction.magister.22"
+  - "cloudauction.imperator.36"
+  - "cloudauction.dragon.999"

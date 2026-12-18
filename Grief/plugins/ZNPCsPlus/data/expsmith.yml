@@ -1,0 +1,28 @@
+id: expsmith
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: 7474ad10-329b-4782-b414-126a36e89799
+world: world_spawn
+location:
+  x: 43.55222342928712
+  y: 57.0
+  z: -36.461133495579155
+  yaw: -89.11304
+  pitch: 1.8000557
+type: player
+properties:
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  force_body_rotation: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTYyMTI3MDQ0OTA3NCwKICAicHJvZmlsZUlkIiA6ICIyMWUzNjdkNzI1Y2Y0ZTNiYjI2OTJjNGEzMDBhNGRlYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJHZXlzZXJNQyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xMTVkMDBlYWE0MmRiNzNlZWE4ZDE3ZjA1ZmNiYTYwOWViMWNmMjVjNzdkMDFkOWQyMzZiMzJhNDE2NDhmMTMxIgogICAgfQogIH0KfQ==;Nz5ayc2Gm+ca5wGKJMg2MwceN1EoeNNlXznIF0n0ANGZVSpdHzHz3Z/bASkOyH4HYlTaXuQQNjtc5e4XhuswUR9/zgO4Gw+Kj/XQLDU8X3c6BoIWev5sCZLK7FTJKi90jb7fV+IM9FwQM54XhUa21OY+/7oVC9SMp/krK8kE1qm0LBWgo7ogXR/6HPAHO8S3pYALFQOKVmfkDwgAOoitvsI0ZElJyaQDrwia7fVOiu27IUS3BmP7e6u7tCJOMnfEM4NE6rQ4zo6wHJ1lB/iok8HXWadcywYpQNlPZ1lnZsqXhbCs0PcxSRiWkiOJD2gZDpfQUCLWtB5ltiF2AxdIE6/5jYv/Lf7PNevvsbQraraTZI+POwLHLQ//I39gCz+c+bZu7k/nLONKOXeXnNM9feedd8G2jvO+AjjC1MlFEtAVxTUaOKunP7EanlVyiWblH7iO1GTRlwyFmtuKMmnL9qMWjmJGZZZlXcN5bWalhkyMZ9NppvEgAcnhgdPaYbTSc4cHU65JMoAs6A5Aimtyr8YTIXnvD5WczGnYFnMjbSvmO04snZKnYVYHz5FA1e6MU0fj4gILWPZg7Lkw+BJfUH/cfJB42kutMIUim/uSfujBS7bqSC/9SrbVG/Z0UXcnXM35LVyWbJM+Eje/g4uVL8Mfg+rmZOMbnh183TklPhM=;
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+hologram:
+  lines:
+  - '&9&lОпытный Кузнец'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;cmVwYWlyZXhw;3000;RIGHT_CLICK;0

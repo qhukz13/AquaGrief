@@ -1,0 +1,688 @@
+towers:
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_5:
+    number: 41
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -1466
+    y: 63
+    z: -855
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: -1505
+      min-y: 62
+      min-z: -893
+      max-x: -1438
+      max-y: 157
+      max-z: -825
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_16:
+    number: 42
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -1882
+    y: 62
+    z: 1484
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: -1910
+      min-y: 61
+      min-z: 1454
+      max-x: -1843
+      max-y: 156
+      max-z: 1522
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_17:
+    number: 43
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: 1196
+    y: 66
+    z: 427
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: 1168
+      min-y: 65
+      min-z: 397
+      max-x: 1235
+      max-y: 160
+      max-z: 465
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_52:
+    number: 44
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -1810
+    y: 61
+    z: -111
+    rotation: NONE
+    bounds:
+      min-x: -1848
+      min-y: 60
+      min-z: -139
+      max-x: -1780
+      max-y: 155
+      max-z: -72
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_57:
+    number: 45
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 2906
+    y: 78
+    z: -330
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: 2896
+      min-y: 61
+      min-z: -340
+      max-x: 2916
+      max-y: 112
+      max-z: -320
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_60:
+    number: 46
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: 1523
+    y: 59
+    z: 2567
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: 1484
+      min-y: 58
+      min-z: 2529
+      max-x: 1551
+      max-y: 153
+      max-z: 2597
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_91:
+    number: 47
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -1029
+    y: 61
+    z: 2570
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: -1057
+      min-y: 60
+      min-z: 2540
+      max-x: -990
+      max-y: 155
+      max-z: 2608
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_110:
+    number: 48
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -2256
+    y: 66
+    z: 488
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: -2295
+      min-y: 65
+      min-z: 450
+      max-x: -2228
+      max-y: 160
+      max-z: 518
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_117:
+    number: 49
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: 629
+    y: 54
+    z: -2800
+    rotation: NONE
+    bounds:
+      min-x: 591
+      min-y: 53
+      min-z: -2828
+      max-x: 659
+      max-y: 148
+      max-z: -2761
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_173:
+    number: 50
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -2132
+    y: 61
+    z: -661
+    rotation: CLOCKWISE_180
+    bounds:
+      min-x: -2162
+      min-y: 60
+      min-z: -700
+      max-x: -2094
+      max-y: 155
+      max-z: -633
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_184:
+    number: 51
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: 1178
+    y: 58
+    z: -1633
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: 1139
+      min-y: 57
+      min-z: -1671
+      max-x: 1206
+      max-y: 152
+      max-z: -1603
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_183:
+    number: 52
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 2611
+    y: 78
+    z: -453
+    rotation: NONE
+    bounds:
+      min-x: 2601
+      min-y: 61
+      min-z: -463
+      max-x: 2621
+      max-y: 112
+      max-z: -443
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_188:
+    number: 53
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 1849
+    y: 95
+    z: -1636
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: 1839
+      min-y: 78
+      min-z: -1646
+      max-x: 1859
+      max-y: 129
+      max-z: -1626
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_192:
+    number: 54
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -87
+    y: 62
+    z: 1391
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: -115
+      min-y: 61
+      min-z: 1361
+      max-x: -48
+      max-y: 156
+      max-z: 1429
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_204:
+    number: 55
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -2476
+    y: 62
+    z: -1201
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: -2504
+      min-y: 61
+      min-z: -1231
+      max-x: -2437
+      max-y: 156
+      max-z: -1163
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_207:
+    number: 56
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: 1877
+    y: 59
+    z: 1168
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: 1849
+      min-y: 58
+      min-z: 1138
+      max-x: 1916
+      max-y: 153
+      max-z: 1206
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_213:
+    number: 57
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -2714
+    y: 60
+    z: 95
+    rotation: NONE
+    bounds:
+      min-x: -2752
+      min-y: 59
+      min-z: 67
+      max-x: -2684
+      max-y: 154
+      max-z: 134
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_216:
+    number: 58
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: 1511
+    y: 58
+    z: 2329
+    rotation: CLOCKWISE_180
+    bounds:
+      min-x: 1481
+      min-y: 57
+      min-z: 2290
+      max-x: 1549
+      max-y: 152
+      max-z: 2357
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_229:
+    number: 59
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: 995
+    y: 59
+    z: -779
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: 967
+      min-y: 58
+      min-z: -809
+      max-x: 1034
+      max-y: 153
+      max-z: -741
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_232:
+    number: 60
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -808
+    y: 57
+    z: 2161
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: -847
+      min-y: 56
+      min-z: 2123
+      max-x: -780
+      max-y: 151
+      max-z: 2191
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_234:
+    number: 61
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: 1901
+    y: 59
+    z: -1381
+    rotation: CLOCKWISE_180
+    bounds:
+      min-x: 1871
+      min-y: 58
+      min-z: -1420
+      max-x: 1939
+      max-y: 153
+      max-z: -1353
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_233:
+    number: 62
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 438
+    y: 87
+    z: 2943
+    rotation: CLOCKWISE_180
+    bounds:
+      min-x: 428
+      min-y: 70
+      min-z: 2933
+      max-x: 448
+      max-y: 121
+      max-z: 2953
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_237:
+    number: 63
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -467
+    y: 60
+    z: 1988
+    rotation: CLOCKWISE_180
+    bounds:
+      min-x: -497
+      min-y: 59
+      min-z: 1949
+      max-x: -429
+      max-y: 154
+      max-z: 2016
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_1_246:
+    number: 64
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_1
+    schematic: plugins/CloudEnderTower/ender_tower_1.schem
+    x: -1408
+    y: 57
+    z: -2182
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: -1436
+      min-y: 56
+      min-z: -2212
+      max-x: -1369
+      max-y: 151
+      max-z: -2144
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_246:
+    number: 65
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: -2485
+    y: 96
+    z: 610
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: -2495
+      min-y: 79
+      min-z: 600
+      max-x: -2475
+      max-y: 130
+      max-z: 620
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_271:
+    number: 66
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: -457
+    y: 79
+    z: 2308
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: -467
+      min-y: 62
+      min-z: 2298
+      max-x: -447
+      max-y: 113
+      max-z: 2318
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_323:
+    number: 67
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 947
+    y: 96
+    z: -885
+    rotation: NONE
+    bounds:
+      min-x: 937
+      min-y: 79
+      min-z: -895
+      max-x: 957
+      max-y: 130
+      max-z: -875
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_346:
+    number: 68
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 1360
+    y: 88
+    z: 2616
+    rotation: NONE
+    bounds:
+      min-x: 1350
+      min-y: 71
+      min-z: 2606
+      max-x: 1370
+      max-y: 122
+      max-z: 2626
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_364:
+    number: 69
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: -1293
+    y: 95
+    z: 444
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: -1303
+      min-y: 78
+      min-z: 434
+      max-x: -1283
+      max-y: 129
+      max-z: 454
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_373:
+    number: 70
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 339
+    y: 65
+    z: -2050
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: 329
+      min-y: 48
+      min-z: -2060
+      max-x: 349
+      max-y: 99
+      max-z: -2040
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_377:
+    number: 71
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: -2727
+    y: 77
+    z: -159
+    rotation: CLOCKWISE_180
+    bounds:
+      min-x: -2737
+      min-y: 60
+      min-z: -169
+      max-x: -2717
+      max-y: 111
+      max-z: -149
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_378:
+    number: 72
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: -1274
+    y: 92
+    z: 2269
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: -1284
+      min-y: 75
+      min-z: 2259
+      max-x: -1264
+      max-y: 126
+      max-z: 2279
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_401:
+    number: 73
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 2700
+    y: 90
+    z: 335
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: 2690
+      min-y: 73
+      min-z: 325
+      max-x: 2710
+      max-y: 124
+      max-z: 345
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_423:
+    number: 74
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 2369
+    y: 79
+    z: -244
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: 2359
+      min-y: 62
+      min-z: -254
+      max-x: 2379
+      max-y: 113
+      max-z: -234
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_426:
+    number: 75
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: -781
+    y: 93
+    z: 2283
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: -791
+      min-y: 76
+      min-z: 2273
+      max-x: -771
+      max-y: 127
+      max-z: 2293
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_479:
+    number: 76
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: -1484
+    y: 67
+    z: -991
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: -1494
+      min-y: 50
+      min-z: -1001
+      max-x: -1474
+      max-y: 101
+      max-z: -981
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_490:
+    number: 77
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: -2602
+    y: 69
+    z: 1157
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: -2612
+      min-y: 52
+      min-z: 1147
+      max-x: -2592
+      max-y: 103
+      max-z: 1167
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_491:
+    number: 78
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 209
+    y: 88
+    z: -2620
+    rotation: NONE
+    bounds:
+      min-x: 199
+      min-y: 71
+      min-z: -2630
+      max-x: 219
+      max-y: 122
+      max-z: -2610
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_549:
+    number: 79
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 395
+    y: 83
+    z: -1662
+    rotation: CLOCKWISE_180
+    bounds:
+      min-x: 385
+      min-y: 66
+      min-z: -1672
+      max-x: 405
+      max-y: 117
+      max-z: -1652
+  2d80bbb4c1764efaae5f71a8038a1875_ender_tower_2_664:
+    number: 80
+    world-name: world_the_end
+    world-uid: 2d80bbb4-c176-4efa-ae5f-71a8038a1875
+    type: ender_tower_2
+    schematic: plugins/CloudEnderTower/ender_tower_2.schem
+    x: 21
+    y: 92
+    z: 1505
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: 11
+      min-y: 75
+      min-z: 1495
+      max-x: 31
+      max-y: 126
+      max-z: 1515
+progress:
+  4e9a2fe5-037c-4d08-8629-dd62a769be0d:
+    ender_tower_1: 172
+    ender_tower_2: 407
+  2d80bbb4-c176-4efa-ae5f-71a8038a1875:
+    ender_tower_2: 665
+    ender_tower_1: 247

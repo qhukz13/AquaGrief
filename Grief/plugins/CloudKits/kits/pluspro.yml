@@ -1,0 +1,167 @@
+name: pluspro
+cooldown: 3d
+permission: cloudkits.kit.pluspro
+items:
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:enchanted_golden_apple
+    count: 3
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:golden_apple
+    count: 22
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:lime_shulker_box
+    count: 1
+    components:
+      minecraft:custom_name: '{extra:["Книги"],italic:0b,text:""}'
+      minecraft:container: '[{item:{count:1,id:"minecraft:lime_wool"},slot:0},{item:{count:1,id:"minecraft:lime_wool"},slot:1},{item:{count:1,id:"minecraft:enchanted_book"},slot:2},{item:{count:1,id:"minecraft:enchanted_book"},slot:3},{item:{count:1,id:"minecraft:experience_bottle"},slot:4},{item:{count:1,id:"minecraft:enchanted_book"},slot:5},{item:{count:1,id:"minecraft:enchanted_book"},slot:6},{item:{count:1,id:"minecraft:lime_wool"},slot:7},{item:{count:1,id:"minecraft:lime_wool"},slot:8},{item:{count:1,id:"minecraft:lime_wool"},slot:9},{item:{count:1,id:"minecraft:lime_wool"},slot:10},{item:{count:1,id:"minecraft:lime_wool"},slot:11},{item:{count:1,id:"minecraft:enchanted_book"},slot:12},{item:{count:1,id:"minecraft:enchanted_book"},slot:13},{item:{count:1,id:"minecraft:enchanted_book"},slot:14},{item:{count:1,id:"minecraft:lime_wool"},slot:15},{item:{count:1,id:"minecraft:lime_wool"},slot:16},{item:{count:1,id:"minecraft:lime_wool"},slot:17},{item:{count:1,id:"minecraft:lime_wool"},slot:18},{item:{count:1,id:"minecraft:lime_wool"},slot:19},{item:{count:1,id:"minecraft:lime_wool"},slot:20},{item:{count:1,id:"minecraft:enchanted_book"},slot:21},{item:{count:1,id:"minecraft:enchanted_book"},slot:22},{item:{count:1,id:"minecraft:enchanted_book"},slot:23},{item:{count:1,id:"minecraft:lime_wool"},slot:24},{item:{count:1,id:"minecraft:lime_wool"},slot:25},{item:{count:1,id:"minecraft:lime_wool"},slot:26}]'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:experience_bottle
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:experience_bottle
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:experience_bottle
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:experience_bottle
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:experience_bottle
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:experience_bottle
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:firework_rocket
+    count: 12
+    components:
+      minecraft:fireworks: '{flight_duration:3b}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:golden_carrot
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:dragon_breath
+    count: 30
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:spawner
+    count: 2
+    components:
+      minecraft:block_entity_data: '{Delay:20s,MaxNearbyEntities:6s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:16s,SpawnCount:4s,SpawnPotentials:[],SpawnRange:4s,id:"minecraft:mob_spawner"}'
+      minecraft:custom_name: '{extra:[{italic:1b,text:"pig Spawner"}],text:""}'
+      minecraft:custom_data: '{PublicBukkitValues:{"essentials:convert":1b}}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:spider_spawn_egg
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:creeper_spawn_egg
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:tipped_arrow
+    count: 32
+    components:
+      minecraft:potion_contents: '{potion:"minecraft:strong_harming"}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:tipped_arrow
+    count: 64
+    components:
+      minecraft:potion_contents: '{potion:"minecraft:strong_harming"}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:ender_chest
+    count: 4
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:respawn_anchor
+    count: 2
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:white_shulker_box
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:magenta_shulker_box
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:enchanted_book
+    count: 1
+    components:
+      minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Телепатия",underlined:0b}],text:""}]'
+      minecraft:custom_data: '{PublicBukkitValues:{"minecraft:telepation":"telepation"}}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:chorus_fruit
+    count: 64
+    schema_version: 1
+claim-access-line: '&fДоступен &x&F&D&0&0&E&4&lD&x&F&1&0&7&E&9&lR&x&E&6&0&E&E&D&lA&x&D&A&1&6&F&2&lG&x&C&F&1&D&F&6&lO&x&C&3&2&4&F&B&lN'

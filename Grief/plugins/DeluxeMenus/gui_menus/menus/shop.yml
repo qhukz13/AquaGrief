@@ -1,0 +1,186 @@
+menu_title: '%cloudapi_menu_shop%'
+open_command: shop
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] menu'
+  
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7у администрации сервера'
+      
+  grief:
+    material: DIAMOND_SWORD
+    model_data: 10100
+    item_flags: [HIDE_ATTRIBUTES]
+    slot: 12
+    display_name: '&6&lВсе для грифа'
+    lore:
+      - ''
+      - '&7Тут все самое необходимое'
+      - '&7Для успешного грифа'
+      - ''
+      - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] shop_grief'
+  
+  balls:
+    material: ENDER_EYE
+    model_data: 10104
+    slot: 13
+    display_name: '&6&lШары'
+    lore:
+      - ''
+      - '&7Хочешь быть сильнее в ПВП?'
+      - '&7Эффекты данных шаров'
+      - '&7тебе несомненно помогут'
+      - ''
+      - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] shop_balls'
+  
+  spawners:
+    material: EGG
+    model_data: 10103
+    slot: 14
+    display_name: '&6&lСпавнеры'
+    lore:
+      - ''
+      - '&7Нужна фармилка с мобов?'
+      - '&7Спавнеры продаются'
+      - '&7здесь'
+      - ''
+      - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] shop_spawners'
+  
+  pve:
+    material: WHEAT
+    model_data: 10101
+    slot: 20
+    display_name: '&6&lВсе для PVE'
+    lore:
+      - ''
+      - '&7Печки, зельеварки и шары'
+      - '&7Которые помогут вам с'
+      - '&7Развитием на сервере'
+      - ''
+      - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] shop_pve'
+  
+  weapons:
+    material: PAPER
+    model_data: 10102
+    slot: 21
+    display_name: '&6&lОружие и инструменты'
+    lore:
+      - ''
+      - '&7Здесь вы можете купить'
+      - '&7Уникальное оружие и инструменты'
+      - ''
+      - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] shop_weapons'
+  
+  season:
+    material: TUBE_CORAL
+    slot: 22
+    display_name: '&6&lСезонные предметы'
+    lore:
+      - ''
+      - '&7В этом разделе ты сможешь купить уникальные'
+      - '&7сезонные предметы для успешного пвп'
+      - ''
+      - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] shop_season'
+  
+  books:
+    material: BOOK
+    model_data: 10107
+    slot: 23
+    display_name: '&6&lТемный маг'
+    lore:
+      - ''
+      - '&7Хочешь улучшить предмет на особое зачарование?'
+      - '&7Тут ты сможешь его себе купить'
+      - ''
+      - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] shop_books'
+  
+  auras:
+    material: CLAY_BALL
+    model_data: 10109
+    slot: 24
+    display_name: '&6&lАуры'
+    lore:
+      - ''
+      - '&7Хочешь купить себе ауры?'
+      - '&7Тут ты сможешь их себе купить'
+      - ''
+      - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] shop_auras'
+  
+  enderchest:
+    material: END_PORTAL_FRAME
+    model_data: 10111
+    slot: 30
+    display_name: '&6&lПрокачка Эндерчеста'
+    lore:
+      - ''
+      - '&7Не хватает слотов в эндерчесте?'
+      - '&7Здесь можно прокачать кол-во'
+      - '&7строк в сундуке'
+      - ''
+      - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[player] enderchestupgrade'
+  
+  potions:
+    material: GLASS_BOTTLE
+    enchantments:
+      - PROTECTION_ENVIRONMENTAL;1
+    item_flags: [HIDE_ENCHANTS]
+    model_data: 10110
+    slot: 31
+    display_name: '&6&lДонат зелья'
+    lore:
+      - ''
+      - '&7Хочешь получить преимущество'
+      - '&7в PvP и PvE?'
+      - '&7Тут ты можешь купить самые полезные'
+      - '&7зелья и стрелы'
+      - ''
+      - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] shop_potions'
+  
+  kits:
+    material: SHULKER_SHELL
+    model_data: 10105
+    slot: 32
+    display_name: '&6&lКиты'
+    lore:
+      - ''
+      - '&7Здесь можно приобрести'
+      - '&7любой кит с сервера'
+      - ''
+      - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] shop_kits'

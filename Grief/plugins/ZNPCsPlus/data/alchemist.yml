@@ -1,0 +1,28 @@
+id: alchemist
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: ab7365f9-5ad4-4766-96ec-05b9f101661a
+world: world_spawn
+location:
+  x: -21.5
+  y: 71.0
+  z: -54.5
+  yaw: -90.0
+  pitch: 0.0
+type: player
+properties:
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  force_body_rotation: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTc3NzM4OTc2NTk5MCwKICAicHJvZmlsZUlkIiA6ICJkNWRmZDkzNjA4MTg0YTdlYTgyOTNlMzFlZDY4MmI5OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzY2htZWtlbGRvcmYiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2I5YTc0NDE5YTI3ZGUyM2Y2YWI1MTcyM2M4NTM3MDgzYzc4OWVmZDg1OWY2MzJjMjE5Mjk3NzJkZGE0ZTc3YyIKICAgIH0KICB9Cn0=;eLzeqPHUdSxnw7935Q1Ibht3GC0uIN4AhUwuJr1hJhs3bobCSD08O9feG9sHl7Gp5SJjut/rmzH2R5sbqIrap8Cuzg40FwAdv+IdKON4t0X7GoQLsJlVS+uG7mYwDKi/o9AYtZ3jUKaokK0ewJ40hiAsSSh4nhD7i9Xgqolut1dkeKwpdecyXYOyEr3iJI/MGQ4UtmTtxXZ4srCS8UTpYbXkjPuZQ7U1aszHP8lYbUWutBrHt4N4U9Zr7op2tuADg42y2UsT7JJUyCjpKZY2JbwZ9szXyZJN0akzmI+3n/jC5tsxeKtMVVUMW19r+vmnmn4WIWv6XTgHfWfE5dKziThyp9L/u0gchdBsgpK5QzG6C0G7FzMGY/wSiUrRUSXLd0fuz6SZm9Gr3cEoF+zgrQXKYzFPauXX4WwrJyqujOdkX93f6gVsQCk14MK+uyrQNYrCGvoN5rJoJOgeqUGJxqU3H4Z/FMf35d36ocdJ3MsHy64US3pNertJmOEj0vTRdb/W+pp8eDEQcIeZf+l4Bs/h1H2AMFw1LbRqpYvhJzTdrMQJLCm7GDT9987ws58188AwvXl1FIUgFYt97DPBs5BdVil48iob+Qof0bgqMxVawiBShRlB59lUsKafLi5r9Mxjhc34C82fA2SiJ921QhpHk91m+vrjCwshSG9OF+8=;
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+hologram:
+  lines:
+  - '&a&lАлхимик'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;cXVlc3QgYWxjaA==;1000;RIGHT_CLICK;0

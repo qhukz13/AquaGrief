@@ -1,0 +1,116 @@
+settings:
+  world: world_siege
+  inventory-name: 'Награды Защиты'
+  inventory-size: 54
+  time:
+    start: 60
+    end: 120
+    next-wave: 0
+  max-player: 140
+  join-queue:
+    delay: 1
+    title: "&6Вход на арену"
+    subtitle: "&7Вы &6%position% &7в очереди на арену"
+  cancel-natural-spawns: true
+  force-event-spawns: true
+  command-spawn-fallback: true
+  spawn-cord:
+    world: world_siege
+    x: 21
+    y: 66
+    z: 2009
+    yaw: 180
+    pitch: 0
+  end-cord:
+    world: world_spawn
+    x: 0.5
+    y: 69.0
+    z: 0.5
+    yaw: -90
+    pitch: 0
+  fallback-vanilla-spawn: false
+  fallback-entity-type: PILLAGER
+  boss-settings:
+    world: world_siege
+    x: 19
+    y: 63
+    z: 1974
+    yaw: 180
+    pitch: 0
+    mob: goblin_3
+    damage: 38.0
+    health: 2000.0
+
+schedule:
+  timezone: "Europe/Moscow"
+  saturday:
+    - '17:30'
+
+rewards:
+  edit-title: 'Редактор наград Защиты'
+  low:
+    minLootCount: 3
+    maxLootCount: 4
+  medium:
+    damage: 500
+    minLootCount: 4
+    maxLootCount: 5
+  high:
+    damage: 1000
+    minLootCount: 5
+    maxLootCount: 7
+
+clans:
+  enabled: true
+  top-limit: 3
+  experience: 50
+  coins: 50
+  messages:
+    - '&bКланы &7» &aВаш клан получил &6%experience% Опыта&7, &6%coins% Коинов'
+    - '&bКланы &7» &aЗа: &6Убийство босса'
+
+bossbars:
+  color: "PURPLE"
+  style: "PROGRESS"
+  start: '&5&lЗащита особняка &8| &7Набор игроков &8(&6%player%&7/&6%max_player%&8) &8| &5/siege join'
+  end: '&5&lЗащита особняка &8| &7Получите свою награду &8| &5/siege reward'
+  wave1: '&5&lЗащита особняка &8| &7Отразите первую волну гоблинов'
+  wave2: '&5&lЗащита особняка &8| &7Отразите вторую волну гоблинов'
+  wave3: '&5&lЗащита особняка &8| &7Отразите третью волну гоблинов'
+  boss: '&5&lЗащита особняка &8| &7Одолейте Вождя гоблинов в центре'
+
+messages:
+  admin-usage: '&5Защита особняка &7» &f/cloudsiege start/stop/reload/edit'
+  only-player: '&5Защита особняка &7» &cКоманда доступна только игроку'
+  event-started: '&5Защита особняка &7» &aОсада запущена'
+  event-stopped: '&5Защита особняка &7» &aОсада завершена'
+  event-cancelled-empty: '&5Защита особняка &7» &cИвент отменен, потому что никто не присоединился'
+  event-cancelled-wave-failed: '&5Защита особняка &7» &cИвент отменен: мобы волны не смогли заспавниться'
+  already-started: '&5Защита особняка &7» &cИвент уже запущен'
+  not-running: '&5Защита особняка &7» &cИвент не найден'
+  no-perm: '&5Защита особняка &7» &cУ вас нет прав'
+  reward-saved: '&5Защита особняка &7» &aНаграды сохранены'
+  reward-claimed: '&5Защита особняка &7» &aВы получили награду'
+  reward-empty: '&5Защита особняка &7» &cСписок наград пуст. Настройте его через /cloudsiege edit'
+  event-start:
+    - '&5Защита Особняка &7» &fНа особняк напала &d&lАрмия Гоблинов&f! &6/siege join'
+    - '&5Защита Особняка &7» &fОтразите атаку &dГоблинов &fи защитите владения, чтобы получить награды'
+    - '&5Защита Особняка &7» &fКаждый игрок получит щедрую награду за вклад в защиту'
+    - '&5Защита Особняка &7» &fЧем больше вы уничтожите врагов, тем больше будет ваша награда'
+    - '&5Защита Особняка &7» &cТоп 3 клана получат &bКоины &fи &bОпыт &cза храбрость в бою'
+  event-end:
+    - '&5Защита особняка &7» &fБосс повержен! Заберите награду &6/siege reward'
+  cannot-join: '&5Защита особняка &7» &cВы не можете зайти, т.к ивент уже начался'
+  joined: '&5Защита особняка &7» &aВы присоединились к ивенту'
+  left: '&5Защита особняка &7» &aВы покинули ивент'
+  not-joined: '&5Защита особняка &7» &cВы не участвуете в ивенте'
+  siege-usage: '&5Защита особняка &7» &f/siege join|leave|reward'
+  already-joined: '&5Защита особняка &7» &cВы уже участвуете в ивенте. Если хотите покинуть ивент &6/siege leave'
+  armor-required: '&5Защита Особняка &7» &cДля входа на ивент у вас должен быть минимум &bАлмазный сет&c'
+  reward-not-ready: '&5Защита особняка &7» &cДоиграйте ивент'
+  reward-no-access: '&5Защита особняка &7» &cУ вас нет доступа к наградам'
+  reward-already-claimed: '&5Защита особняка &7» &cВы уже получили награду'
+  inventory-full: '&5Защита особняка &7» &cОсвободите место в инвентаре'
+  event-not-active: '&5Защита особняка &7» &cДождитесь начала ивента'
+  event-full: '&5Защита особняка &7» &cИвент заполнен'
+  reload: '&5Защита особняка &7» &aКонфиг перезагружен'

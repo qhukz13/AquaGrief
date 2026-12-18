@@ -1,0 +1,29 @@
+id: miner
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: 0e0ea4ae-0efb-49cd-8664-93801b7d60bf
+world: world_spawn
+location:
+  x: 33.5
+  y: 56.0
+  z: 51.5
+  yaw: 180.0
+  pitch: 0.0
+type: player
+properties:
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  hand: rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABXQAAj09dAALRGF0YVZlcnNpb250AAJpZHQABWNvdW50dAAOc2NoZW1hX3ZlcnNpb251cQB+AAYAAAAFdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrc3IAEWphdmEubGFuZy5JbnRlZ2VyEuKgpPeBhzgCAAFJAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cAAAEj90ABttaW5lY3JhZnQ6bmV0aGVyaXRlX3BpY2theGVzcQB+AA8AAAABcQB+ABM=
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  force_body_rotation: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTc0MTQ0ODk2MTA0NiwKICAicHJvZmlsZUlkIiA6ICJlODE1MGY1MjlmZGU0YzdkYjI3OTAyZjJjNmU3NTc5ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJCcmFkQm90XzIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTVkNDMxZGJkOTBmY2VmNTJkMmVhMDVkYzhjNWIwZmVhNzlhNzVlMWIzNzFkMTIxMmMxODA0YWE3ZjYwYmM4YSIKICAgIH0KICB9Cn0=;t+t+N0vsDWlYkfNvnWpHKS+S0OyMWlBM+Fmdbysj2Smf7q5cvklC9mu5XCaK+uEttikSq7bzBq44A/hakJJQBGl/CBBSd5gitrpeTqN+rKDMuN2pHu7+YHXMNF1Jw5hzCN7BluR+KiEIZ+GEcK0ArqdKPXAz1jByq+PGKSK+BRiz3pB5f3JzQ567aYOsKxjK8GNU9AXVuVBM+9CiYzpz/8VYbIjuznBaC/Q2UZMhPkcPzAjOsHOFp54FTT8nXESTFHwGsPvzanULbMkKCRSkDVRk1hdohnICRjVkHACb2pcnM5kGWg6R/wCylr5XVAX8cuKyjWdQRunE5b5T3Qaw+czMImCO0qh8tnyJZQwzTSUveZNr/nmvR+i5w9HYhOXZjB6Tg37jOFCRcwkLcvpdYySBt4PdxryukRbiJMlNIl5CPMvfQsSkgx39wQ42I+Mqpi2m0qFRVwaLr5buuJAlDhtmGqrN2c8X19QsNoZoJ+HnXbDfIS/96T39gG9ipZr5fBMwcZ1wRVdkRcwC2mJaDqGctOpfPiUPwqi716ul/158wQqtott3+amgp3mvJz8APKFQtQeBlLDq6jvLTmHMKGl9OV/pO2L9X5J5wcDJouxzLErG7RDK96jUkHkfavNPVipo5Tlkza3YfkyvCQcgP1RSNe0+59Nwsy0KID+bbX8=;
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+hologram:
+  lines:
+  - '&b&lШахтер'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;c2VsbG1pbmU=;1000;RIGHT_CLICK;0

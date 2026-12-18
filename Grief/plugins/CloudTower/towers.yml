@@ -1,0 +1,226 @@
+towers:
+  cbe06197634445fb9cba7b12cae895e2_tower_14:
+    number: '11'
+    region-id: cloudtower_11
+    world-name: world
+    world-uid: cbe06197-6344-45fb-9cba-7b12cae895e2
+    type: tower
+    schematic: plugins/CloudTower/tower.schem
+    x: 3032
+    y: 79
+    z: -4055
+    rotation: CLOCKWISE_180
+    bounds:
+      min-x: 2996
+      min-y: 80
+      min-z: -4095
+      max-x: 3029
+      max-y: 226
+      max-z: -4058
+    chests:
+      blue: world;3010.0;83.0;-4073.0
+      green: world;3009.0;103.0;-4077.0
+      red: world;3010.0;123.0;-4075.0
+  cbe06197634445fb9cba7b12cae895e2_tower_26:
+    number: '12'
+    region-id: cloudtower_12
+    world-name: world
+    world-uid: cbe06197-6344-45fb-9cba-7b12cae895e2
+    type: tower
+    schematic: plugins/CloudTower/tower.schem
+    x: -1227
+    y: 63
+    z: -1459
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: -1224
+      min-y: 64
+      min-z: -1495
+      max-x: -1187
+      max-y: 210
+      max-z: -1462
+    chests:
+      blue: world;-1209.0;67.0;-1481.0
+      green: world;-1205.0;87.0;-1482.0
+      red: world;-1207.0;107.0;-1481.0
+  cbe06197634445fb9cba7b12cae895e2_tower_32:
+    number: '13'
+    region-id: cloudtower_13
+    world-name: world
+    world-uid: cbe06197-6344-45fb-9cba-7b12cae895e2
+    type: tower
+    schematic: plugins/CloudTower/tower.schem
+    x: -4536
+    y: 75
+    z: -615
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: -4576
+      min-y: 76
+      min-z: -612
+      max-x: -4539
+      max-y: 222
+      max-z: -579
+    chests:
+      blue: world;-4554.0;79.0;-593.0
+      green: world;-4558.0;99.0;-592.0
+      red: world;-4556.0;119.0;-593.0
+  cbe06197634445fb9cba7b12cae895e2_tower_34:
+    number: '14'
+    region-id: cloudtower_14
+    world-name: world
+    world-uid: cbe06197-6344-45fb-9cba-7b12cae895e2
+    type: tower
+    schematic: plugins/CloudTower/tower.schem
+    x: -1936
+    y: 71
+    z: 368
+    rotation: CLOCKWISE_270
+    bounds:
+      min-x: -1976
+      min-y: 72
+      min-z: 371
+      max-x: -1939
+      max-y: 218
+      max-z: 404
+    chests:
+      blue: world;-1954.0;75.0;390.0
+      green: world;-1958.0;95.0;391.0
+      red: world;-1956.0;115.0;390.0
+  cbe06197634445fb9cba7b12cae895e2_tower_39:
+    number: '15'
+    region-id: cloudtower_15
+    world-name: world
+    world-uid: cbe06197-6344-45fb-9cba-7b12cae895e2
+    type: tower
+    schematic: plugins/CloudTower/tower.schem
+    x: 4285
+    y: 65
+    z: 50
+    rotation: CLOCKWISE_180
+    bounds:
+      min-x: 4249
+      min-y: 66
+      min-z: 10
+      max-x: 4282
+      max-y: 212
+      max-z: 47
+    chests:
+      blue: world;4263.0;69.0;32.0
+      green: world;4262.0;89.0;28.0
+      red: world;4263.0;109.0;30.0
+  cbe06197634445fb9cba7b12cae895e2_tower_44:
+    number: '16'
+    region-id: cloudtower_16
+    world-name: world
+    world-uid: cbe06197-6344-45fb-9cba-7b12cae895e2
+    type: tower
+    schematic: plugins/CloudTower/tower.schem
+    x: 230
+    y: 68
+    z: 1132
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: 233
+      min-y: 69
+      min-z: 1096
+      max-x: 270
+      max-y: 215
+      max-z: 1129
+    chests:
+      blue: world;248.0;72.0;1110.0
+      green: world;252.0;92.0;1109.0
+      red: world;250.0;112.0;1110.0
+  cbe06197634445fb9cba7b12cae895e2_tower_51:
+    number: '17'
+    region-id: cloudtower_17
+    world-name: world
+    world-uid: cbe06197-6344-45fb-9cba-7b12cae895e2
+    type: tower
+    schematic: plugins/CloudTower/tower.schem
+    x: 207
+    y: 79
+    z: 2960
+    rotation: CLOCKWISE_180
+    bounds:
+      min-x: 171
+      min-y: 80
+      min-z: 2920
+      max-x: 204
+      max-y: 226
+      max-z: 2957
+    chests:
+      blue: world;185.0;83.0;2942.0
+      green: world;184.0;103.0;2938.0
+      red: world;185.0;123.0;2940.0
+  cbe06197634445fb9cba7b12cae895e2_tower_83:
+    number: '18'
+    region-id: cloudtower_18
+    world-name: world
+    world-uid: cbe06197-6344-45fb-9cba-7b12cae895e2
+    type: tower
+    schematic: plugins/CloudTower/tower.schem
+    x: -4
+    y: 63
+    z: -2296
+    rotation: CLOCKWISE_90
+    bounds:
+      min-x: -1
+      min-y: 64
+      min-z: -2332
+      max-x: 36
+      max-y: 210
+      max-z: -2299
+    chests:
+      blue: world;14.0;67.0;-2318.0
+      green: world;18.0;87.0;-2319.0
+      red: world;16.0;107.0;-2318.0
+  cbe06197634445fb9cba7b12cae895e2_tower_94:
+    number: '19'
+    region-id: cloudtower_19
+    world-name: world
+    world-uid: cbe06197-6344-45fb-9cba-7b12cae895e2
+    type: tower
+    schematic: plugins/CloudTower/tower.schem
+    x: 3197
+    y: 75
+    z: -1143
+    rotation: CLOCKWISE_180
+    bounds:
+      min-x: 3161
+      min-y: 76
+      min-z: -1183
+      max-x: 3194
+      max-y: 222
+      max-z: -1146
+    chests:
+      blue: world;3175.0;79.0;-1161.0
+      green: world;3174.0;99.0;-1165.0
+      red: world;3175.0;119.0;-1163.0
+  cbe06197634445fb9cba7b12cae895e2_tower_165:
+    number: '20'
+    region-id: cloudtower_20
+    world-name: world
+    world-uid: cbe06197-6344-45fb-9cba-7b12cae895e2
+    type: tower
+    schematic: plugins/CloudTower/tower.schem
+    x: 2472
+    y: 66
+    z: 590
+    rotation: NONE
+    bounds:
+      min-x: 2475
+      min-y: 67
+      min-z: 593
+      max-x: 2508
+      max-y: 213
+      max-z: 630
+    chests:
+      blue: world;2494.0;70.0;608.0
+      green: world;2495.0;90.0;612.0
+      red: world;2494.0;110.0;610.0
+progress:
+  cbe06197-6344-45fb-9cba-7b12cae895e2:
+    tower: 166
+  9b94e1ac-5f00-4ead-932b-9a6b1c497c1c:
+    tower: 183

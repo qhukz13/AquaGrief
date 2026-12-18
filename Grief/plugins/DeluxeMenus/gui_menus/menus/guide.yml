@@ -1,0 +1,71 @@
+menu_title: '%cloudapi_menu_guide%'
+size: 54
+items:
+  free:
+    material: CHEST_MINECART
+    slot: 21
+    display_name: '&6Ежедневные награды'
+    lore:
+      - ''
+      - '  &7Получай награду за  '
+      - '  &7отыгранное время  '
+      - ''
+    click_commands:
+      - '[openguimenu] free'
+  
+  jobs:
+    material: DIAMOND_AXE
+    item_flags: [HIDE_ATTRIBUTES]
+    slot: 23
+    display_name: '&6Работы'
+    lore:
+      - ''
+      - '  &7Получай деньги  '
+      - '  &7за работу  '
+      - ''
+    click_commands:
+      - '[openguimenu] jobs'
+  
+  donate:
+    material: EMERALD
+    slot: 30
+    display_name: '&6Донат услуги'
+    lore:
+      - ''
+      - '  &7Список донат  '
+      - '  &7услуг на сервере  '
+      - ''
+    click_commands:
+      - '[openguimenu] donate'
+  
+  events:
+    material: ELYTRA
+    slot: 31
+    display_name: '&6Ивенты'
+    lore:
+      - ''
+      - '  &7Описание всех  '
+      - '  &7ивентов на сервере  '
+      - ''
+    click_commands:
+      - '[openguimenu] events'
+  
+  warps:
+    material: COMMAND_BLOCK
+    slot: 32
+    display_name: '&6Варпы'
+    lore:
+      - ''
+      - '  &7Список точек телепортации  '
+      - '  &7на сервере  '
+      - ''
+    click_commands:
+      - '[openguimenu] warps'
+  
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] menu'

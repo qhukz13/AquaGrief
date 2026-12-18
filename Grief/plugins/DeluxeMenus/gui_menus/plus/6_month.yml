@@ -1,0 +1,43 @@
+menu_title: '%cloudapi_menu_plus_accept%'
+size: 54
+items:
+  accept:
+    material: LIME_CONCRETE
+    slots:
+    - 20
+    - 21
+    - 29
+    - 30
+    display_name: '&a&lПодтвердить'
+    lore:
+    - ''
+    - ' &fНажмите чтобы &aподтвердить &fпокупку'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1599
+          deny_commands:
+            - '[message] &bПодписка &7» &cНедостаточно аквиков'
+            - '[message] &bПодписка &7» &fПополнить баланс может администрация сервера'    
+    click_commands:  
+      - '[message] &bПодписка &7» &fСпасибо за оформление подписки &6Aqua+'
+      - '[console] lp user %player_name% permission set plus.active'
+      - '[console] rubles take %player_name% 1599'
+      - '[console] cloudplus give %player_name% 180d'
+      - '[close]'
+  
+  deny:
+    material: RED_CONCRETE
+    slots:
+    - 23
+    - 24
+    - 32
+    - 33
+    display_name: '&c&lОтказаться'
+    lore:
+    - ''
+    - ' &fНажмите чтобы &cотказаться от &fпокупки'
+    click_commands: 
+    - '[openguimenu] plus_menu'

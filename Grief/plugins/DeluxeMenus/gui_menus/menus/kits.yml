@@ -1,0 +1,349 @@
+menu_title: '%cloudapi_menu_kits%'
+open_command: kit
+size: 53
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] menu'
+
+  start:
+    material: light_gray_shulker_box
+    slot: 12
+    display_name: '&7Начальный набор'
+    lore:
+      - ''
+      - '&7 Доступен: &aВсем'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit start'
+    right_click_commands:
+      - '[player] kit preview start'
+
+  hero:
+    material: blue_shulker_box
+    slot: 13
+    display_name: '&7Набор &x&0&1&2&2&F&C&lH&x&1&5&3&7&F&D&lE&x&2&8&4&C&F&E&lR&x&3&C&6&1&F&F&lO'
+    lore:
+      - ''
+      - '&7 Доступен: &x&0&1&2&2&F&C&lH&x&1&5&3&7&F&D&lE&x&2&8&4&C&F&E&lR&x&3&C&6&1&F&F&lO'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit hero'
+    right_click_commands:
+      - '[player] kit preview hero'
+
+  titan:
+    material: yellow_shulker_box
+    slot: 14
+    display_name: '&7Набор &x&F&F&D&E&0&0&lT&x&F&4&E&6&0&0&lI&x&E&A&E&F&0&0&lT&x&D&F&F&7&0&0&lA&x&D&4&F&F&0&0&lN'
+    lore:
+      - ''
+      - '&7 Доступен: &x&F&F&D&E&0&0&lT&x&F&4&E&6&0&0&lI&x&E&A&E&F&0&0&lT&x&D&F&F&7&0&0&lA&x&D&4&F&F&0&0&lN'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit titan'
+    right_click_commands:
+      - '[player] kit preview titan'
+
+  avenger:
+    material: lime_shulker_box
+    slot: 20
+    display_name: '&7Набор &x&2&C&F&F&0&1&lA&x&3&9&F&F&1&B&lV&x&4&6&F&F&3&4&lE&x&5&3&F&F&4&E&lN&x&5&F&F&F&6&7&lG&x&6&C&F&F&8&1&lE&x&7&9&F&F&9&A&lR'
+    lore:
+      - ''
+      - '&7 Доступен: &x&2&C&F&F&0&1&lA&x&3&9&F&F&1&B&lV&x&4&6&F&F&3&4&lE&x&5&3&F&F&4&E&lN&x&5&F&F&F&6&7&lG&x&6&C&F&F&8&1&lE&x&7&9&F&F&9&A&lR'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit avenger'
+    right_click_commands:
+      - '[player] kit preview avenger'
+
+  overlord:
+    material: cyan_shulker_box
+    slot: 21
+    display_name: '&7Набор &x&4&1&B&2&D&D&lO&x&3&8&B&C&E&2&lV&x&2&E&C&6&E&7&lE&x&2&5&D&0&E&C&lR&x&1&C&D&9&F&0&lL&x&1&3&E&3&F&5&lO&x&0&9&E&D&F&A&lR&x&0&0&F&7&F&F&lD'
+    lore:
+      - ''
+      - '&7 Доступен: &x&4&1&B&2&D&D&lO&x&3&8&B&C&E&2&lV&x&2&E&C&6&E&7&lE&x&2&5&D&0&E&C&lR&x&1&C&D&9&F&0&lL&x&1&3&E&3&F&5&lO&x&0&9&E&D&F&A&lR&x&0&0&F&7&F&F&lD'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit overlord'
+    right_click_commands:
+      - '[player] kit preview overlord'
+
+  magister:
+    material: orange_shulker_box
+    slot: 22
+    display_name: '&7Набор &x&F&F&9&1&0&0&lM&x&F&F&9&8&0&9&lA&x&F&F&A&0&1&3&lG&x&F&F&A&7&1&C&lI&x&F&F&A&E&2&5&lS&x&F&F&B&5&2&E&lT&x&F&F&B&D&3&8&lE&x&F&F&C&4&4&1&lR'
+    lore:
+      - ''
+      - '&7 Доступен: &x&F&F&9&1&0&0&lM&x&F&F&9&8&0&9&lA&x&F&F&A&0&1&3&lG&x&F&F&A&7&1&C&lI&x&F&F&A&E&2&5&lS&x&F&F&B&5&2&E&lT&x&F&F&B&D&3&8&lE&x&F&F&C&4&4&1&lR'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit magister'
+    right_click_commands:
+      - '[player] kit preview magister'
+
+  imperator:
+    material: red_shulker_box
+    slot: 23
+    display_name: '&7Набор &x&D&D&2&F&2&F&lI&x&E&1&3&4&3&4&lM&x&E&6&3&8&3&8&lP&x&E&A&3&D&3&D&lE&x&E&E&4&1&4&1&lR&x&F&2&4&6&4&6&lA&x&F&7&4&A&4&A&lT&x&F&B&4&F&4&F&lO&x&F&F&5&3&5&3&lR'
+    lore:
+      - ''
+      - '&7 Доступен: &x&D&D&2&F&2&F&lI&x&E&1&3&4&3&4&lM&x&E&6&3&8&3&8&lP&x&E&A&3&D&3&D&lE&x&E&E&4&1&4&1&lR&x&F&2&4&6&4&6&lA&x&F&7&4&A&4&A&lT&x&F&B&4&F&4&F&lO&x&F&F&5&3&5&3&lR'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit imperator'
+    right_click_commands:
+      - '[player] kit preview imperator'
+
+  dragon:
+    material: purple_shulker_box
+    slot: 24
+    display_name: '&7Набор &x&F&D&0&0&E&4&lD&x&F&1&0&7&E&9&lR&x&E&6&0&E&E&D&lA&x&D&A&1&6&F&2&lG&x&C&F&1&D&F&6&lO&x&C&3&2&4&F&B&lN'
+    lore:
+      - ''
+      - '&7 Доступен: &x&F&D&0&0&E&4&lD&x&F&1&0&7&E&9&lR&x&E&6&0&E&E&D&lA&x&D&A&1&6&F&2&lG&x&C&F&1&D&F&6&lO&x&C&3&2&4&F&B&lN'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit dragon'
+    right_click_commands:
+      - '[player] kit preview dragon'
+
+  plus:
+    material: orange_shulker_box
+    slot: 29
+    display_name: '&7Набор &6&lPLUS'
+    lore:
+      - ''
+      - '&7 Доступен: &6&lPLUS'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit plus'
+    right_click_commands:
+      - '[player] kit preview plus'
+
+  pluspro:
+    material: red_shulker_box
+    slot: 30
+    display_name: '&7Набор &4&lPLUSPRO'
+    lore:
+      - ''
+      - '&7 Доступен: &4&lPLUSPRO'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit pluspro'
+    right_click_commands:
+      - '[player] kit preview pluspro'
+
+  bull:
+    material: brown_shulker_box
+    slot: 31
+    display_name: '&7Набор &x&9&0&0&0&9&8&lB&x&B&2&1&0&B&A&lU&x&D&3&1&F&D&D&lL&x&F&5&2&F&F&F&lL'
+    lore:
+      - ''
+      - '&7 Доступен: &x&9&0&0&0&9&8&lB&x&B&2&1&0&B&A&lU&x&D&3&1&F&D&D&lL&x&F&5&2&F&F&F&lL'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit bull'
+    right_click_commands:
+      - '[player] kit preview bull'
+
+  rabbit:
+    material: white_shulker_box
+    slot: 32
+    display_name: '&7Набор &x&D&3&D&3&D&3&lR&x&D&C&D&C&D&C&lA&x&E&5&E&5&E&5&lB&x&E&D&E&D&E&D&lB&x&F&6&F&6&F&6&lI&x&F&F&F&F&F&F&lT'
+    lore:
+      - ''
+      - '&7 Доступен: &x&D&3&D&3&D&3&lR&x&D&C&D&C&D&C&lA&x&E&5&E&5&E&5&lB&x&E&D&E&D&E&D&lB&x&F&6&F&6&F&6&lI&x&F&F&F&F&F&F&lT'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit rabbit'
+    right_click_commands:
+      - '[player] kit preview rabbit'
+
+  tiger:
+    material: orange_shulker_box
+    slot: 33
+    display_name: '&7Набор &x&F&F&5&D&0&E&lT&x&F&D&6&5&0&B&lI&x&F&B&6&D&0&7&lG&x&F&8&7&5&0&4&lE&x&F&6&7&D&0&0&lR'
+    lore:
+      - ''
+      - '&7 Доступен: &x&F&F&5&D&0&E&lT&x&F&D&6&5&0&B&lI&x&F&B&6&D&0&7&lG&x&F&8&7&5&0&4&lE&x&F&6&7&D&0&0&lR'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit tiger'
+    right_click_commands:
+      - '[player] kit preview tiger'
+
+  dhelper:
+    material: orange_shulker_box
+    slot: 37
+    display_name: '&7Набор &6&lDHELPER'
+    lore:
+      - ''
+      - '&7 Доступен: &6&lDHELPER'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit dhelper'
+    right_click_commands:
+      - '[player] kit preview dhelper'
+
+  bunny:
+    material: black_shulker_box
+    slot: 38
+    display_name: '&7Набор &x&2&8&2&8&2&8&lB&x&3&8&3&8&3&8&lU&x&4&8&4&8&4&8&lN&x&5&8&5&8&5&8&lN&x&6&8&6&8&6&8&lY'
+    lore:
+      - ''
+      - '&7 Доступен: &x&2&8&2&8&2&8&lB&x&3&8&3&8&3&8&lU&x&4&8&4&8&4&8&lN&x&5&8&5&8&5&8&lN&x&6&8&6&8&6&8&lY'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit bunny'
+    right_click_commands:
+      - '[player] kit preview bunny'
+
+  hydra:
+    material: green_shulker_box
+    slot: 39
+    display_name: '&7Набор &x&0&A&6&C&0&B&lH&x&0&B&7&9&0&C&lY&x&0&D&8&5&0&E&lD&x&0&E&9&2&0&F&lR&x&0&F&9&E&1&0&lA'
+    lore:
+      - ''
+      - '&7 Доступен: &x&0&A&6&C&0&B&lH&x&0&B&7&9&0&C&lY&x&0&D&8&5&0&E&lD&x&0&E&9&2&0&F&lR&x&0&F&9&E&1&0&lA'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit hydra'
+    right_click_commands:
+      - '[player] kit preview hydra'
+  cobra:
+    material: lime_shulker_box
+    slot: 40
+    display_name: '&7Набор &x&0&0&F&F&0&0&lC&x&1&D&F&F&1&D&lO&x&3&9&F&F&3&9&lB&x&5&6&F&F&5&6&lR&x&7&2&F&F&7&2&lA'
+    lore:
+      - ''
+      - '&7 Доступен: &x&0&0&F&F&0&0&lC&x&1&D&F&F&1&D&lO&x&3&9&F&F&3&9&lB&x&5&6&F&F&5&6&lR&x&7&2&F&F&7&2&lA'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit cobra'
+    right_click_commands:
+      - '[player] kit preview cobra'
+
+  god:
+    material: orange_shulker_box
+    slot: 41
+    display_name: '&7Набор &6&lGOD'
+    lore:
+      - ''
+      - '&7 Доступен: &6&lGOD'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit god'
+    right_click_commands:
+      - '[player] kit preview god'
+
+  diablo:
+    material: red_shulker_box
+    slot: 42
+    display_name: '&7Набор &c&lDIABLO'
+    lore:
+      - ''
+      - '&7 Доступен: &c&lDIABLO'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit diablo'
+    right_click_commands:
+      - '[player] kit preview diablo'
+
+  pegas:
+    material: orange_shulker_box
+    slot: 43
+    display_name: '&7Набор &6&lPEGAS'
+    lore:
+      - ''
+      - '&7 Доступен: &6&lPEGAS'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit pegas'
+    right_click_commands:
+      - '[player] kit preview pegas'
+  
+  farm:
+    material: green_shulker_box
+    slot: 48
+    display_name: '&7Набор &x&C&6&F&F&4&D&lF&x&9&3&D&F&3&3&lA&x&6&1&B&E&1&A&lR&x&2&E&9&E&0&0&lM'
+    lore:
+      - ''
+      - '&7 Доступен: &6за аквики в &e/shop'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&7Купить можно только в &6/shop'
+    right_click_commands:
+      - '[player] kit preview farm'
+  
+  pve:
+    material: brown_shulker_box
+    slot: 49
+    display_name: '&7Набор &x&E&0&B&0&8&0&lP&x&A&D&7&D&4&F&lV&x&7&A&4&A&1&E&lE'
+    lore:
+      - ''
+      - '&7 Доступен: &6за аквики в &e/shop'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&7Купить можно только в &6/shop'
+    right_click_commands:
+      - '[player] kit preview pve'
+  
+  pvp:
+    material: red_shulker_box
+    slot: 50
+    display_name: '&7Набор &x&F&F&4&D&4&D&lP&x&C&5&2&6&2&6&lV&x&8&B&0&0&0&0&lP'
+    lore:
+      - ''
+      - '&7 Доступен: &6за аквики в &e/shop'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&7Купить можно только в &6/shop'
+    right_click_commands:
+      - '[player] kit preview pvp'

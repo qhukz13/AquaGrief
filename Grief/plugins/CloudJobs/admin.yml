@@ -1,0 +1,66 @@
+menu:
+  buyer:
+    title: '%cloudapi_menu_seller%'
+    items:
+      info:
+        slot:
+          - 3
+        item: 'CLOCK'
+        modelData: 10001
+        title: '&r'
+      craftItemFish:
+        slot:
+          - 5
+        item: 'PAPER'
+        title: '&6Квесты'
+        command: 'quest fish'
+        lore:
+          - ''
+          - '  &7Квестовая цепочка Рыбака  '
+          - ''
+          - '  &7После прохождения квестов  '
+          - '  &7Откроются &bуникальные крафты  '
+          - '  &b/crafts  '
+          - ''
+      craftItemMine:
+        slot:
+          - 5
+        item: 'PAPER'
+        title: '&6Квесты'
+        command: 'quest mine'
+        lore:
+          - ''
+          - '  &7Квестовая цепочка Шахтера  '
+          - ''
+          - '  &7После прохождения квестов  '
+          - '  &7Откроются &bуникальные крафты  '
+          - '  &b/crafts  '
+          - ''
+      craftItemWoodCutter:
+        slot:
+          - 5
+        item: 'PAPER'
+        title: '&6Квесты'
+        command: 'quest wood'
+        lore:
+          - ''
+          - '  &7Квестовая цепочка Лесоруба  '
+          - ''
+          - '  &7После прохождения квестов  '
+          - '  &7Откроются &bуникальные крафты  '
+          - '  &b/crafts  '
+          - ''
+      craftItemFarm:
+        slot:
+          - 5
+        item: 'PAPER'
+        title: '&6Квесты'
+        command: 'quest farm'
+        lore:
+          - ''
+          - '  &7Квестовая цепочка Фермера  '
+          - ''
+          - '  &7После прохождения квестов  '
+          - '  &7Откроются &bуникальные крафты  '
+          - '  &b/crafts  '
+          - ''

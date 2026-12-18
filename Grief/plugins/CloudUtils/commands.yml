@@ -1,0 +1,233 @@
+enabled: true
+
+messages:
+  not-whitelisted: '&bAquaGrief &7» &fКоманда не найдена'
+  blocked-command: '&bAquaGrief &7» &cКоманда запрещена. При повторной попытке вы будете временно заблокированы.'
+
+blocked-commands:
+  - pl
+  - plugins
+  - ver
+  - version
+  - about
+  - help
+  - ?
+  - reload
+  - rl
+  - stop
+  - restart
+  - plugman
+  - plugmanx
+  - pluginmanager
+  - pm
+  - bukkit:pl
+  - bukkit:plugins
+  - bukkit:ver
+  - bukkit:version
+  - bukkit:about
+  - bukkit:help
+  - bukkit:reload
+  - minecraft:reload
+  - minecraft:stop
+  - spigot:restart
+  - op
+  - deop
+  - tps
+  - mspt
+  - gc
+  - spark
+  - lpx
+  - ef
+  - exploitfixer
+  - exploit
+  - server
+  - find
+  - blacklist
+  - ":"
+
+groups:
+  default:
+    - /wand
+    - /pos1
+    - /pos2
+    - /expand
+    - rg
+    - region
+    - tp
+    - tpa
+    - tpyes
+    - tpaccept
+    - spawn
+    - warp
+    - сс
+    - msg
+    - m
+    - elo
+    - elotop
+    - reply
+    - r
+    - tell
+    - t
+    - whisper
+    - w
+    - pay
+    - code
+    - report
+    - bal
+    - balance
+    - money
+    - baltop
+    - balancetop
+    - link
+    - voice
+    - rtpdefault
+    - home
+    - sethome
+    - delhome
+    - setwarp
+    - delwarp
+    - kit
+    - duel
+    - tpdeny
+    - tpacancel
+    - trade
+    - menu
+    - shop
+    - jobs
+    - sellfarm
+    - sellwood
+    - sellfish
+    - sellmine
+    - sellsnow
+    - plus
+    - aquaplus
+    - sub
+    - subscribe
+    - subscription
+    - warplist
+    - serverwarps
+    - donate
+    - events
+    - ec
+    - enderchest
+    - rtp
+    - cases
+    - рецепты
+    - recipes
+    - crafts
+    - killer
+    - potion
+    - bp
+    - battlepass
+    - gg
+    - rubles
+    - pvp
+    - auc
+    - auction
+    - ah
+    - market
+    - enderchestopen
+    - enderchestupgrade
+    - quest
+    - quest1
+    - quest2
+    - quest3
+    - siege
+    - boss
+    - bet
+    - clan
+    - prefix
+    - eventshop
+    - donatorwarps
+    - mod
+    - skipquest
+  hero:
+    - craft
+    - getpos
+    - rtpfar
+  titan:
+    - hat
+    - feed
+    - itemdb
+  avenger:
+    - ext
+    - ignore
+    - clear
+    - ci
+  overlord:
+    - near
+    - fix
+    - repair
+    - ptime
+  magister:
+    - nick
+    - invsee
+    - heal
+    - tptoggle
+  imperator:
+    - bc
+    - broadcast
+    - realname
+    - lightning
+    - thor
+    - rtpnear
+  dragon:
+    - fly
+    - grant
+    - sun
+    - rain
+    - day
+    - night
+  media:
+    - salert
+    - yt
+    - youtube
+  youtube:
+    - salert
+    - yt
+    - youtube
+  dhelper:
+    - tempmute
+    - mute
+    - unmute
+  staff:
+    - salert
+    - tempmute
+    - mute
+    - unmute
+    - checkmute
+    - ipmute
+    - muteip
+    - mutelist
+    - tempban
+    - ban
+    - unban
+    - checkban
+    - unbanip
+    - tempbanip
+    - ipban
+    - banip
+    - banlist
+    - dupeip
+    - gm
+    - gamemode
+    - hist
+    - history
+    - iphistory
+    - sw
+    - sc
+    - staffchat
+    - grim
+    - tp
+    - v
+    - vanish
+    - s
+    - tphere
+    - c
+    - check
+    - an
+    - checkoff
+    - socialspy
+    - reports
+  admin:
+    - '*'

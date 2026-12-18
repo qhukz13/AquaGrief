@@ -1,0 +1,90 @@
+menu_title: '%cloudapi_menu_jobs%'
+open_command: jobs
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] menu'
+  
+  fish:
+    material: FISHING_ROD
+    slot: 22
+    display_name: '&e&l❖ &6Рыбалка'
+    lore:
+      - ''
+      - '&7  Зарабатывай деньги  '
+      - '&7  добывая уголь в шахте.  '
+      - ''
+      - '&7  Полная прокачка шахтера откроет  '
+      - '&7  доступ к продвинутой продаже  '
+      - '&7  различных видов рыб и повышенной зарплате  '
+      - ''
+      - '&7  &6(Нажмите для телепортации)  '
+      - ''
+    click_commands:
+      - '[player] warp fish'
+      - '[close]'
+  
+  mine:
+    material: DIAMOND_PICKAXE
+    item_flags: [HIDE_ATTRIBUTES]
+    slot: 30
+    display_name: '&e&l❖ &6Шахта'
+    lore:
+      - ''
+      - '&7  Зарабатывай деньги  '
+      - '&7  добывая уголь в шахте.  '
+      - ''
+      - '&7  Полная прокачка шахтера откроет  '
+      - '&7  доступ к продвинутой продаже  '
+      - '&7  различных руд и повышенной зарплате  '
+      - ''
+      - '&7  &6(Нажмите для телепортации)  '
+      - ''
+    click_commands:
+      - '[player] warp mine'
+      - '[close]'
+  
+  farm:
+    material: IRON_HOE
+    item_flags: [HIDE_ATTRIBUTES]
+    slot: 31
+    display_name: '&e&l❖ &6Фермер'
+    lore:
+      - ''
+      - '&7  Зарабатывай деньги  '
+      - '&7  добывая уголь в шахте.  '
+      - ''
+      - '&7  Полная прокачка шахтера откроет  '
+      - '&7  доступ к продвинутой продаже  '
+      - '&7  различных аграрных ресурсов и повышенной зарплате  '
+      - ''
+      - '&7  &6(Нажмите для телепортации)  '
+      - ''
+    click_commands:
+      - '[player] warp farm'
+      - '[close]'
+  
+  les:
+    material: GOLDEN_AXE
+    item_flags: [HIDE_ATTRIBUTES]
+    slot: 32
+    display_name: '&e&l❖ &6Лесорубка'
+    lore:
+      - ""
+      - "&7  Зарабатывай деньги  "
+      - "&7  добывая уголь в шахте.  "
+      - ""
+      - "&7  Полная прокачка шахтера откроет  "
+      - "&7  доступ к продвинутой продаже  "
+      - "&7  различных деревьев и повышенной зарплате  "
+      - ""
+      - "&7  &6(Нажмите для телепортации)  "
+      - ""
+    click_commands:
+      - '[player] warp les'
+      - '[close]'

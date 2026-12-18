@@ -1,0 +1,935 @@
+menu:
+  menu_1:
+    name: '%cloudapi_menu_trader%'
+    size: 54
+    next:
+      material: ARROW
+      model-data: 10003
+      name: '&6Следующая страница'
+      slot: 53
+      lore:
+        - '&7Нажмите, чтобы перейти на'
+        - '&6следующую &7страницу'
+    items:
+      1:
+        name: ''
+        material: DRAGON_BREATH
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 50000
+        max-limit: 4
+        amount: 16
+        slot: 1
+        command: 'give %player% dragon_breath 16'
+      2:
+        name: ''
+        material: DIAMOND_BLOCK
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 250000
+        max-limit: 4
+        amount: 16
+        slot: 2
+        command: 'give %player% diamond_block 16'
+      3:
+        name: ''
+        material: GOLD_BLOCK
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 150000
+        max-limit: 4
+        amount: 16
+        slot: 3
+        command: 'give %player% gold_block 16'
+      4:
+        name: ''
+        material: IRON_BLOCK
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 100000
+        max-limit: 4
+        amount: 16
+        slot: 4
+        command: 'give %player% iron_block 16'
+      5:
+        name: ''
+        material: BOW
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 50000
+        max-limit: 2
+        amount: 1
+        slot: 5
+        command: 'give %player% bow 1'
+      6:
+        name: '&fЗелье огнестойкости'
+        material: POTION
+        enchant: false
+        lore:
+          - '&9Огнестойкость (3:00)'
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 50000
+        max-limit: 8
+        amount: 1
+        slot: 6
+        command: 'give %player% fire_resistance_potion 1'
+      7:
+        name: '&fЩит'
+        material: SHIELD
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 250000
+        max-limit: 2
+        amount: 1
+        slot: 7
+        command: 'give %player% shield 1'
+      10:
+        name: ''
+        material: SPAWNER
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 500000
+        max-limit: 2
+        amount: 1
+        slot: 10
+        command: 'si give спавнер 1 %player%'
+      11:
+        name: ''
+        material: FIREWORK_ROCKET
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 200000
+        max-limit: 4
+        amount: 64
+        slot: 11
+        command: 'give %player% firework_rocket 64'
+      12:
+        name: ''
+        material: ENCHANTED_BOOK
+        enchant: true
+        lore:
+          - '&7Починка'
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 100000
+        max-limit: 5
+        amount: 1
+        slot: 12
+        command: 'si give починка 1 %player%'
+      13:
+        name: ''
+        material: ENCHANTED_BOOK
+        enchant: true
+        lore:
+          - '&7Острота V'
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 100000
+        max-limit: 5
+        amount: 1
+        slot: 13
+        command: 'si give острота_5 1 %player%'
+      14:
+        name: ''
+        material: ENCHANTED_BOOK
+        enchant: true
+        lore:
+          - '&7Защита IV'
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 100000
+        max-limit: 5
+        amount: 1
+        slot: 14
+        command: 'si give защита_4 1 %player%'
+      15:
+        name: ''
+        material: BEACON
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 100000
+        max-limit: 3
+        amount: 1
+        slot: 15
+        command: 'give %player% beacon 1'
+      16:
+        name: ''
+        material: END_PORTAL_FRAME
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 1000000
+        max-limit: 1
+        amount: 12
+        slot: 16
+        command: 'give %player% end_portal_frame 12'
+      19:
+        name: ''
+        material: END_CRYSTAL
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 150000
+        max-limit: 4
+        amount: 16
+        slot: 19
+        command: 'give %player% end_crystal 16'
+      20:
+        name: ''
+        material: ENCHANTED_GOLDEN_APPLE
+        enchant: true
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 1500000
+        max-limit: 4
+        amount: 1
+        slot: 20
+        command: 'give %player% enchanted_golden_apple 1'
+      21:
+        name: ''
+        material: GOLDEN_APPLE
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 250000
+        max-limit: 4
+        amount: 16
+        slot: 21
+        command: 'give %player% golden_apple 16'
+      22:
+        name: ''
+        material: APPLE
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 150000
+        max-limit: 8
+        amount: 8
+        slot: 22
+        command: 'give %player% apple 8'
+      23:
+        name: ''
+        material: DIAMOND_SWORD
+        enchant: true
+        lore:
+          - '&7Острота V'
+          - '&7Прочность III'
+          - '&7Починка'
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 1500000
+        max-limit: 2
+        amount: 1
+        slot: 23
+        command: 'si give торговец_алмазный_меч 1 %player%'
+      24:
+        name: ''
+        material: NETHERITE_INGOT
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 2000000
+        max-limit: 2
+        amount: 1
+        slot: 24
+        command: 'give %player% netherite_ingot 1'
+      25:
+        name: ''
+        material: ELYTRA
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 3000000
+        max-limit: 1
+        amount: 1
+        slot: 25
+        command: 'give %player% elytra 1'
+      28:
+        name: ''
+        material: TOTEM_OF_UNDYING
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 2500000
+        max-limit: 1
+        amount: 1
+        slot: 28
+        command: 'give %player% totem_of_undying 1'
+      29:
+        name: ''
+        material: OBSIDIAN
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 50000
+        max-limit: 8
+        amount: 32
+        slot: 29
+        command: 'give %player% obsidian 32'
+      30:
+        name: ''
+        material: TRIDENT
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 1000000
+        max-limit: 1
+        amount: 1
+        slot: 30
+        command: 'give %player% trident 1'
+      31:
+        name: ''
+        material: NETHER_STAR
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 1500000
+        max-limit: 2
+        amount: 1
+        slot: 31
+        command: 'give %player% nether_star 1'
+      32:
+        name: ''
+        material: SHULKER_BOX
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 750000
+        max-limit: 2
+        amount: 1
+        slot: 32
+        command: 'give %player% shulker_box 1'
+      33:
+        name: ''
+        material: EMERALD_BLOCK
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 200000
+        max-limit: 4
+        amount: 16
+        slot: 33
+        command: 'give %player% emerald_block 16'
+      34:
+        name: ''
+        material: CROSSBOW
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 75000
+        max-limit: 2
+        amount: 1
+        slot: 34
+        command: 'give %player% crossbow 1'
+      37:
+        name: ''
+        material: ANVIL
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 150000
+        max-limit: 3
+        amount: 1
+        slot: 37
+        command: 'give %player% anvil 1'
+      38:
+        name: ''
+        material: ENCHANTING_TABLE
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 500000
+        max-limit: 2
+        amount: 1
+        slot: 38
+        command: 'give %player% enchanting_table 1'
+      39:
+        name: ''
+        material: ENDER_CHEST
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 300000
+        max-limit: 2
+        amount: 1
+        slot: 39
+        command: 'give %player% ender_chest 1'
+      40:
+        name: ''
+        material: GOLDEN_CARROT
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 80000
+        max-limit: 8
+        amount: 16
+        slot: 40
+        command: 'give %player% golden_carrot 16'
+      41:
+        name: ''
+        material: CHORUS_FRUIT
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 60000
+        max-limit: 8
+        amount: 16
+        slot: 41
+        command: 'give %player% chorus_fruit 16'
+      42:
+        name: ''
+        material: TURTLE_HELMET
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 200000
+        max-limit: 2
+        amount: 1
+        slot: 42
+        command: 'give %player% turtle_helmet 1'
+      43:
+        name: ''
+        material: PHANTOM_MEMBRANE
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 100000
+        max-limit: 4
+        amount: 8
+        slot: 43
+        command: 'give %player% phantom_membrane 8'
+
+  menu_2:
+    name: '%cloudapi_menu_trader%'
+    size: 54
+    back:
+      material: ARROW
+      model-data: 10002
+      name: '&6Предыдущая страница'
+      slot: 45
+      lore:
+        - '&7Нажмите, чтобы перейти на'
+        - '&6предыдущую &7страницу'
+    items:
+      1:
+        name: ''
+        material: DIAMOND
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 100000
+        max-limit: 10
+        amount: 16
+        slot: 1
+        command: 'give %player% diamond 16'
+      2:
+        name: ''
+        material: CARROT
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 25000
+        max-limit: 6
+        amount: 16
+        slot: 2
+        command: 'give %player% carrot 16'
+      3:
+        name: ''
+        material: COAL
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 10000
+        max-limit: 10
+        amount: 64
+        slot: 3
+        command: 'give %player% coal 64'
+      4:
+        name: ''
+        material: LAPIS_LAZULI
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 30000
+        max-limit: 8
+        amount: 32
+        slot: 4
+        command: 'give %player% lapis_lazuli 32'
+      5:
+        name: ''
+        material: REDSTONE
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 40000
+        max-limit: 8
+        amount: 64
+        slot: 5
+        command: 'give %player% redstone 64'
+      6:
+        name: ''
+        material: QUARTZ
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 60000
+        max-limit: 6
+        amount: 32
+        slot: 6
+        command: 'give %player% quartz 32'
+      7:
+        name: ''
+        material: GLOWSTONE
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 80000
+        max-limit: 6
+        amount: 16
+        slot: 7
+        command: 'give %player% glowstone 16'
+      9:
+        name: ''
+        material: BLAZE_ROD
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 120000
+        max-limit: 4
+        amount: 8
+        slot: 29
+        command: 'give %player% blaze_rod 8'
+      10:
+        name: ''
+        material: ENDER_PEARL
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 100000
+        max-limit: 4
+        amount: 16
+        slot: 10
+        command: 'give %player% ender_pearl 16'
+      11:
+        name: ''
+        material: GHAST_TEAR
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 150000
+        max-limit: 4
+        amount: 8
+        slot: 11
+        command: 'give %player% ghast_tear 8'
+      12:
+        name: '&fСтрела вреда'
+        material: TIPPED_ARROW
+        enchant: false
+        lore:
+          - '&cМоментальный урон II'
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 50000
+        max-limit: 6
+        amount: 32
+        slot: 12
+        command: 'give %player% arrowdamageii 32'
+      13:
+        name: ''
+        material: HONEYCOMB
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 40000
+        max-limit: 8
+        amount: 16
+        slot: 13
+        command: 'give %player% honeycomb 16'
+      14:
+        name: ''
+        material: NAME_TAG
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 200000
+        max-limit: 2
+        amount: 1
+        slot: 14
+        command: 'give %player% name_tag 1'
+      15:
+        name: ''
+        material: COBBLESTONE
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 5000
+        max-limit: 10
+        amount: 64
+        slot: 15
+        command: 'give %player% cobblestone 64'
+      16:
+        name: ''
+        material: IRON_INGOT
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 30000
+        max-limit: 8
+        amount: 32
+        slot: 16
+        command: 'give %player% iron_ingot 32'
+      19:
+        name: ''
+        material: GOLD_INGOT
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 50000
+        max-limit: 8
+        amount: 32
+        slot: 19
+        command: 'give %player% gold_ingot 32'
+      20:
+        name: ''
+        material: NETHER_WART
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 40000
+        max-limit: 8
+        amount: 32
+        slot: 20
+        command: 'give %player% nether_wart 32'
+      21:
+        name: ''
+        material: BLAZE_POWDER
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 60000
+        max-limit: 6
+        amount: 16
+        slot: 21
+        command: 'give %player% blaze_powder 16'
+      22:
+        name: ''
+        material: SLIME_BALL
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 80000
+        max-limit: 6
+        amount: 16
+        slot: 22
+        command: 'give %player% slime_ball 16'
+      23:
+        name: ''
+        material: MAGMA_CREAM
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 100000
+        max-limit: 4
+        amount: 16
+        slot: 23
+        command: 'give %player% magma_cream 16'
+      24:
+        name: ''
+        material: SADDLE
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 250000
+        max-limit: 2
+        amount: 1
+        slot: 24
+        command: 'give %player% saddle 1'
+      25:
+        name: ''
+        material: LEAD
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 150000
+        max-limit: 2
+        amount: 1
+        slot: 25
+        command: 'give %player% lead 1'
+      28:
+        name: ''
+        material: FISHING_ROD
+        enchant: false
+        lore:
+          - ''
+          - ' &7Цена: &6$%price%'
+          - ' &7Лимит: &6%item_purchased%/%max_limit% шт.'
+          - ''
+          - '&6Нажмите, чтобы купить предмет'
+        price: 50000
+        max-limit: 2
+        amount: 1
+        slot: 28
+        command: 'give %player% fishing_rod 1'
+
+settings:
+  default-menu: menu_1
+  click-delay-ticks: 5
+  world: world
+  interval: 3600
+  name: '&c&lТАЙНЫЙ ТОРГОВЕЦ'
+  skin: GwynRoach
+  use-skin: true
+  min-online: 1
+  live-time: 600
+  spawn-attempts: 64
+  cord-x: 5000
+  cord-y: 5000
+
+messages:
+  help: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &f/cloudtrader spawn/despawn/reload'
+  spawned: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fПоявился Тайный торговец: &6{x} {z}'
+  removed: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fВы успешно удалили тайного торговца'
+  no-permission: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fУ вас нет прав'
+  no-trader: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &cТорговец не существует'
+  already-exists: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fАктивный торговец уже существует'
+  cannot-spawn: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fТорговец не был заспавнен'
+  insufficient-funds: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fНедостаточно средств'
+  inventory-full: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fВаш инвентарь полон'
+  purchased: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fВы купили &6{item} &fза &6{price} &fмонет'
+  purchase-error: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fПокупка не выполнена, деньги возвращены'
+  max-limit-reached: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fПредмет уже выкуплен'
+  menu-not-found: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fМеню не найдено'
+  config-reloaded: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &aКонфиг перезагружен'
+  no-safe-location: '&c&lТАЙНЫЙ ТОРГОВЕЦ &7» &fБезопасное место для спавна не найдено'

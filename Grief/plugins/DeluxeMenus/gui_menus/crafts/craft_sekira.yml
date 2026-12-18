@@ -1,0 +1,58 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &ewood"
+    slot: 26
+    material: WRITTEN_BOOK
+    
+  sekira:
+    display_name: '&6&lСекира'
+    slot: 24
+    material: netherite_axe
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&7Эффективность X'
+      - '&7Удача III'
+      - '&7Прочность III'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &ewood'
+      - '&eНажмите для просмотра'
+  
+  nether_star:
+    material: NETHER_STAR
+    slot: 12
+  
+  beacon:
+    material: BEACON
+    slot: 21
+    
+  netherite_axe:
+    material: NETHERITE_AXE
+    slots:
+     - 20
+     - 22
+
+  bubble_coral:
+    display_name: '&5Осколок Энда'
+    material: BUBBLE_CORAL
+    model_data: 100
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    slots:
+     - 11
+     - 13
+     - 29
+     - 30
+     - 31

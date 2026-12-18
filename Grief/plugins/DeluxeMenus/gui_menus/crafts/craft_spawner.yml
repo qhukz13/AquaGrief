@@ -1,0 +1,56 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &efarm"
+    slot: 26
+    material: WRITTEN_BOOK
+    
+  spawner:
+    material: SPAWNER
+    slot: 24
+    display_name: '&fРассадник'
+    lore:
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efarm'
+      - '&eНажмите для просмотра'
+  
+  iron_bars:
+    material: IRON_BARS
+    slots:
+     - 11
+     - 12
+     - 20
+  
+  experience_bottle:
+    material: EXPERIENCE_BOTTLE
+    slots:
+     - 22
+     - 30
+  
+  nether_star:
+    material: NETHER_STAR
+    slots:
+     - 21 
+  
+  diamond_sword:
+    material: DIAMOND_SWORD
+    slot: 31
+     
+  bubble_coral:
+    display_name: '&5Осколок Энда'
+    material: BUBBLE_CORAL
+    model_data: 100
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    slots:
+     - 13
+     - 29

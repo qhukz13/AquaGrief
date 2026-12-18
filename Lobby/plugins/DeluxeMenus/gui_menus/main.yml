@@ -1,0 +1,36 @@
+menu_title: '&6» &8Выбор сервера'
+size: 45
+items:
+  '1':
+    material: GRAY_STAINED_GLASS_PANE
+    display_name: '&f'
+    slots: 
+    - 0
+    - 8
+    - 36
+    - 44
+  '2':
+    material: ORANGE_STAINED_GLASS_PANE
+    display_name: '&f'
+    slots: 
+    - 1-7
+    - 37-43
+  
+  grief:
+    material: CRAFTING_TABLE
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+      - Silk_Touch;1
+    slot: 22
+    display_name: '&6&lГРИФЕРСКОЕ ВЫЖИВАНИЕ &7(1.16.5+)'
+    lore:
+      - ''
+      - '&8Только реальное гриферское выживание!'
+      - ''
+      - '&7Тут ты не найдешь креатива и дюпа, только'
+      - '&7суровое гриферское выживание ждет тебя здесь!'
+      - ''
+      - '&6▶ &eЖми чтобы присоединиься!'
+      - ''
+    click_commands:
+      - '[openguimenu] grief'

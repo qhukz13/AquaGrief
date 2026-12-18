@@ -1,0 +1,494 @@
+menu_title: '%cloudapi_menu_shop_weapons%'
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7у администрации сервера'
+  neptune_trident:
+    material: trident
+    slot: 13
+    display_name: '&b&lТрезубец Нептуна'
+    lore:
+      - '&7Громовержец'
+      - '&7Пронзающий V'
+      - '&7Верность III'
+      - '&7Починка'
+      - '&7Прочность III'
+      - '&7Дает рывок к цели, при успешном попадании'
+      - '&7трезубцем на расстоянии'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6319 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 319
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 319'
+      - '[console] cashback give %player_name% points 319'
+      - '[console] si give трезубец_нептуна 1 %player_name%'
+      - '[refresh]'
+  farm_sword:
+    material: netherite_sword
+    slot: 20
+    display_name: '&6Фарм Меч'
+    lore:
+      - '&7Добыча V'
+      - '&7Прочность V'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6222 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 222
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 222'
+      - '[console] cashback give %player_name% points 222'
+      - '[console] si give фарм_меч 1 %player_name%'
+      - '[refresh]'
+  fisher:
+    material: fishing_rod
+    slot: 21
+    display_name: '&3&lРыбачок'
+    lore:
+      - '&7Везение моря V'
+      - '&7Приманка V'
+      - '&7Починка'
+      - '&7Прочность III'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6119 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 119'
+      - '[console] cashback give %player_name% points 119'
+      - '[console] si give рыбачок 1 %player_name%'
+      - '[refresh]'
+  super_bow:
+    material: bow
+    slot: 22
+    display_name: '&7&lПушечка'
+    lore:
+      - '&7Воспламенение'
+      - '&7Бесконечность'
+      - '&7Починка'
+      - '&7Сила V'
+      - '&7Отбрасывание V'
+      - '&7Прочность II'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6239 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 239
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 239'
+      - '[console] cashback give %player_name% points 239'
+      - '[console] si give пушечка 1 %player_name%'
+      - '[refresh]'
+  sekira:
+    material: netherite_axe
+    slot: 23
+    display_name: '&6&lСекира'
+    lore:
+      - '&7Эффективность X'
+      - '&7Удача III'
+      - '&7Прочность III'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &699 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 99'
+      - '[console] cashback give %player_name% points 99'
+      - '[console] si give секира 1 %player_name%'
+      - '[refresh]'
+  speed_pickaxe:
+    material: netherite_pickaxe
+    slot: 24
+    display_name: '&6Кирка Каменщика'
+    lore:
+      - '&7Эффективность X'
+      - '&7Прочность III'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &6129 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 129'
+      - '[console] cashback give %player_name% points 129'
+      - '[console] si give кирка_каменщика 1 %player_name%'
+      - '[refresh]'
+  frostmorn:
+    material: netherite_sword
+    slot: 29
+    display_name: '&b&lФростморн'
+    lore:
+      - '&7Заговор огня II'
+      - '&7Острота VI'
+      - '&7Прочность III'
+      - '&9Неразрушаемый'
+      - ''
+      - '&7=================================='
+      - ''
+      - '&fЦена: &6329 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 329
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 329'
+      - '[console] cashback give %player_name% points 329'
+      - '[console] si give фростморн 1 %player_name%'
+      - '[refresh]'
+  sand_shovel:
+    material: netherite_shovel
+    slot: 30
+    display_name: '&6&lЛопата &8Песочника '
+    lore:
+      - '&7Эффективность VIII'
+      - '&7Удача III'
+      - '&7Прочность III'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена: &669 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 69
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 69'
+      - '[console] cashback give %player_name% points 69'
+      - '[console] si give лопата_песочника 1 %player_name%'
+      - '[refresh]'
+  crossbow_domer:
+    material: crossbow
+    slot: 31
+    display_name: '&6Арбалет Домера'
+    lore:
+      - '&7Починка'
+      - '&7Тройной выстрел'
+      - '&7Пробивание IV'
+      - '&7Сила V'
+      - '&7Быстрая перезарядка III'
+      - '&7Прочность III'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6239 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 239
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 239'
+      - '[console] cashback give %player_name% points 239'
+      - '[console] si give арбалет_домера 1 %player_name%'
+      - '[refresh]'
+  kratos_axe:
+    material: netherite_axe
+    slot: 32
+    display_name: '&c&lТопор Кратоса'
+    lore:
+      - '&7Заговор огня II'
+      - '&7Острота VI'
+      - '&7Прочность III'
+      - ''
+      - '&7Когда в руке'
+      - '&cЗамедление II'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6319 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 319
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 319'
+      - '[console] cashback give %player_name% points 319'
+      - '[console] si give топор_кратоса 1 %player_name%'
+      - '[refresh]'
+  lucky_pickaxe:
+    material: netherite_pickaxe
+    slot: 33
+    display_name: '&5&lВезунчик'
+    lore:
+      - '&7Удача V'
+      - '&7Починка'
+      - '&7Прочность III'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6259 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 259
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 259'
+      - '[console] cashback give %player_name% points 259'
+      - '[console] si give везунчик 1 %player_name%'
+      - '[refresh]'
+  mace:
+    material: mace
+    slot: 39
+    display_name: '&6Булава'
+    lore:
+      - '&7Плотность V'
+      - '&7Шустрое подкрадывание III'
+      - '&7Порыв ветра III'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6319 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 319
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 319'
+      - '[console] cashback give %player_name% points 319'
+      - '[console] si give булава 1 %player_name%'
+      - '[refresh]'
+  scarlet_lotus:
+    material: netherite_sword
+    model_data: 105
+    slot: 40
+    display_name: '&4&lАлый Лотос'
+    lore:
+      - '&7Заговор огня II'
+      - '&7Добыча III'
+      - '&7Острота VI'
+      - '&7Прочность III'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6179 &f%cloudapi_really%'
+      - ''
+    item_flags:
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 179'
+      - '[console] cashback give %player_name% points 179'
+      - '[console] si give алый_лотос 1 %player_name%'
+      - '[refresh]'
+  gravi_hammer:
+    material: mace
+    slot: 41
+    display_name: '&9&lГравиМол'
+    lore:
+      - '&7Пролом IV'
+      - '&7Заговор огня II'
+      - '&7Починка'
+      - '&7Прочность III'
+      - '&7Порыв ветра III'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6399 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 399
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 399'
+      - '[console] cashback give %player_name% points 399'
+      - '[console] si give гравимол 1 %player_name%'
+      - '[refresh]'

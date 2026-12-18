@@ -1,0 +1,33 @@
+
+# Messages use MiniMessage formatting (https://docs.adventure.kyori.net/minimessage/format)
+messages:
+  prefix: '<aqua>AquaGrief <gray>» '
+  command_denied: <white>Команда не найдена
+  subcommand_denied: <red>You cannot use this subcommand
+  no_permission: <red>You don't have permission to do this
+  no_such_subcommand: <red>No subcommand by that name
+  config_reloaded: <yellow>Configuration reloaded
+  added_to_whitelist: <yellow>Whitelisted command <aqua>%s <yellow>for permission
+    <aqua>%s
+  removed_from_whitelist: <yellow>Removed command <aqua>%s <yellow>from permission
+    <aqua>%s
+  group_doesnt_exist: <red>Group doesn't exist or error occured
+
+# Valid message types are CHAT and ACTIONBAR. Does nothing on velocity.
+message_type: CHAT
+groups:
+  default:
+    commands:
+    - reg
+    - register
+    - l
+    - login
+    - cp
+    - changepass
+    - skin
+    - hub
+    - lobby
+    - хаб
+    - лобби
+    subcommands:
+    - help about

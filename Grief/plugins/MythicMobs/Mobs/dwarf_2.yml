@@ -1,0 +1,27 @@
+dwarf_2:
+  Type: IRON_GOLEM
+  Display: '&9Дворф'
+  Health: 250
+  Damage: 32
+  AIGoalSelectors:
+  - 0 clear
+  - 1 meleeattack
+  - 2 randomstroll
+  AITargetSelectors:
+  - 0 clear
+  - 1 players
+  Options:
+    Persistent: true
+    AlwaysShowName: false
+    PreventOtherDrops: true
+    KnockbackResistance: 0.15
+    MovementSpeed: 0.24
+    Collidable: true
+    Silent: true
+    FollowRange: 32
+    PreventSunburn: true
+  Skills:
+  - skill{s=dwarf_2_attack;sync=true} @target ~onTimer:20
+  - skill{s=dwarf_2_death} @self ~onDeath
+  - model{mid=dwarf_2;i=true;step=1;ride=true} @self ~onSpawn
+  - model{mid=dwarf_2;i=true;step=1;ride=true} @self ~onLoad

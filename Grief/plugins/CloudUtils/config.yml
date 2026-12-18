@@ -1,0 +1,223 @@
+messages:
+  elytra-fly-required: '&bПолет &7» &cДля полёта нужно надеть элитры'
+  no-perm: '&bУтилиты &7» &cУ вас нет прав'
+  admin-usage: '&bУтилиты &7» &f/cloudutils reload'
+  reloaded: '&bУтилиты &7» &aКонфиг перезагружен'
+
+link:
+  messages:
+    - '&bAquaGrief &7» &fПривязка аккаунта пока не настроена'
+
+voice:
+  mute-sync:
+    enabled: true
+  exploit-protection:
+    enabled: true
+    max-packets-per-second: 90
+    burst-packets: 140
+    block-ms: 3000
+    max-custom-payload-bytes: 2048
+    log: true
+    log-cooldown-ms: 10000
+  messages:
+    - '&bAquaGrief &7» &fДля использования голосового чата'
+    - '&bAquaGrief &7» &r{forge} &f| &r{fabric}'
+    - '&bAquaGrief &7» &fДля других версий {others}'
+
+near:
+  radius: 130
+  max-display: 20
+  messages:
+    no-permission: '&b&lNear &7» &cНедостаточно прав'
+    players-not-found: '&7Вы одни...'
+    too-many-players: '&7Слишком много игроков рядом'
+    header: '&6Игроки рядом:'
+    player-format: ' &6&l* &f{player} &6{distance} &r{direction}'
+  directions:
+    straight: '&6&l⬆ &fблоков &6Прямо'
+    left: '&6&l⬅ &fблоков &6Налево'
+    right: '&6&l➞ &fблоков &6Направо'
+    back: '&6&l⬇ &fблоков &6Назад'
+    straight-left: '&6&l⬉ &fблоков &6Немного Налево'
+    straight-right: '&6&l⬈ &fблоков &6Немного Направо'
+    back-left: '&6&l⬋ &fблоков &6Назад Немного Налево'
+    back-right: '&6&l⬊ &fблоков &6Назад Немного Направо'
+
+repairexp:
+  no-broken-items:
+    - '&bКузнец &7» &fПринеси мне сломанные предметы'
+    - '&bКузнец &7» &fЯ починю их за опыт'
+  repair-info: '&bКузнец &7» &f{broken_word}: &6{amount} {item_word}&f. Стоимость ремонта: &6{exp} {level_word}&f.'
+  repair-success: '&bКузнец &7» &fУспешно починено!'
+  not-enough-exp: '&bКузнец &7» &cНедостаточно опыта'
+  costs:
+    wooden_sword: 3
+    wooden_pickaxe: 3
+    wooden_axe: 3
+    wooden_shovel: 3
+    wooden_hoe: 3
+    stone_sword: 4
+    stone_pickaxe: 4
+    stone_axe: 4
+    stone_shovel: 4
+    stone_hoe: 4
+    iron_sword: 8
+    iron_pickaxe: 8
+    iron_axe: 8
+    iron_shovel: 8
+    iron_hoe: 8
+    golden_sword: 5
+    golden_pickaxe: 5
+    golden_axe: 5
+    golden_shovel: 5
+    golden_hoe: 5
+    diamond_sword: 15
+    diamond_pickaxe: 12
+    diamond_axe: 12
+    diamond_shovel: 12
+    diamond_hoe: 12
+    netherite_sword: 20
+    netherite_pickaxe: 18
+    netherite_axe: 18
+    netherite_shovel: 18
+    netherite_hoe: 18
+    bow: 10
+    crossbow: 10
+    fishing_rod: 5
+    shears: 5
+    flint_and_steel: 5
+    carrot_on_a_stick: 5
+    warped_fungus_on_a_stick: 5
+    shield: 8
+    leather_helmet: 5
+    leather_chestplate: 5
+    leather_leggings: 5
+    leather_boots: 5
+    chainmail_helmet: 7
+    chainmail_chestplate: 7
+    chainmail_leggings: 7
+    chainmail_boots: 7
+    iron_helmet: 8
+    iron_chestplate: 8
+    iron_leggings: 8
+    iron_boots: 8
+    golden_helmet: 6
+    golden_chestplate: 6
+    golden_leggings: 6
+    golden_boots: 6
+    diamond_helmet: 12
+    diamond_chestplate: 12
+    diamond_leggings: 12
+    diamond_boots: 12
+    netherite_helmet: 18
+    netherite_chestplate: 18
+    netherite_leggings: 18
+    netherite_boots: 18
+    turtle_helmet: 10
+    elytra: 40
+    trident: 40
+
+fawe-dupe-fix:
+  commands:
+    - '//wand'
+    - '/wand'
+    - '/worldedit:/wand'
+    - '/worldedit:wand'
+    - '/fastasyncworldedit:/wand'
+    - '/fastasyncworldedit:wand'
+  message: '&8(&4&lFAWE&8) &7If you see this message, it means you need to free up some space in your inventory.'
+
+low-tps-commands:
+  tps-threshold: 18.0
+  commands:
+    - fly
+    - invsee
+  message:
+    - '&bAquaGrief &7» &cИдет высокая нагрузка на сервер.'
+    - '&bAquaGrief &7» &cКоманда временно отключена.'
+
+auto-menu:
+  delay-ticks: 40
+  command: 'dm open menu {player}'
+
+vault:
+  messages:
+    pay-usage: '&bБаланс &7» &cИспользование: /pay <игрок> <сумма> [валюта]'
+    pay-received: '&bБаланс &7» &7Вы получили &a%amount%₪ &7от игрока &a%player%'
+    pay-sent: '&bБаланс &7» &aВы перевели &e%amount%₪ &aигроку &e%player%'
+    not-enough-money: '&bБаланс &7» &cНедостаточно средств'
+    balance: '&bБаланс &7» &fВаш баланс: &a%money%₪'
+    balance-other: '&bБаланс &7» &fБаланс &e%player%&f: &a%money%₪'
+    invalid-amount: '&bБаланс &7» &cУкажите корректную сумму'
+    self-pay: '&bБаланс &7» &cНельзя переводить деньги себе'
+    player-not-found: '&bБаланс &7» &cИгрок не найден'
+    baltop:
+      - '&6=== Топ богачей (Монеты) ==='
+      - '&e1. &f%player% &7- &a%money%₪'
+      - '&e2. &f%player% &7- &a%money%₪'
+      - '&e3. &f%player% &7- &a%money%₪'
+      - '&e4. &f%player% &7- &a%money%₪'
+      - '&e5. &f%player% &7- &a%money%₪'
+      - '&e6. &f%player% &7- &a%money%₪'
+      - '&e7. &f%player% &7- &a%money%₪'
+      - '&e8. &f%player% &7- &a%money%₪'
+      - '&e9. &f%player% &7- &a%money%₪'
+      - '&e10. &f%player% &7- &a%money%₪'
+
+portals:
+  settings:
+    world: 'world_spawn'
+  rtp:
+    region: 'spawn_rtp'
+    command: 'rtp default'
+  nether:
+    region: 'spawn_nether'
+    world: 'world_nether'
+    x: 0.0
+    y: 64.0
+    z: 0.0
+    yaw: 0.0
+    pitch: 0.0
+  end:
+    region: 'spawn_end'
+    world: 'world_the_end'
+    x: 0.0
+    y: 64.0
+    z: 0.0
+    yaw: 0.0
+    pitch: 0.0
+
+crystal_damage:
+  enabled: true
+  damage: 50.0
+
+cashback:
+  percent: 0.05
+  messages:
+    success-points: '&bКешбек &7» &fВаш кешбек &6{cashback} &fаквиков'
+    success-tokens: '&bКешбек &7» &fВаш кешбек &6{cashback} &fромашек'
+    player-not-found: '&bКешбек &7» &cИгрок не найден'
+    invalid-number: '&bКешбек &7» &cНекорректное число'
+    invalid-type: '&bКешбек &7» &cТип кешбека: points или tokens'
+    provider-unavailable: '&bКешбек &7» &cПлагин для валюты {currency} не найден или недоступен'
+    no-permission: '&bКешбек &7» &cНедостаточно прав'
+    insufficient-args: '&bКешбек &7» &f/cashback give <ник> <points|tokens> <сумма>'
+    target-no-receive-permission-points:
+      - '&bКешбек &7» &fУ вас сгорел кешбек в размере &6{cashback} &fаквиков'
+      - '&bКешбек &7» &fПриобретите подписку &6Aqua+&f что бы получать кешбек'
+    target-no-receive-permission-tokens:
+      - '&bКешбек &7» &fУ вас сгорел кешбек в размере &6{cashback} &fромашек'
+      - '&bКешбек &7» &fПриобретите подписку &6Aqua+&f что бы получать кешбек'
+
+spec:
+  request-message: "&bСпек &7» &fИгрок &6{player} &fпросит проследить за ним"
+  request-hover: "&6Нажмите, чтобы следить"
+  request-sent: "&bСпек &7» &aЗапрос на слежку отправлен"
+  start-message: "&bСпек &7» &fВы следите за игроком &6{target}"
+  notify-start-message: "&bСпек &7» &fИгрок &6{spectator} &fначал слежку за &6{target}"
+  stop-message: "&bСпек &7» &fВы вышли из режима слежки"
+  notify-stop-message: "&bСпек &7» &fИгрок &6{spectator} &fзакончил слежку за &6{target}"
+  not-spectating: "&bСпек &7» &cВы не следите ни за кем"
+  player-not-found: "&bСпек &7» &cИгрок не найден"
+  cannot-self: "&bСпек &7» &cНельзя следить за собой"
+  no-permission: "&bСпек &7» &fУ тебя нет прав"

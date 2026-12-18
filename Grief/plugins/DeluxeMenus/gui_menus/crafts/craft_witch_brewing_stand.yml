@@ -1,0 +1,62 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &ealch"
+    slot: 26
+    material: WRITTEN_BOOK
+    
+  witch_brewing_stand_3:
+    display_name: '&fЗельеварка ведьмы &63 уровня'
+    slot: 24
+    material: BREWING_STAND
+    lore:
+      - '&7Скорость варки &610 сек'
+      - '&7Тратит в &63 раза больше порошка'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &ealch'
+      - '&eНажмите для просмотра'
+
+  blaze_powder:
+    material: BLAZE_POWDER
+    slot: 11
+    
+  golden_apple:
+    material: GOLDEN_APPLE
+    slot: 12
+    
+  gunpowder:
+    material: GUNPOWDER
+    slot: 13
+    
+  fermented_spider_eye:
+    material: FERMENTED_SPIDER_EYE
+    slot: 20
+    
+  brewing_stand:
+    material: BREWING_STAND
+    slot: 21
+    
+  nether_wart:
+    material: NETHER_WART
+    slot: 22
+
+  beacon:
+    material: BEACON
+    slot: 30
+
+    
+  nether_star:
+    material: NETHER_STAR
+    slots:
+     - 29
+     - 31
+    

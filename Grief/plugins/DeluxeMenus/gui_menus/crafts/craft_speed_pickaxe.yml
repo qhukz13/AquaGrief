@@ -1,0 +1,58 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &emine"
+    slot: 26
+    material: WRITTEN_BOOK
+    
+  speed_pickaxe:
+    display_name: '&9&lКирка Каменщика'
+    slot: 24
+    material: NETHERITE_PICKAXE
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&7Эффективность X'
+      - '&7Прочность III'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &emine'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_speed_pickaxe'
+     
+  netherite_pickaxe:
+    material: NETHERITE_PICKAXE
+    slots:
+     - 20
+     - 22
+  
+  respawn_anchor:
+    material: RESPAWN_ANCHOR
+    slots:
+     - 11
+     - 13
+  
+  nether_star:
+    material: NETHER_STAR
+    slot: 12
+
+  beacon:
+    material: BEACON
+    slot: 21
+    
+  netherite_ingot:
+    material: NETHERITE_INGOT
+    slots:
+     - 29
+     - 30
+     - 31

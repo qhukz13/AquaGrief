@@ -1,0 +1,61 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &ealch"
+    slot: 26
+    material: WRITTEN_BOOK
+  
+  clear_arrow:
+    display_name: '&f&lКлирик'
+    slot: 24
+    amount: 2
+    material: TIPPED_ARROW
+    nbt_int: CustomPotionColor:15658476
+    item_flags: [HIDE_ENCHANTS, HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+      - '&9Очищает все эффекты c врага'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &ealch'
+      - '&eНажмите для просмотра'  
+  
+  arrow:
+    material: ARROW
+    slots:
+     - 11
+     - 31  
+  
+  nether_star:
+    material: NETHER_STAR
+    slots:
+     - 12
+     - 30  
+  
+  bubble_coral:
+    display_name: '&5Осколок Энда'
+    material: BUBBLE_CORAL
+    model_data: 100
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    slots:
+     - 13
+     - 29  
+  
+  feather:
+   material: FEATHER
+   slots:
+     - 22
+     - 20 
+  
+  beacon:
+   material: BEACON
+   slot: 21 

@@ -1,0 +1,16 @@
+servers:
+  - lobby
+
+messages:
+  no-permission: "&bAquaGrief &7» &cУ вас нет прав"
+  blacklist-usage: "&bAquaGrief &7» &fИспользование: &b/blacklist add|remove <ник>"
+  blacklist-added: "&bAquaGrief &7» &fИгрок &b%player% &fдобавлен в blacklist"
+  blacklist-removed: "&bAquaGrief &7» &fИгрок &b%player% &fудален из blacklist"
+  blacklist-already: "&bAquaGrief &7» &fИгрок &b%player% &fуже находится в blacklist"
+  blacklist-not-found: "&bAquaGrief &7» &fИгрок &b%player% &fне найден в blacklist"
+  blacklist-kick: "&cВаш аккаунт был отключен администрацией"
+  find-usage: "&bAquaGrief &7» &fИспользование: &b/find <ник>"
+  find-not-found: "&bAquaGrief &7» &fИгрок &b%player% &fне найден"
+  find-message: "&bAquaGrief &7» &fИгрок &b%player% &fнаходится на сервере &b%server%"
+  lobby-single-overloaded: "&cЛобби сервер перегружен"
+  lobby-all-overloaded: "&cВсе сервера лобби были перегружены"

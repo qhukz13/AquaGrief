@@ -1,0 +1,79 @@
+region-name-limit:
+  max-length: 16
+  error-message:
+    - "&eНазвание региона слишком длинное"
+    - "&eМаксимальная длина %max% символов"
+
+region-blocked-worlds:
+  enabled: true
+  worlds:
+    - world_boss
+    - world_siege
+    - world_spawn
+    - world_nether
+    - world_the_end
+
+pistons-fix:
+  excluded-worlds:
+    - world_boss
+    - world_siege
+    - world_spawn
+
+minecarts-fix:
+  excluded-worlds:
+    - world_boss
+    - world_siege
+    - world_spawn
+
+claim:
+  vertexpand: true
+  blocklimits:
+    enabled: false
+    limits:
+      default: 50000
+    minimal:
+      volume: 0
+      horizontal: 0
+      vertical: 0
+  hijack-handler: true
+
+regionprotect:
+  flow:
+    lava: true
+    water: true
+    other: true
+  fire:
+    spread:
+      toregion: true
+      inregion: true
+    burn: true
+  explosion:
+    block: true
+    entity: false
+    source-detection:
+      creeper-target: true
+      tnt-prime: true
+      end-crystal-damager: false
+
+autoflags:
+  enabled: false
+  show-messages: false
+  flags:
+    pvp: deny
+
+restrictcommands:
+  enabled: true
+  commands:
+    - setwarp
+  aliased-search: true
+  prefixed-search: true
+  recheck-ticks: 12000
+
+extendedwewand: false
+
+misc:
+  pvpmode: default
+
+messages:
+  serializer: LEGACY
+  locale: ru

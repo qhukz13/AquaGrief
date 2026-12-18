@@ -1,0 +1,76 @@
+world-name: "world"
+
+generation:
+  enabled: true
+  radius: 5000
+  spawn-exclusion-radius: 500
+  auto-place-on-world-load: true
+  auto-place-start-delay-ticks: 80
+  auto-placements-per-tick: 1
+
+  towers:
+    tower:
+      enabled: true
+      schematic: "plugins/CloudTower/tower.schem"
+      mode: "LAND"
+      limit: 10
+      target-candidate-multiplier: 40
+      cell-size: 1250
+      chance: 0.65
+      paste-air: false
+      y-offset: 0
+      min-land-y: 50
+      max-land-y: 130
+      support-radius: 18
+      support-step: 6
+      min-support-points: 18
+      max-height-delta: 5
+      random-rotation: true
+
+region-settings:
+  radius: 40
+  allow-flags:
+    - "chest-access"
+    - "pvp"
+  deny-flags:
+    - "mob-spawning"
+  disabled-cmds:
+    enabled: true
+    commands:
+      - "/fly"
+
+holograms:
+  blue:
+    - "&9&lСИНИЙ КЕЙС"
+    - "&7Нужна синяя ключ-карта"
+  green:
+    - "&a&lЗЕЛЕНЫЙ КЕЙС"
+    - "&7Нужна зеленая ключ-карта"
+  red:
+    - "&4&lКРАСНЫЙ КЕЙС"
+    - "&7Нужна красная ключ-карта"
+
+menus:
+  loot-editor:
+    title: "Награды кейса: %type%"
+    size: 54
+
+messages:
+  no-perm: "&bБашни &7» &fНедостаточно прав"
+  only-player: "&bБашни &7» &cКоманда доступна только от лица игрока"
+  admin-usage: "&6&lБашни:"
+  help-list: "&f/cloudtower list"
+  help-tp: "&f/cloudtower tp <номер>"
+  help-edit: "&f/cloudtower edit <тип>"
+  help-reload: "&f/cloudtower reload"
+  config-reloaded: "&bБашни &7» &fКонфиг перезагружен"
+  config-reload-failed: "&bБашни &7» &cНе удалось перезагрузить плагин, проверьте консоль"
+  edit-usage: "&bБашни &7» &f/cloudtower edit <тип>"
+  edit-type-not-found: "&bБашни &7» &cТип кейса не найден: &f%type%"
+  edit-opened: "&bБашни &7» &fРедактор наград открыт: &6%type%"
+  edit-saved: "&bБашни &7» &fНаграды кейса &6%type% &fсохранены"
+  tower-not-found: "&bБашни &7» &cБашня не найдена"
+  tower-teleport: "&bБашни &7» &fТелепортация к башне &6%number%"
+  tower-list-header: "&bБашни &7» &fАктивных башен: &6%count%"
+  tower-list-empty: "&bБашни &7» &fАктивных башен нет"
+  tower-list-line: "&bБашни &7» &6%number% &7- &f%type% %world% %x% %y% %z%"

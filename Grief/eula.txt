@@ -1,0 +1,3 @@
+# Minecraft EULA: https://aka.ms/MinecraftEULA
+# SETUP.bat / START.bat will ask you to read and accept it.
+eula=false

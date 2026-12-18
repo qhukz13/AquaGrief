@@ -1,0 +1,30 @@
+id: quest_medium
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: b6bf5103-2353-4a1f-abdb-dfa0169fafdf
+world: world_spawn
+location:
+  x: 1.5
+  y: 64.0
+  z: -28.5
+  yaw: 0.0
+  pitch: 0.0
+type: player
+properties:
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  force_body_rotation: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTcyNTE5ODg1OTQzMiwKICAicHJvZmlsZUlkIiA6ICIwMTIxYzFjZDUxOTM0M2NmYWM4YzgyZThiNjVjYTFjZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJfVmV4X1RWIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhhMWRmNDE4MTliMzdiMGU2NWE2ZDQzMDY0MjIwOTU4NTAwOWIwZDEwMDIyMmFlZjg4MGQ0ZjYzYjI4NjBmYzUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==;oJ/rEyKpaT1VkbG4Ml1yOFVTFexr7kUDHEgG3wIvAaunvoaG48ZvfEO0yLtsN+eWpysxmLxuaKswEigNW9zOqz0vRspu71QBwoXEW31+xnIEuxOROBXuoHLGiQkpFqy3KR07m5idMgX50MU968mnWowCkAqpZgJhJYLnRA93dAfERkP9bVhpXimIlg2GgKWXojxqwZLv8Q3z/ZWhSVSfd67CZB/nTm4nvMzUxeu6RtCjgyXiHIkf/O5H+oNlkhKNLaTbdVfjRJdD78Ren1d0OtUxZLzun5TF2+vyx1CbPQJVqZ+l6qmFf6WoscxJJOaAZXt3UChDLCdbPgZhQmCcM6J6uOOvroKRF/Nxepjj9tSCHFR2UYZeJ7bx2yedqxh5uPYqBPYyoFt/OUOhx4knVEPHZsI4BR06nMfGcUBJPuQIHdRMyamwCDmmM/xycJao6d52G7S7ljz+hPyE1/rjd5nD12xvvHDctViWzbtTvdUAxTMUwQ6+lYSe0mCw0INTvhAk25BltOPFc4NtItGgSr1ILJSz2Bq025NS8E8lOBNKk9BYr7hZCLUB6beukFEpJ9zN6VWCkurP4Qse+irICYU/a4ldR6FjJnepXibl+os00IcgpIHBKNIMBMvry8dVFjeTAJcKYJGzI1xaDag392Ew/o95JpKAAAXpcFQRWcA=;
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+hologram:
+  lines:
+  - |-
+    &e&lНормальный
+    &b&lАбу-Бакар 2.15
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;cXVlc3QgbWVkaXVt;1000;RIGHT_CLICK;0

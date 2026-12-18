@@ -1,0 +1,185 @@
+database:
+  type: "SQLite" # Доступны: SQLite, MySQL
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+
+messages:
+  no-perm: '&bStaffWork &8» &cУ вас недостаточно прав'
+  no-group: '&bStaffWork &8» &cДля вашей группы не настроен режим работы'
+  stats-console: '&bStaffWork &8» &f/sw stats <ник>'
+  admin-usage: '&bStaffWork &8» &f/cloudstaffwork reload'
+  reloaded: '&bStaffWork &8» &aКонфиг перезагружен'
+
+stats:
+  not-user: '&bStaffWork &8» &cТакого пользователя нет в базе'
+  requirements:
+    complete: '&aВыполнена'
+    incomplete: '&cНе выполнена'
+    month:
+      bans: 500
+      mutes: 500
+    week:
+      bans: 150
+      mutes: 150
+    day:
+      bans: 30
+      mutes: 30
+  console:
+    header: '&fСтатистика %name%'
+    month: '&aМесяц &8» &fОтыграно: &9%played% &8| &fБанов: &e%bans%&7/%cloudstaffwork_need_month_bans% &8| &fМутов: &e%mutes%&7/%cloudstaffwork_need_month_mutes% &8| &fНорма: %cloudstaffwork_need_month_complete% &8| &fРазбанов: &e%unbans% &8| &fРазмутов: &e%unmutes% &8| &fКиков: &e%kicks%'
+    week: '&aНеделя &8» &fОтыграно: &9%played% &8| &fБанов: &e%bans%&7/%cloudstaffwork_need_week_bans% &8| &fМутов: &e%mutes%&7/%cloudstaffwork_need_week_mutes% &8| &fНорма: %cloudstaffwork_need_week_complete% &8| &fРазбанов: &e%unbans% &8| &fРазмутов: &e%unmutes% &8| &fКиков: &e%kicks%'
+    day: '&aДень &8» &fОтыграно: &9%played% &8| &fБанов: &e%bans%&7/%cloudstaffwork_need_day_bans% &8| &fМутов: &e%mutes%&7/%cloudstaffwork_need_day_mutes% &8| &fНорма: %cloudstaffwork_need_day_complete% &8| &fРазбанов: &e%unbans% &8| &fРазмутов: &e%unmutes% &8| &fКиков: &e%kicks%'
+  gui:
+    title: 'Статистика %name%'
+    size: 27
+    month:
+      slot: 15
+      material: PAPER
+      title: '&aСтатистика за месяц'
+      lore:
+        - ''
+        - '&eНорма за месяц: &fБанов: &c%cloudstaffwork_need_month_bans% &8&l| &fМутов: &9%cloudstaffwork_need_month_mutes%'
+        - '&fНорма: %cloudstaffwork_need_month_complete%'
+        - '&fОтыграно за месяц: &9%played%'
+        - '&fБанов: &e%bans%'
+        - '&fМутов: &e%mutes%'
+        - '&fРазбанов: &e%unbans%'
+        - '&fРазмутов: &e%unmutes%'
+        - '&fКиков: &e%kicks%'
+        - ''
+    week:
+      slot: 13
+      material: PAPER
+      title: '&aСтатистика за неделю'
+      lore:
+        - ''
+        - '&eНорма за неделю: &fБанов: &c%cloudstaffwork_need_week_bans% &8&l| &fМутов: &9%cloudstaffwork_need_week_mutes%'
+        - '&fНорма: %cloudstaffwork_need_week_complete%'
+        - '&fОтыграно за неделю: &9%played%'
+        - '&fБанов: &e%bans%'
+        - '&fМутов: &e%mutes%'
+        - '&fРазбанов: &e%unbans%'
+        - '&fРазмутов: &e%unmutes%'
+        - '&fКиков: &e%kicks%'
+        - ''
+    day:
+      slot: 11
+      material: PAPER
+      title: '&aСтатистика за день'
+      lore:
+        - ''
+        - '&eНорма за день: &fБанов: &c%cloudstaffwork_need_day_bans% &8&l| &fМутов: &9%cloudstaffwork_need_day_mutes%'
+        - '&fНорма: %cloudstaffwork_need_day_complete%'
+        - '&fОтыграно за день: &9%played%'
+        - '&fБанов: &e%bans%'
+        - '&fМутов: &e%mutes%'
+        - '&fРазбанов: &e%unbans%'
+        - '&fРазмутов: &e%unmutes%'
+        - '&fКиков: &e%kicks%'
+        - ''
+
+worker-groups:
+  offhelper:
+    enable:
+      commands:
+        - 'lp user %name% parent add helper'
+        - '[message] &bStaffWork &8» &6&lHELPER &7%name% &aначал работу.'
+    disable:
+      commands:
+        - 'lp user %name% parent remove helper'
+        - '[message] &bStaffWork &8» &6&lHELPER &7%name% &cзавершил работу.'
+  helper:
+    enable:
+      commands: []
+    disable:
+      commands:
+        - 'lp user %name% parent remove helper'
+        - '[message] &bStaffWork &8» &6&lHELPER &7%name% &cзавершил работу.'
+
+  offmlmoder:
+    enable:
+      commands:
+        - 'lp user %name% parent add mlmoder'
+        - '[message] &bStaffWork &8» &3&lML.MODER &7%name% &aначал работу.'
+    disable:
+      commands:
+        - 'lp user %name% parent remove mlmoder'
+        - '[message] &bStaffWork &8» &3&lML.MODER &7%name% &cзавершил работу.'
+  mlmoder:
+    enable:
+      commands: []
+    disable:
+      commands:
+        - 'lp user %name% parent remove mlmoder'
+        - '[message] &bStaffWork &8» &3&lML.MODER &7%name% &cзавершил работу.'
+
+  offmoder:
+    enable:
+      commands:
+        - 'lp user %name% parent add moder'
+        - '[message] &bStaffWork &8» &3&lMODER &7%name% &aначал работу.'
+    disable:
+      commands:
+        - 'lp user %name% parent remove moder'
+        - '[message] &bStaffWork &8» &3&lMODER &7%name% &cзавершил работу.'
+  moder:
+    enable:
+      commands: []
+    disable:
+      commands:
+        - 'lp user %name% parent remove moder'
+        - '[message] &bStaffWork &8» &3&lMODER &7%name% &cзавершил работу.'
+
+  offmoderplus:
+    enable:
+      commands:
+        - 'lp user %name% parent add moderplus'
+        - '[message] &bStaffWork &8» &5&lMODER+ &7%name% &aначал работу.'
+    disable:
+      commands:
+        - 'lp user %name% parent remove moderplus'
+        - '[message] &bStaffWork &8» &5&lMODER+ &7%name% &cзавершил работу.'
+  moderplus:
+    enable:
+      commands: []
+    disable:
+      commands:
+        - 'lp user %name% parent remove moderplus'
+        - '[message] &bStaffWork &8» &5&lMODER+ &7%name% &cзавершил работу.'
+
+  offstmoder:
+    enable:
+      commands:
+        - 'lp user %name% parent add stmoder'
+        - '[message] &bStaffWork &8» &3&lST.MODER &7%name% &aначал работу.'
+    disable:
+      commands:
+        - 'lp user %name% parent remove stmoder'
+        - '[message] &bStaffWork &8» &3&lST.MODER &7%name% &cзавершил работу.'
+  stmoder:
+    enable:
+      commands: []
+    disable:
+      commands:
+        - 'lp user %name% parent remove stmoder'
+        - '[message] &bStaffWork &8» &3&lST.MODER &7%name% &cзавершил работу.'
+
+  offglmoder:
+    enable:
+      commands:
+        - 'lp user %name% parent add glmoder'
+        - '[message] &bStaffWork &8» &9&lGL.MODER &7%name% &aначал работу.'
+    disable:
+      commands:
+        - 'lp user %name% parent remove glmoder'
+        - '[message] &bStaffWork &8» &9&lGL.MODER &7%name% &cзавершил работу.'
+  glmoder:
+    enable:
+      commands: []
+    disable:
+      commands:
+        - 'lp user %name% parent remove glmoder'
+        - '[message] &bStaffWork &8» &9&lGL.MODER &7%name% &cзавершил работу.'

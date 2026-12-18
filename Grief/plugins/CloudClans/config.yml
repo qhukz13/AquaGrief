@@ -1,0 +1,439 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  clanDatabase: "clans"
+
+clan_name_min_length: 3
+clan_name_max_length: 16
+clan_create_price: 50000
+
+rewards:
+  player_kill:
+    exp: 1.0
+    coins: 0.5
+  player_death:
+    exp: 1.0
+    coins: 0.5
+  mob_kill:
+    exp: 0.5
+    coins: 0.2
+
+inviteExit: 15
+timeForKillReload: 1200
+
+anti_farm:
+  ignored_mob_spawn_reasons:
+    - SPAWNER
+    - SPAWNER_EGG
+    - DISPENSE_EGG
+    - EGG
+    - BREEDING
+    - BUILD_IRONGOLEM
+    - BUILD_SNOWMAN
+    - BUILD_WITHER
+
+
+blockedNames:
+  - 'dragonsgrief'
+  - 'cloudworld'
+  - 'slimeworld'
+  - 'ghostworld'
+  - 'AquaGrief'
+  - 'winworld'
+  - 'kollyworld'
+  - 'artygrief'
+  - 'bravohvh'
+  - 'lateworld'
+  - 'toolcube'
+  - 'cubeworld'
+  - 'metahvh'
+  - 'grieftool'
+  - 'wisegrief'
+  - 'reallyfake'
+  - 'wightgrief'
+  - 'aurorix'
+  - 'hovugrief'
+  - 'bubblegrief'
+  - 'nellgrief'
+  - 'legitworld'
+  - 'whitegrief'
+  - 'holytime'
+  - 'spookytime'
+  - 'lonygrief'
+  - 'santyworld'
+  - 'fakeworlds'
+  - 'raidmine'
+  - 'yummyland'
+  - 'hellhub'
+  - 'demongrief'
+  - 'premworld'
+  - 'unixrise'
+  - 'vrhosting'
+  - 'unixworld'
+  - 'cakeworld'
+  - 'brainmix'
+
+nameAllowedChars: 'abcdefghijklmnopqrstuvwxyz1234567890_йцукенгшщзхъфывапролджэячсмитьбюQWERTYUIOPASDFGHJKLZXCVBNMЙЦУКЕНГШЩЗХЪФЫВАПРОЛДЖЭЧЯСМИТЬБЮ'
+
+infoModelData: 10001
+infoSlot: 4
+infoName: '&6Информация о клане'
+memberInvHeadLore:
+  - '&fРоль: &6%rank%'
+  - '&fСтатус: %status%'
+  - '&fСтатистика PVP:'
+  - '  &fУбийств: &6%kills%'
+  - '  &fСмертей: &6%deaths%'
+  - '  &fУ/С: &6%kda%'
+  - ''
+  - '&fЗаработано:'
+  - '  &fОпыта: &6%level%'
+  - '  &fКоинов: &6%points%'
+memberHeadLore:
+  - '&fРоль: &6%rank%'
+  - '&fСтатус: %status%'
+  - '&fСтатистика PVP:'
+  - '  &fУбийств: &6%kills%'
+  - '  &fСмертей: &6%deaths%'
+  - '  &fУ/С: &6%kda%'
+  - ''
+  - '&fЗаработано:'
+  - '  &fОпыта: &6%level%'
+  - '  &fКоинов: &6%points%'
+  - ''
+  - ''
+  - '  &7Нажмите, для подробной информации'
+  - '  &7 и редактирования прав'
+infoLore:
+  - '&fНазвание клана: &6%name%'
+  - '&fУровень: &6Уровень %currentLvl% &f(&6%currentExp%&8/&6%needExp% &8exp&f)'
+  - '&fКоинов: &6%points%'
+  - '&fУчастники: &6%currentMembers%&f/&6%maxMembers% &f(&6%onlineMembers% &aонлайн&f)'
+
+shopInfoName: '&6ИНФОРМАЦИЯ'
+shopInfoLore:
+  - ''
+  - ' &fКоины вашего клана: &6%points%'
+  - ''
+  - '&7Все покупки в этом магазине осуществляются'
+  - '&7модераторами кланов.'
+shopInfoModelData: 10001
+shopInfoSlot: 53
+
+arrowName: '&6Назад'
+arrowModelData: 10002
+arrowSlot: 45
+
+shopInvName: '%cloudapi_menu_clan_shop%'
+memberInvName: '%cloudapi_menu_clan_member%'
+glowInvName: '%cloudapi_menu_clan_glow%'
+kitsInvName: '%cloudapi_menu_clan_kits%'
+infoInvName: '%cloudapi_menu_clan_info%'
+thingsInvName: '%cloudapi_menu_clan_things%'
+thingInvName: '%cloudapi_menu_clan_thing%'
+shulkerInvName: '%cloudapi_menu_clan_shulker%'
+spawnerInvName: '%cloudapi_menu_clan_spawner%'
+
+quests_settings:
+  rewards:
+    exp: 350
+    points: 600
+  menu:
+    name: '%cloudapi_menu_quests%'
+    size: 6
+    info_item:
+      material: CLOCK
+      modeldata: 10001
+      slot: 4
+      name: '&4&l ВАЖНО:'
+      lore:
+        - '  &fВыполнять каждые квесты могут все участники клана'
+        - '  &fЗа прохождение каждого квеста вы получите:'
+        - '  &6350 Кланового опыта'
+        - '  &6600 Клановых Коинов'
+        - ''
+        - '  &fКлановые коины можно потратить в &6/clan shop &fили &6/clanshop'
+    quest-slots: [20,21,22,23,24,29,30,31,32,33,38,39,40,41,42]
+    quest_lore:
+      - ''
+      - '&7Для выполнения данного квеста'
+      - '{quest_lore}'
+      - ''
+      - '&7Прогресс: &6{progress}&7/&6{amount}'
+      - '&7Статус: {status}'
+  status_placeholder:
+    completed: '&aВыполнено'
+    no-completed: '&cНе выполнено'
+  quest_error:
+    material: BARRIER
+    name: '&c&lНЕДОСТУПНО'
+    lore:
+      - '&cДля начала выполните'
+      - '&cпредыдущие задания'
+  quests:
+    1:
+      type: KILL_MOB
+      entity: SNOWMAN
+      amount: 5000
+      display:
+        material: SNOWBALL
+        name: '&6SNOWMAN'
+        lore:
+          - '&7Вам нужно убить:'
+          - '&6SNOWMAN'
+    2:
+      type: KILL_PLAYER
+      amount: 50
+      display:
+        material: DIAMOND_SHOVEL
+        name: '&6Игрок'
+        lore:
+          - '&7Вам нужно убить:'
+          - '&6Игрок'
+    3:
+      type: BREAK_BLOCK
+      amount: 5000
+      block: [SNOW, SNOW_BLOCK]
+      display:
+        material: SNOW
+        name: '&6Снег'
+        lore:
+          - '&7Вам нужно сломать:'
+          - '&6Снег'
+    4:
+      type: PASS_ITEM
+      amount: 10000
+      item: DIAMOND
+      display:
+        material: DIAMOND
+        name: '&6Алмазы'
+        lore:
+          - '&7Вам нужно сдать:'
+          - '&6Алмаз'
+    5:
+      type: BREAK_BLOCK
+      amount: 100000
+      block: [STONE, COBBLESTONE, DIORITE, ANDESITE, GRANITE]
+      display:
+        material: STONE
+        name: '&6Камень'
+        lore:
+          - '&7Вам нужно сломать:'
+          - '&6Камень'
+    6:
+      type: KILL_MOB
+      entity: ZOMBIE
+      amount: 6000
+      display:
+        material: ROTTEN_FLESH
+        name: '&6ZOMBIE'
+        lore:
+          - '&7Вам нужно убить:'
+          - '&6ZOMBIE'
+    7:
+      type: PASS_ITEM
+      amount: 32000
+      item: IRON_INGOT
+      display:
+        material: IRON_INGOT
+        name: '&6Железо'
+        lore:
+          - '&7Вам нужно сдать:'
+          - '&6Железо'
+    8:
+      type: BREAK_BLOCK
+      amount: 64000
+      block: [OAK_LOG]
+      display:
+        material: OAK_LOG
+        name: '&6Древесина'
+        lore:
+          - '&7Вам нужно сломать:'
+          - '&6Древесину'
+    9:
+      type: KILL_MOB
+      entity: SKELETON
+      amount: 5000
+      display:
+        material: BONE
+        name: '&6SKELETON'
+        lore:
+          - '&7Вам нужно убить:'
+          - '&6SKELETON'
+    10:
+      type: PASS_ITEM
+      amount: 20000
+      item: GOLD_INGOT
+      display:
+        material: GOLD_INGOT
+        name: '&6Золото'
+        lore:
+          - '&7Вам нужно сдать:'
+          - '&6Золото'
+    11:
+      type: KILL_PLAYER
+      amount: 500
+      display:
+        material: NETHERITE_SWORD
+        name: '&6Игрок'
+        lore:
+          - '&7Вам нужно убить:'
+          - '&6Игрок'
+    12:
+      type: BREAK_BLOCK
+      amount: 200000
+      block: [NETHERRACK]
+      display:
+        material: NETHERRACK
+        name: '&6Незерак'
+        lore:
+          - '&7Вам нужно сломать:'
+          - '&6Незерак'
+    13:
+      type: KILL_MOB
+      entity: ENDERMAN
+      amount: 1500
+      display:
+        material: ENDER_PEARL
+        name: '&6ENDERMAN'
+        lore:
+          - '&7Вам нужно убить:'
+          - '&6ENDERMAN'
+    14:
+      type: PASS_ITEM
+      amount: 5000
+      item: EMERALD
+      display:
+        material: EMERALD
+        name: '&6Изумруды'
+        lore:
+          - '&7Вам нужно сдать:'
+          - '&6Изумруды'
+    15:
+      type: KILL_MOB
+      entity: WITHER_SKELETON
+      amount: 2000
+      display:
+        material: WITHER_SKELETON_SKULL
+        name: '&6WITHER_SKELETON'
+        lore:
+          - '&7Вам нужно убить:'
+          - '&6WITHER_SKELETON'
+
+handleKitCommand: 'kit %kit% %nick%'
+
+noClanPlaceholder: 'Без клана'
+
+messages:
+  configReload: '&bКланы &7» &aКонфиг перезагружен'
+  uncorrectUsage: '&bКланы &7» &cНеправильное использование команды'
+  uncorrectNumber: '&bКланы &7» &cНеправильное использование числа'
+  noPermission: '&bКланы &7» &cУ вас нет прав'
+  saveError: '&bКланы &7» &cОшибка сохранения данных'
+  buyCommandNotFound: '&bКланы &7» &cПокупка отменена: команда выдачи не найдена'
+  buyPointsChanged: '&bКланы &7» &cПокупка отменена: клановые коины уже изменились или база данных временно недоступна'
+  buyCommandFailed: '&bКланы &7» &cПокупка отменена: команда выдачи не выполнилась, коины возвращены'
+  databaseUnavailable: '&bКланы &7» &cДействие отменено: база данных временно недоступна'
+  notAccess: '&bКланы &7» &cУ вас нет прав'
+  withoutClan: '&bКланы &7» &cТы не состоишь в клане'
+  emptyClanChatMessage: '&bКланы &7» &cВаше сообщение пустое'
+  clanNotFound: '&bКланы &7» &cКлан не найден'
+  playerNotFound: '&bКланы &7» &cИгрок не найден'
+  notDoYourself: '&bКланы &7» &cТы не можешь сделать это с самим собой'
+  usage:
+    - '&bКланы &7» &fСписок доступных команд:'
+    - '&bКланы &7» &6/clan shop &7/ &6/clanshop &fКлановый магазин'
+    - '&bКланы &7» &6/clan pvp &fВкл/Выкл пвп между участниками клана'
+    - '&bКланы &7» &6/clan menu &fКлановое меню'
+    - '&bКланы &7» &6/clan quest &fКлановые квесты'
+    - '&bКланы &7» &6/clan accept &fПринять приглашение в клан'
+    - '&bКланы &7» &6/clan home &fТелепортироваться в клановый дом'
+    - '&bКланы &7» &6/clan promote <игрок> &fПовысить игрока до модератора'
+    - '&bКланы &7» &6/clan demote <игрок> &fПонизить модератора до игрока'
+    - '&bКланы &7» &6/clan kick <игрок> &fВыгнать игрока из клана'
+    - '&bКланы &7» &6/clan leave &fВыйти из клана'
+    - '&bКланы &7» &6/clan sethome &fУстановить клановый дом'
+    - '&bКланы &7» &6/clan create <название> &fСоздать клан'
+    - '&bКланы &7» &6/clan invite <игрок> &fПригласить игрока в клан'
+    - '&bКланы &7» &6/clan disband &fУдалить клан'
+    - '&bКланы &7» &6/clan glow &fПодсветка игроков'
+    - '&bКланы &7» &6/clan info [клан] &fПроверить информацию о своём или чужом клане'
+  createUsage:
+    - '&bКланы &7» &cНеправильное использование команды'
+    - '&bКланы &7» &fИспользование: &6/clan create <Название>'
+  createdSuccessfully: '&bКланы &7» &aКлан &6%clan% &aуспешно создан'
+  alreadyInClan: '&bКланы &7» &cТы уже в клане'
+  unvalidName: '&bКланы &7» &cНекорректное название клана'
+  unvalidLength: '&bКланы &7» &cНекорректное название клана'
+  blockedName: '&bКланы &7» &cТакое название клана недоступно'
+  alreadyCreated: '&bКланы &7» &cКлан с таким названием уже существует'
+  noMoney: '&bКланы &7» &cДля создания клана требуется &f%price% &cмонет'
+  inviteUsage:
+    - '&bКланы &7» &cНеправильное использование команды'
+    - '&bКланы &7» &fИспользование &6/clan invite <Никнейм>'
+  targetInvited: '&bКланы &7» &fПриглашение клан &a%clan% &fот игрока &a%player%&f. Что бы принять введите &a/clan accept'
+  successInvite: '&bКланы &7» &aПриглашение в клан отправлено'
+  withoutInvite: '&bКланы &7» &cТебя пока не приглашали в клан'
+  targetInClan: '&bКланы &7» &cИгрок уже в клане'
+  clanDeleted: '&bКланы &7» &cПредложение неактуально. Клан удалён'
+  playersLimit: '&bКланы &7» &cВ клане достигнуто максимальное количество участников'
+  newMember: '&bКланы &7» &fИгрок &6%player% &fприсоединился к клану'
+  leaveClan: '&bКланы &7» &fИгрок &6%player% &fпокинул клан'
+  playerLeft: '&bКланы &7» &fИгрок &6%player% &fпокинул клан'
+  leaderCantLeave: '&bКланы &7» &cЛидер не может покинуть клан'
+  kickUsage:
+    - '&bКланы &7» &cНеправильное использование команды'
+    - '&bКланы &7» &fИспользование: &6/clan kick <Никнейм>'
+  youKicked: '&bКланы &7» &fВас кикнули из клана'
+  playerKicked: '&bКланы &7» &fИгрок &6%target% &fкикнут из клана'
+  promoteUsage:
+    - '&bКланы &7» &cНеправильное использование команды'
+    - '&bКланы &7» &fИспользование: &6/clan <promote/demote> <Никнейм>'
+  demoteUsage:
+    - '&bКланы &7» &cНеправильное использование команды'
+    - '&bКланы &7» &fИспользование: &6/clan <promote/demote> <Никнейм>'
+  alreadyHasPromote: '&bКланы &7» &cУ игрока уже нужная роль'
+  notModerator: '&bКланы &7» &cУ игрока уже нужная роль'
+  promoted: '&bКланы &7» &aРоль игрока &6%player% &aв клане изменена'
+  demoted: '&bКланы &7» &aРоль игрока в клане изменена'
+  withoutHome: '&bКланы &7» &cКлановый дом не установлен'
+  homeDeleted: '&bКланы &7» &fСоклановец &6%player% &fудалил &6клановый дом'
+  homeSetted: '&bКланы &7» &fСоклановец &6%player% &fустановил &6клановый дом'
+  clan_pvp_disable: '&bКланы &7» &fВ вашем клане был &aвыключен &fPvP между соклановцами'
+  clan_pvp_enable: '&bКланы &7» &fВ вашем клане был &cвключен &fPvP между соклановцами'
+  notPoints:
+    - '&bКланы &7» &cНедостаточно коинов для покупки'
+    - '&bКланы &7» &fПолучить коины можно учавствуя в ивентах'
+  buyItem: '&bКланы &7» &fУспешная покупка!'
+  glowSet: '&bКланы &7» &fЦвет брони установлен'
+  glowRemoved: '&bКланы &7» &fЦвет брони удален'
+  lvlUp: '&bКланы &7» &aКлан достиг &6%lvl% &aуровня'
+  lvlDown: '&bКланы &7» &cКлан был понижен до &6%lvl% &cуровня'
+  clanDisbanded: '&bКланы &7» &aКлан распущен'
+  questComplete:
+    - '&bКланы &7» &aВаш клан получил &6%reward_exp% Опыта, %reward_points% Коинов'
+    - '&bКланы &7» &aЗа &6Прохождение квеста'
+  admUsage:
+    - '&bКланы &7» &fСписок доступных команд:'
+    - '&bКланы &7» &6/cloudclans set &fУстановить очки/коины'
+    - '&bКланы &7» &6/cloudclans add &fДобавить клану очков/коинов'
+    - '&bКланы &7» &6/cloudclans remove &fУдалить клан'
+    - '&bКланы &7» &6/cloudclans resetdb &fОчистить базу данных'
+    - '&bКланы &7» &6/cloudclans reload &fПерезагрузить конфиг'
+  adminSetUsage: '&bКланы &7» &f/cloudclans set <clan> <exp/points> <amount>'
+  adminAddUsage: '&bКланы &7» &f/cloudclans add <clan> <exp/points> <amount>'
+  adminRemoveUsage: '&bКланы &7» &f/cloudclans remove <clan>'
+  adminInvalidType: '&bКланы &7» &cТип должен быть exp или points'
+  adminSetPoints: '&bКланы &7» &fВы установили поинты клана &6%clan% &fна &6%amount%'
+  adminSetExp: '&bКланы &7» &fВы установили опыт клана &6%clan% &fна &6%amount%'
+  adminAddPoints:
+    - '&bКланы &7» &fВы добавили &6%amount%&f поинтов клану &6%clan%'
+    - '&bКланы &7» &fТеперь клан имеет &6%new_value%'
+  adminAddExp:
+    - '&bКланы &7» &fВы добавили &6%amount%&f опыта клану &6%clan%'
+    - '&bКланы &7» &fТеперь клан имеет &6%new_value%'
+  adminRemoveClan: '&bКланы &7» &fВы удалили клан &6%clan%'
+  adminResetDB: '&bКланы &7» &aБаза данных очищена Удалено кланов: &6%count%'

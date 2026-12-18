@@ -1,0 +1,44 @@
+location: world_spawn:38,500:62,000:0,500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&rДонат на сервере &6&l%cloudapi_server_1%'
+    height: 0.6
+  - content: '&7Цены на донат:'
+    height: 0.3
+  - content: '%cloudapi_hero% &f&l39р'
+    height: 0.3
+  - content: '%cloudapi_titan% &f&l89р'
+    height: 0.3
+  - content: '%cloudapi_avenger% &f&l129р'
+    height: 0.3
+  - content: '%cloudapi_overlord% &f&l289р'
+    height: 0.3
+  - content: '%cloudapi_magister% &f&l579р'
+    height: 0.3
+  - content: '%cloudapi_imperator% &f&l999р'
+    height: 0.3
+  - content: '%cloudapi_dragon% &f&l1799р'
+    height: 0.3
+  - content: '%cloudapi_dhelper% &f&l6666р'
+    height: 0.3
+  - content: '%cloudapi_god% &f&l4444р'
+    height: 0.3
+  - content: '%cloudapi_pegas% &f&l2126р'
+    height: 0.3
+  - content: '%cloudapi_diablo% &f&l3999р'
+    height: 0.6
+  - content: '&7[&63 кейса с донатом&7] - &f&l89р'
+    height: 0.3
+  - content: '&7[&610 кейсов с донатом&7] - &f&l199р'
+    height: 0.3
+  - content: '&7[&625 кейсов с донатом&7] - &f&l299р'
+    height: 0.6
+  - content: '&7Покупка на сайте &6&l%cloudapi_server_2%'
+    height: 0.3
+  actions: {}

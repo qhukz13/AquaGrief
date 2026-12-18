@@ -1,0 +1,26 @@
+location: world:0,500:68,75:-4,500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&b&lAQUAGRIEF'
+    height: 0.6
+  - content: '&fУважаемый, &c&l%player_name%&f, приветствуем вас на нашем'
+    height: 0.3
+  - content: '&fуютном проекте! Мы очень рады, что вы'
+    height: 0.3
+  - content: '&fвыбрали нас, среди всех других серверов.'
+    height: 0.3
+  - content: '&fНадеемся, что вы у нас задержитесь.'
+    height: 0.6
+  - content: '&bДля начала игры&f, откройте меню компаса,'
+    height: 0.3
+  - content: '&fвыберите один из режимов или нажмите на NPC'
+    height: 0.6
+  - content: '&fПриятной игры на &b&lAquaGrief&f!'
+    height: 0.3
+  actions: {}

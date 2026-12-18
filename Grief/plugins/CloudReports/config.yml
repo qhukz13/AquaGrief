@@ -1,0 +1,77 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  reportDatabase: "data"
+
+settings:
+  max-reason-length: 200
+
+menus:
+  reports:
+    size: 54
+    name: 'Репорты'
+    report-item:
+      material: BOOK
+      name: '&eЖалоба на &6{target}'
+      lore:
+        - ''
+        - '&fПоследняя жалоба:'
+        - '&e{time}'
+        - ''
+        - '&fВсего жалоб: &c{count}'
+        - ''
+        - '&fСписок пожаловшихся:'
+        - '{reports}'
+        - ''
+        - '&aНажмите для управления жалобой'
+    report-line: '&e   {reporter}&6: &f[{reason}]'
+    decoration:
+      material: ORANGE_STAINED_GLASS_PANE
+      name: '&r'
+    previous:
+      material: ARROW
+      name: '&6Предыдущая страница'
+    next:
+      material: ARROW
+      name: '&6Следующая страница'
+  manage:
+    size: 27
+    name: 'Управление жалобой'
+    teleport:
+      material: WHITE_WOOL
+      name: '&aТелепортироваться'
+      lore:
+        - ''
+        - '&eНажмите, чтобы телепортироваться'
+        - '&eк нарушителю'
+      command: 'tp {target}'
+    summon:
+      material: LIME_WOOL
+      name: '&aТелепортировать к себе'
+      lore:
+        - ''
+        - '&eНажмите, чтобы телепортировать'
+        - '&eнарушителя к себе'
+      command: 's {target}'
+    remove:
+      material: RED_WOOL
+      name: '&cУдалить репорт'
+      lore:
+        - ''
+        - '&eНажмите, чтобы удалить'
+        - '&eрепорт на этого игрока'
+
+messages:
+  usage: '&bРепорты &7» &f/cloudreports reload'
+  reload-config: '&bРепорты &7» &aКонфиг перезагружен'
+  no-permission: '&bРепорты &7» &cУ вас нет прав'
+  only-player: '&bРепорты &7» &cКоманда доступна только игроку'
+  usage-report: '&bРепорты &7» &fИспользование: &6/report <Нарушитель> <Причина>'
+  report-sent: '&bРепорты &7» &fЖалоба на игрока &6{target} &fуспешно подана'
+  report-notify: '&bРепорты &7» &fИгрок &6{reporter} &fнаписал жалобу на &6{target} &fс причиной: &6{reason}'
+  report-removed: '&bРепорты &7» &fРепорт на &6{target} &fбыл удален'
+  player-not-found: '&bРепорты &7» &cИгрок не найден'
+  cannot-report-self: '&bРепорты &7» &cВы не можете пожаловаться на самого себя'

@@ -1,0 +1,295 @@
+settings:
+  generate-on-startup: true
+  regenerate-on-every-startup: false
+  reset-progress-on-generate: true
+  rows: 5
+  max-amount-per-task: 3000
+  ignore-custom-items: true
+generator:
+  amount-multiplier: 6.5
+  min-score: 4.0
+  max-score: 48.0
+  custom-pool: {}
+quests:
+  '1':
+    slot: 0
+    type: TASK
+    action: KILL
+    material: SLIME_BALL
+    amount: 72
+    name: Убить Лягушек
+    entity: FROG
+  '2':
+    slot: 1
+    type: TASK
+    action: BREAK
+    material: NETHER_QUARTZ_ORE
+    amount: 128
+    name: Кварцевая Руда
+  '3':
+    slot: 2
+    type: TASK
+    action: KILL
+    material: MUTTON
+    amount: 32
+    name: Убить Коз
+    entity: GOAT
+  '4':
+    slot: 3
+    type: TASK
+    action: BRING
+    material: NETHER_WART
+    amount: 352
+    name: Незер Нарост
+  '5':
+    slot: 4
+    type: TASK
+    action: BRING
+    material: LAPIS_LAZULI
+    amount: 144
+    name: Лазурит
+  '6':
+    slot: 5
+    type: TASK
+    action: CRAFT
+    material: BREAD
+    amount: 192
+    name: Хлеб
+  '7':
+    slot: 6
+    type: TASK
+    action: CRAFT
+    material: CRAFTER
+    amount: 12
+    name: Автоверстаки
+  '8':
+    slot: 7
+    type: TASK
+    action: BREAK
+    material: LAPIS_ORE
+    amount: 96
+    name: Лазуритовая Руда
+  '10':
+    slot: 9
+    type: TASK
+    action: CRAFT
+    material: CAKE
+    amount: 176
+    name: Торты
+  '11':
+    slot: 10
+    type: TASK
+    action: BRING
+    material: POTATO
+    amount: 832
+    name: Картошка
+  '12':
+    slot: 11
+    type: TASK
+    action: BREAK
+    material: DEEPSLATE
+    amount: 1344
+    name: Глубинный Сланец
+  '13':
+    slot: 12
+    type: TASK
+    action: BREAK
+    material: COAL_ORE
+    amount: 448
+    name: Угольная Руда
+  '14':
+    slot: 13
+    type: TASK
+    action: CRAFT
+    material: COPPER_BULB
+    amount: 192
+    name: Медные Лампы
+  '15':
+    slot: 14
+    type: TASK
+    action: BRING
+    material: REDSTONE
+    amount: 576
+    name: Редстоун
+  '16':
+    slot: 15
+    type: TASK
+    action: BRING
+    material: GLOW_BERRIES
+    amount: 464
+    name: Светящиеся Ягоды
+  '17':
+    slot: 16
+    type: TASK
+    action: CRAFT
+    material: SPYGLASS
+    amount: 176
+    name: Подзорные Трубы
+  '19':
+    slot: 18
+    type: TASK
+    action: BREAK
+    material: STONE
+    amount: 1856
+    name: Камень
+  '20':
+    slot: 19
+    type: TASK
+    action: BREAK
+    material: LAPIS_ORE
+    amount: 448
+    name: Лазуритовая Руда
+  '21':
+    slot: 20
+    type: TASK
+    action: CRAFT
+    material: SPYGLASS
+    amount: 272
+    name: Подзорные Трубы
+  '22':
+    slot: 21
+    type: TASK
+    action: BRING
+    material: GLOW_BERRIES
+    amount: 768
+    name: Светящиеся Ягоды
+  '23':
+    slot: 22
+    type: TASK
+    action: CRAFT
+    material: LIGHTNING_ROD
+    amount: 336
+    name: Громоотводы
+  '24':
+    slot: 23
+    type: TASK
+    action: BRING
+    material: RAW_IRON
+    amount: 576
+    name: Сырое Железо
+  '25':
+    slot: 24
+    type: TASK
+    action: BRING
+    material: POTATO
+    amount: 1408
+    name: Картошка
+  '26':
+    slot: 25
+    type: TASK
+    action: BRING
+    material: AMETHYST_SHARD
+    amount: 368
+    name: Аметистовые Осколки
+  '28':
+    slot: 27
+    type: TASK
+    action: BREAK
+    material: REDSTONE_ORE
+    amount: 704
+    name: Редстоуновая Руда
+  '29':
+    slot: 28
+    type: TASK
+    action: BRING
+    material: NETHER_WART
+    amount: 1280
+    name: Незер Нарост
+  '30':
+    slot: 29
+    type: TASK
+    action: BRING
+    material: REDSTONE
+    amount: 1088
+    name: Редстоун
+  '31':
+    slot: 30
+    type: TASK
+    action: BRING
+    material: COBBLESTONE
+    amount: 2688
+    name: Булыжник
+  '32':
+    slot: 31
+    type: TASK
+    action: BREAK
+    material: NETHERRACK
+    amount: 3000
+    name: Незерак
+  '33':
+    slot: 32
+    type: TASK
+    action: BREAK
+    material: DIRT
+    amount: 2560
+    name: Земля
+  '34':
+    slot: 33
+    type: TASK
+    action: BRING
+    material: BEETROOT
+    amount: 1728
+    name: Свёкла
+  '35':
+    slot: 34
+    type: TASK
+    action: BRING
+    material: OAK_PLANKS
+    amount: 2176
+    name: Дубовые Доски
+  '37':
+    slot: 36
+    type: TASK
+    action: BRING
+    material: COBBLESTONE
+    amount: 3000
+    name: Булыжник
+  '38':
+    slot: 37
+    type: TASK
+    action: BREAK
+    material: CALCITE
+    amount: 1280
+    name: Кальцит
+  '39':
+    slot: 38
+    type: TASK
+    action: BRING
+    material: WHEAT
+    amount: 2432
+    name: Пшеница
+  '40':
+    slot: 39
+    type: TASK
+    action: BRING
+    material: GOLD_INGOT
+    amount: 768
+    name: Золотые Слитки
+  '41':
+    slot: 40
+    type: TASK
+    action: BREAK
+    material: LAPIS_ORE
+    amount: 832
+    name: Лазуритовая Руда
+  '42':
+    slot: 41
+    type: TASK
+    action: BREAK
+    material: COAL_ORE
+    amount: 1280
+    name: Угольная Руда
+  '43':
+    slot: 42
+    type: TASK
+    action: BREAK
+    material: OAK_LOG
+    amount: 2560
+    name: Дубовые Брёвна
+  '44':
+    slot: 43
+    type: TASK
+    action: BRING
+    material: GLOW_BERRIES
+    amount: 1408
+    name: Светящиеся Ягоды

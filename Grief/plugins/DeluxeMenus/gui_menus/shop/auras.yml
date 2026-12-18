@@ -1,0 +1,219 @@
+menu_title: '%cloudapi_menu_shop_auras%'
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+  
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7у администрации сервера'
+  
+  hunter:
+    material: SUNFLOWER
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 21
+    display_name: '&e&lАура Охотника'
+    lore:
+      - '&7Увеличивает количество'
+      - '&7ресурсов с убитого моба'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 479 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 479
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 479'
+      - '[console] cashback give %player_name% points 479'
+      - '[console] cloudauras give hunter_aura %player_name%'
+      - '[refresh]'
+
+  armor:
+    material: CLAY_BALL
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 22
+    display_name: '&bАура Твёрдости Брони'
+    lore:
+      - '&7Уменьшает входящий урон от игрока'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 819 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 819
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 819'
+      - '[console] cashback give %player_name% points 819'
+      - '[console] cloudauras give armor_aura %player_name%'
+      - '[refresh]'
+
+  teleport:
+    material: POPPED_CHORUS_FRUIT
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 23
+    display_name: '&5&lАура Телепортации'
+    lore:
+      - '&7Увеличивает радиус'
+      - '&7телепортации хоруса'
+      - '&7до &616 блоков'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 399 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 399
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 399'
+      - '[console] cashback give %player_name% points 399'
+      - '[console] cloudauras give teleport_aura %player_name%'
+      - '[refresh]'
+  
+  rich:
+    material: GOLD_NUGGET
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 30
+    display_name: '&bАура Богача'
+    lore:
+      - '&7Увеличивает множитель добычи денег'
+      - '&7с мобов на &61.0'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 1099 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1099
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 1099'
+      - '[console] cashback give %player_name% points 1099'
+      - '[console] cloudauras give rich_aura %player_name%'
+      - '[refresh]'
+  
+  fall:
+    material: WHITE_DYE
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 31
+    display_name: '&bАура Защиты От Падения'
+    lore:
+      - '&7Уменьшает урона от падения на &680%'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 199 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] cloudauras give fall_protection_aura %player_name%'
+      - '[refresh]'
+  
+  crystal:
+    material: GHAST_TEAR
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 32
+    display_name: '&bАура Защиты От Кристаллов'
+    lore:
+      - '&7Уменьшает урона от кристаллов на &620%'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 219 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 219'
+      - '[console] cashback give %player_name% points 219'
+      - '[console] ib give %player_name% saved:crystal_protection_aura 1'
+      - '[console] cloudauras give crystal_protection_aura %player_name%'
+      - '[refresh]'

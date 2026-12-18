@@ -1,0 +1,69 @@
+settings:
+  check-timeout-seconds: 300
+  title-repeat-seconds: 5
+
+discord:
+  title: '&cПРОВЕРКА НА ЧИТЫ'
+  subtitle: '&fВсе инструкции в чате'
+  notify:
+    - ''
+    - '&4&lВНИМАНИЕ: &7Вы были вызваны на проверку через &4Discord'
+    - ''
+    - '&cПишите свой Discord ник в чат, &7у вас есть 5 минут'
+    - '&7Если у вас мут используйте &6/mod сообщение'
+    - ''
+    - '&7Признание в использовании читов - &c46 дней бана'
+    - '&7За выход с сервера во время проверки - &c50 дней бана'
+    - ''
+    - '&7Важно: проверяющему запрещено вводить различные команды для ПК'
+    - ' &7(powershell, cmd), а так же совершать действия, которые не касаются'
+    - ' &7проверки (отвязка аккаунта и топу подобное).'
+    - ''
+  usage-check: '&bCheck &7» &f/check start <игрок> discord'
+  usage-c: '&bCheck &7» &f/c <игрок>'
+  player-called: '&bCheck &7» &6Игрок вызван на проверку Discord'
+  notify-called: '&bCheck &7» &fИгрок &6{moderator} &fвызвал на проверку &6{player} &fчерез &6Discord'
+
+anydesk:
+  title: '&cПРОВЕРКА ЧЕРЕЗ ANYDESK'
+  subtitle: '&fВсе инструкции в чате'
+  notify:
+    - ''
+    - '&4&lВНИМАНИЕ: &7Вы были вызваны на проверку через &4AnyDesk'
+    - ''
+    - '&cПишите свой код доступа AnyDesk в чат, &7у вас есть 5 минут'
+    - '&7Если у вас мут используйте &6/mod сообщение'
+    - ''
+    - '&7Признание в использовании читов - &c46 дней бана'
+    - '&7За выход с сервера во время проверки - &c50 дней бана'
+    - ''
+    - '&7Важно: проверяющему запрещено вводить различные команды для ПК'
+    - ' &7(powershell, cmd), а так же совершать действия, которые не касаются'
+    - ' &7проверки (отвязка аккаунта и топу подобное).'
+    - ''
+  usage-check: '&bCheck &7» &f/check start <игрок> anydesk'
+  usage-an: '&bCheck &7» &f/an <игрок>'
+  player-called: '&bCheck &7» &6Игрок вызван на проверку AnyDesk'
+  notify-called: '&bCheck &7» &fИгрок &6{moderator} &fвызвал на проверку &6{player} &fчерез &6AnyDesk'
+
+checkoff:
+  usage: '&bCheck &7» &f/checkoff <игрок>'
+  fail: '&bCheck &7» &cВы не можете отпустить этого игрока с проверки'
+  player-removed: '&bCheck &7» &6Игрок {player} снят с проверки'
+  notify-removed: '&bCheck &7» &fИгрок &6{moderator} &fотпустил с проверки &6{player}'
+
+mod:
+  sent: '&7Сообщение отправлено модератору'
+  format: '&bCheck &7» &6{player}&7: &c{message}'
+
+messages:
+  no-perm: '&bCheck &7» &cУ вас нет прав'
+  admin-usage: '&bCheck &7» &f/cloudcheck reload'
+  reloaded: '&bCheck &7» &aКонфиг перезагружен'
+  time-is-up: '&bCheck &7» &6У игрока {player} вышло время'
+  fail-myself: '&bCheck &7» &cВы не можете вызвать себя на проверку'
+  player-not-found: '&bCheck &7» &cИгрок не найден'
+  player-has-bypass: '&bCheck &7» &cЭтого игрока нельзя вызвать на проверку'
+  player-already-in-check: '&bCheck &7» &cИгрок уже на проверке'
+  player-not-in-check: '&bCheck &7» &cИгрок не на проверке'
+  player-left-check: '&bCheck &7» &6Игрок {player} вышел с проверки'

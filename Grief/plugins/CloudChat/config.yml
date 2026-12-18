@@ -1,0 +1,96 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+
+settings:
+  max-message-length: 256
+  packet-throttle-ms: 250
+
+messages:
+  no-perm: '&bЧат &7» &cУ вас нет прав'
+  admin-usage:
+    - '&bЧат &7» &f/cloudchat reload'
+    - '&bЧат &7» &f/cloudchat clear'
+    - '&bЧат &7» &f/cloudchat addword <swear|blocked> [слово]'
+    - '&bЧат &7» &f/cloudchat delword <swear|blocked> [слово]'
+  reloaded: '&bЧат &7» &aКонфиг перезагружен'
+  chat-cleared: '&6Администратор &7%player_name% &6очистил чат'
+  addword-swear: '&bЧат &7» &aМатное слово &6%word% &aдобавлено в &6words.yml'
+  addword-blocked: '&bЧат &7» &aЗапрещённое слово &6%word% &aдобавлено в &6words.yml'
+  addword-already-added: '&bЧат &7» &cСлово уже имеется в &6words.yml'
+  delword-swear: '&bЧат &7» &aМатное слово &6%word% &aудалено из &6words.yml'
+  delword-blocked: '&bЧат &7» &aЗапрещённое слово &6%word% &aудалено из &6words.yml'
+  delword-missing: '&bЧат &7» &cСлово нельзя удалить, так как оно отсутствует в &6words.yml'
+  broadcast-usage: '&bОбъявление &7» &f/%command% сообщение&6...'
+  salert-usage: '&bОбъявление &7» &f/%command% сообщение&6...'
+  staff-usage: '&bЧат &7» &f/%command% сообщение&6...'
+  youtube-usage: '&bЧат &7» &f/%command% сообщение&6...'
+  delay-notify: '&bЧат &8» &fПодождите %delay% перед отправкой сообщения.'
+  newbie-notify: '&bЧат &8» &fВам необходимо отыграть еще %newbie%, чтобы пользоваться данным чатом.'
+  words-swear: '&cНе матерись и не оскорбляй других!'
+  words-blocked: '&cВаше сообщение кажется подозрительным!'
+  blocked-notify:
+    - '&8(&6SC&8) &6grief-1 &7CONSOLE &8» &cНайдено спам слово! &8(&7%player%&8/ &7%blocked_msg%&8)'
+    - '&8(&6SC&8) &6grief-1 &7CONSOLE &8» &c%player%&7: &8%blocked_msg%'
+
+chats:
+  local:
+    format: '&3▣ &r%cloudclans_clan_chat%&r%rel_cloudprefix_prefix% &7%player_displayname%%cloudplus_symbol% &8» &7%suffix%%message%'
+    staff-format: '&3▣ &r%cloudclans_clan_chat%&r%rel_cloudprefix_prefix% &7%player_displayname%&8/&7%player_name%%cloudplus_symbol% &8» &7%suffix%%message%'
+    spy-format: '&bПодслушка &7» &3▣ &r%cloudclans_clan_chat%&r%rel_cloudprefix_prefix% &7%player_name%%cloudplus_symbol% &8» &7%suffix%%message%'
+    range: 120
+    no-recipients: '&8Вас никто не услышал...'
+  global:
+    format: '&6▣ &r%cloudclans_clan_chat%&r%rel_cloudprefix_prefix% &7%player_displayname%%cloudplus_symbol% &8» &f%suffix%%message%'
+    staff-format: '&6▣ &r%cloudclans_clan_chat%&r%rel_cloudprefix_prefix% &7%player_displayname%&8/&7%player_name%%cloudplus_symbol% &8» &f%suffix%%message%'
+  staff:
+    format: '&8(&6SC&8) &6grief-1 &r%rel_cloudapi_prefix% &7%player_name% &8» &a{$message}'
+  yt:
+    format: '&8(&cYT&8) &6grief-1 &r%rel_cloudapi_prefix% &7%player_name% &8» &a{$message}'
+  delay:
+    local: 2s
+    global: 2s
+    staff: 2s
+    yt: 2s
+  newbie:
+    local: 30m
+    global: 180m
+    commands:
+      delay: 180m
+      list:
+        - broadcast
+        - bc
+        - salert
+        - staffchat
+        - sc
+        - youtube
+        - yt
+        - m
+        - msg
+        - t
+        - tell
+        - r
+        - reply
+        - w
+        - whisper
+
+broadcast:
+  format: '&8[&6&lОБЪЯВЛЕНИЕ&8] &7Говорит %player_name%: %message%'
+
+salert:
+  format: '&8[&c&lОбъявление&8] &r%rel_cloudapi_prefix% &7%player_name% &8» &r%message%'
+
+donate-suffix:
+  helper: '&#f2e326&l'
+  mlmoder: '&#00a8a8&l'
+  moder: '&#4872e0&l'
+  moderplus: '&#a0098c&l'
+  stmoder: '&#4872e0&l'
+  glmoder: '&#7428EB&l'
+  mladmin: '&#9ae5f3&l'
+  curator: '&#fb582b&l'
+  admin: '&#fb582b&l'

@@ -1,0 +1,72 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+
+settings:
+  cooldown-seconds: 86400
+  admin-bypass: false
+
+craft-types:
+  alch:
+    permission: "cloudcrafts.alch"
+    display-name: "&balch"
+  fish:
+    permission: "cloudcrafts.fish"
+    display-name: "&bfish"
+  farm:
+    permission: "cloudcrafts.farm"
+    display-name: "&bfarm"
+  mine:
+    permission: "cloudcrafts.mine"
+    display-name: "&7mine"
+  wood:
+    permission: "cloudcrafts.wood"
+    display-name: "&6wood"
+
+menu:
+  list:
+    size: 54
+    title: "Кастомные крафты: {type}"
+  preview:
+    size: 54
+    title: "Крафт: {name}"
+  editor:
+    recipe-title: "Создание крафта: ингредиенты"
+    result-title: "Создание крафта: результат"
+
+messages:
+  prefix: "&bКрафты &7» "
+  no-permission: "&cУ вас нет прав"
+  player-only: "&cКоманда доступна только игроку"
+  unknown-type: "&cНеизвестный тип крафта. Доступно: &6{types}"
+  quest-line-required: "&cВы не прошли квестовую линию &6{display}"
+  workbench-only: "&cЭтот крафт можно делать только в обычном верстаке"
+  unsafe-craft-click: "&cЭтот кастомный крафт можно забирать только обычным кликом, без shift, цифр и оффхенда"
+  craft-in-workbench: "&cЭтот предмет крафтится через обычный верстак. Соберите рецепт там и заберите результат"
+  create-usage: "&f/cloudcrafts create <alch|fish|farm|mine|wood> <название>"
+  open-usage: "&f/cloudcrafts open <alch|fish|farm|mine|wood>"
+  delete-usage: "&f/cloudcrafts delete <название|id>"
+  admin-usage:
+    - "&f/cloudcrafts open <type>"
+    - "&f/cloudcrafts create <type> <название>"
+    - "&f/cloudcrafts delete <название|id>"
+    - "&f/cloudcrafts list [type]"
+    - "&f/cloudcrafts reload"
+  craft-exists: "&cКрафт с таким названием уже существует"
+  craft-not-found: "&cКрафт не найден"
+  craft-created: "&aКрафт &f{name} &aсоздан"
+  craft-deleted: "&aКрафт &f{name} &aудалён"
+  config-reloaded: "&aКонфиг и крафты перезагружены"
+  empty-crafts: "&cДля этого типа пока нет крафтов"
+  cooldown: "&fЭтот предмет можно скрафтить через &6{time}"
+  not-enough-items: "&cНедостаточно ингредиентов для крафта"
+  inventory-full: "&cВ инвентаре нет свободного места для результата"
+  crafted: "&aВы успешно скрафтили &f{name}&a"
+  recipe-empty: "&cНельзя создать крафт без ингредиентов"
+  result-empty: "&cНужно положить предмет результата"
+  list-empty: "&cКрафтов нет"
+  list-header: "&fКрафты:"

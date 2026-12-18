@@ -1,0 +1,19 @@
+# Хранилище балансов. Для смены типа или реквизитов базы требуется перезапуск сервера.
+# Один файл SQLite или одну базу MySQL должен изменять только один экземпляр TokenManager.
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+  ssl-mode: "PREFERRED"
+
+# Дополнительные настройки данных.
+data:
+  # Регистрировать TokenManager как экономику Vault.
+  register-economy: false
+  # Период обновления топа балансов, в минутах.
+  balance-top-update-interval: 5
+  # Страховочное сохранение изменённых балансов, в секундах.
+  autosave-interval-seconds: 30

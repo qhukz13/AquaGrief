@@ -1,0 +1,381 @@
+menu_title: '%cloudapi_menu_shop_grief%'
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7у администрации сервера'
+  gypsy_shield:
+    material: shield
+    slot: 12
+    display_name: '&6Цыганский щит'
+    lore:
+      - '&7Шипы X'
+      - '&9Неразрушаемый'
+      - ''
+      - '&7========================================'
+      - ''
+      - '&fЦена: &6149 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - 'DAMAGE_ALL;1'
+    item_flags:
+      - 'HIDE_ENCHANTS'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 149'
+      - '[console] cashback give %player_name% points 149'
+      - '[console] si give цыганский_щит 1 %player_name%'
+      - '[refresh]'
+  elytra_angel:
+    material: elytra
+    slot: 13
+    display_name: '&3&lКрылья Ангела'
+    lore:
+      - '&7Починка'
+      - '&7Шипы'
+      - '&7Прочность V'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6409 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - 'DAMAGE_ALL;1'
+    item_flags:
+      - 'HIDE_ENCHANTS'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 409
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 409'
+      - '[console] cashback give %player_name% points 409'
+      - '[console] si give крылья_ангела 1 %player_name%'
+      - '[refresh]'
+  anti_fly:
+    material: firework_star
+    slot: 14
+    display_name: '&5Анти Полет'
+    lore:
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&9Запрещает полеты в радиусе 16 блоков'
+      - ''
+      - '&7===================================='
+      - ''
+      - '&fЦена: &6400 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - 'DAMAGE_ALL;1'
+    item_flags:
+      - 'HIDE_ENCHANTS'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 400
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 400'
+      - '[console] cashback give %player_name% points 400'
+      - '[console] si give анти_полёт 1 %player_name%'
+      - '[refresh]'
+  super_shears:
+    material: shears
+    slot: 21
+    display_name: '&6&lСупер Ножницы &7- &63 &7использований'
+    lore:
+      - '&7Эффективность 25'
+      - '&7Этими ножницами можно &6ломать &7спавнера'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6199 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - 'DAMAGE_ALL;1'
+    item_flags:
+      - 'HIDE_ENCHANTS'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] si give супер_ножницы 1 %player_name%'
+      - '[refresh]'
+  exp_scroll:
+    material: flower_banner_pattern
+    slot: 22
+    display_name: '&eСвиток опыта'
+    lore:
+      - ''
+      - '&7  &7||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||  '
+      - '&7  &70 &fꐇ  '
+      - ''
+      - ''
+      - '&9Когда во второй руке:'
+      - '&7  &eСобирает в себя весь опыт'
+      - ''
+      - '&9Когда в основной руке'
+      - '&9При нажатии ПКМ:'
+      - '&7  &eДает вам 5 опыта'
+      - ''
+      - ''
+      - '&7====================================='
+      - ''
+      - '&fЦена: &6199 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] si give свиток_опыта 1 %player_name%'
+      - '[refresh]'
+  trap:
+    material: heart_of_the_sea
+    slot: 23
+    display_name: '&b&lЛовушка'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7При нажатии ПКМ:'
+      - '&9Ставит ловушку вокруг игрока'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &649 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 49'
+      - '[console] cashback give %player_name% points 49'
+      - '[console] si give ловушка 1 %player_name%'
+      - '[refresh]'
+  witch_totem:
+    material: totem_of_undying
+    slot: 30
+    display_name: '&5Тотем Ведьмы'
+    lore:
+      - ''
+      - '&7Сохраняет эффекты'
+      - ''
+      - '&7============================='
+      - ''
+      - '&fЦена: &699 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - 'DAMAGE_ALL;1'
+    item_flags:
+      - 'HIDE_ENCHANTS'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 99'
+      - '[console] cashback give %player_name% points 99'
+      - '[console] si give тотем_ведьмы 1 %player_name%'
+      - '[refresh]'
+  dark_pulse:
+    material: firework_star
+    slot: 31
+    display_name: '&5&lТёмный Пульс'
+    lore:
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&9В радиусе 16 блоков'
+      - '&9будут ослеплены все сущности.'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &6199 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] si give тёмный_пульс 1 %player_name%'
+      - '[refresh]'
+  drakonid_totem:
+    material: totem_of_undying
+    slot: 32
+    display_name: '&6Тотем Драконида'
+    lore:
+      - ''
+      - '&7Срабатывает, когда'
+      - '&7лежит в инвентаре'
+      - ''
+      - '&7============================='
+      - ''
+      - '&fЦена: &6129 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - 'DAMAGE_ALL;1'
+    item_flags:
+      - 'HIDE_ENCHANTS'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 129'
+      - '[console] cashback give %player_name% points 129'
+      - '[console] si give тотем_драконида 1 %player_name%'
+      - '[refresh]'
+  golden_apple:
+    material: golden_apple
+    slot: 39
+    amount: 32
+    display_name: '&bЗолотое яблоко'
+    lore:
+      - ''
+      - '&fЦена: &6129 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 129'
+      - '[console] cashback give %player_name% points 129'
+      - '[console] give %player_name% golden_apple 32'
+      - '[refresh]'
+  enchanted_golden_apple:
+    material: enchanted_golden_apple
+    slot: 40
+    display_name: '&6Зачарованное золотое яблоко'
+    lore:
+      - ''
+      - '&fЦена: &6129 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 129'
+      - '[console] cashback give %player_name% points 129'
+      - '[console] give %player_name% enchanted_golden_apple 1'
+      - '[refresh]'
+  end_shard:
+    material: bubble_coral
+    model_data: 103
+    slot: 41
+    display_name: '&5Осколок Энда'
+    lore:
+      - ''
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена: &67 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 7
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 7'
+      - '[console] cashback give %player_name% points 7'
+      - '[console] si give осколок_энда 1 %player_name%'
+      - '[refresh]'

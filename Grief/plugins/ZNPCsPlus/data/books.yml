@@ -1,0 +1,28 @@
+id: books
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: 1f7db0b1-848c-4490-a2e3-760a5c32ab2f
+world: world_spawn
+location:
+  x: 91.5
+  y: 57.0
+  z: -36.5
+  yaw: 89.15967
+  pitch: -4.3501
+type: player
+properties:
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  force_body_rotation: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTc3Mzg1NjA1ODE1MywKICAicHJvZmlsZUlkIiA6ICJmODJmNTQ1MDIzZDA0MTFkYmVlYzU4YWI4Y2JlMTNjNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZXNwb25kZW50cyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85ZTkxMWNkNGE3ODE1ZWUxN2RmNDg0YzEyODg4OGQ4M2E2MmFhZWQ2MjRiMWFkMTliZTRiNWRmNjE1ZTAxZDBhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=;DtrvbGC6nucEUFrM11fg6GHL95dbNDKFvPtQZg4g8x210cnAnFyPwEurSDuQbbA1IGoyCS14JX0286HmKhNTgh/Ra9VPNw+zPgOlGqBpUiE1R8Rc/OLQKKLShh5dGIyJb2RmR0o/oFLOlWiZnn5Ka97vYp54E1NLBQdkCcoQuK1ueqeo5taIOdnE1ot3qyqi84QaS96mhE/UC1ynVrGdTv2ndhLakbcD/oisMqnOSLv7ggJhgirQbUurXREbDm8a1edJf2R+jNeDzXerQV1QKk+mRnYYlMn6XEshJBI2ZNq1MfR1xuvrH+VXoIk5mgkgm7OJqqoCHEMJxVXcqDRxcqAEhT22G8HGqSEBnFaWD7r03Ut5hoYxv3Rep+3qgbRQ21Azw/GqSf0NSMIKtICX0JGF7rCAGLZZwzBaH2kRo1Q/ZXD+f9mxoVLs6NEj7XYboooAfzYLODBM6SnUpnqjTWlOk1AxK7WNr/L2TTjKJgFxnlHMl9nqc8QBElEVOMWE0N5BA8C71Ivq0pwdF8FAXSrXtJJ2vQQARNdmDGjfKCM3MD7vlhylqVT5nvBqXeh0qRshbsfjlqqOnOHDE1U7Utkg3pWq9Hd1CGi/i5CwCykG8LaladjMzvOHMoBGL17eXwiUS4RkYiGmlxzhuC2EAHzeqQcoznOO2cHX1FduUKA=;
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+hologram:
+  lines:
+  - '&5&lТемный маг'
+actions:
+- lol.pyr.znpcsplus.interaction.consolecommand.ConsoleCommandAction;ZG0gb3BlbiBzaG9wX2Jvb2tzICVwbGF5ZXJfbmFtZSU=;1000;RIGHT_CLICK;0

@@ -1,0 +1,21 @@
+settings:
+  item:
+    material: "BUBBLE_CORAL"
+    custom-model-data: 100
+    name: '&5Осколок Энда'
+    glow: true
+  max-per-command: 2304
+
+messages:
+  no-perm: '&5Осколки &7» &cУ вас нет прав'
+  admin-usage: '&5Осколки &7» &f/cloudendershards <give|take|look|reload>'
+  give-usage: '&5Осколки &7» &f/cloudendershards give <ник> <количество>'
+  take-usage: '&5Осколки &7» &f/cloudendershards take <ник> <количество>'
+  look-usage: '&5Осколки &7» &f/cloudendershards look <ник>'
+  player-not-found: '&5Осколки &7» &cИгрок не найден'
+  invalid-amount: '&5Осколки &7» &cНекорректное количество'
+  give: '&5Осколки &7» &7Выдано &e%amount% &7осколков игроку &e%player%'
+  take: '&5Осколки &7» &7Забрано &e%amount% &7осколков у игрока &e%player%'
+  take-not-enough: '&5Осколки &7» &cУ игрока недостаточно осколков &7(&e%balance%&7)'
+  look: '&5Осколки &7» &7Игрок &e%player% &7имеет &e%balance% &7осколков'
+  reloaded: '&5Осколки &7» &aКонфиг перезагружен'

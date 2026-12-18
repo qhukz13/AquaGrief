@@ -1,0 +1,86 @@
+schedule:
+  timezone: "Europe/Moscow"
+  tuesday:
+    - '17:30'
+  thursday:
+    - '17:30'
+
+world-name: "world"
+
+generation:
+  area-radius: 2500
+  spawn-bounds:
+    min-x: -4000
+    max-x: 4000
+    min-z: -4000
+    max-z: 4000
+  schematic-path: "plugins/CloudDworf/dworf.schem"
+  schematic-offset-y: -45
+  spawn-y: 67
+  biome-spawn-y:
+    windswept: 90
+    peaks: 95
+    mountain: 90
+    grove: 85
+    meadow: 85
+    highlands: 90
+    slope: 90
+    badlands: 85
+  central-block: NETHERITE_BLOCK
+  remove-schematic-after-event: false
+  spawn-scatter-radius: 10
+region-settings:
+  radius: 250
+  allow-flags:
+    - "damage-animals"
+  deny-flags:
+    - "fire-spread"
+
+waves:
+  wave-1:
+    spawn-commands:
+      - "mm mobs spawn dwarf_1 6 %world%,%x%,%y%,%z%"
+      - "mm mobs spawn dwarf_2 3 %world%,%x%,%y%,%z%"
+  wave-2:
+    spawn-commands:
+      - "mm mobs spawn dwarf_1 8 %world%,%x%,%y%,%z%"
+      - "mm mobs spawn dwarf_2 5 %world%,%x%,%y%,%z%"
+
+rewards:
+  mode: "points" #vault
+  total-gold: 2500
+  gold-per-ore: 1
+
+bossbar:
+  active-title: "&9&lШахта Дворфов &8| &7Добудьте аквики &b%gold% &8| &7Координаты &6%x%&f &6%z%"
+  completed-title: "&9&lШахта Дворфов &8| &9Шахта дворфов уничтожена"
+  completed-duration: 30
+
+messages:
+  no-perm: "&bШахта Дворфов &8» &fНедостаточно прав"
+  admin-usage: "&9&lШахта Дворфов:"
+  help-start: "&f/clouddworf start"
+  help-stop: "&f/clouddworf stop"
+  help-reload: "&f/clouddworf reload"
+  event-already-started: "&bШахта Дворфов &8» &fИвент уже запущен"
+  event-not-started: "&bШахта Дворфов &8» &fИвент не запущен"
+  event-starting: "&bШахта Дворфов &8» &fИвент запускается"
+  event-stopped: "&bШахта Дворфов &8» &fИвент остановлен"
+  config-reloaded: "&bШахта Дворфов &8» &fКонфиг перезагружен"
+  mine-created: "&bШахта Дворфов &8» &fШахта заспавнилась тут: &6%x% %z%"
+  dwarfs-nearby: "&bШахта Дворфов &8» &fДля начала убейте дворфов"
+  all-enemies-defeated: "&bШахта Дворфов &8» &aВсе дворфы волны %wave% убиты"
+  wave-started: "&bШахта Дворфов &8» &c&lВолна %wave% началась"
+  all-waves-cleared: "&bШахта Дворфов &8» &a&lВсе волны пройдены, можно добывать аквики"
+  gold-received: "&bШахта Дворфов &8» &fВы получили &6%amount%"
+  boost-increased: "&bШахта Дворфов &8» &fУвеличена награда, текущий множитель: &e%boost%x"
+  flight-disabled: "&bШахта Дворфов &8» &cПолет отключен"
+  gamemode-disabled: "&bШахта Дворфов &8» &cСмена режима игры запрещена в зоне ивента"
+  discovery:
+    - "&bШахта Дворфов &8» &7В &aмире &7нашли"
+    - "&bШахта Дворфов &8» &6&lШахту Дворфов"
+    - "&bШахта Дворфов &8» &c&nОдолейте Дворфов &7в шахте"
+    - "&bШахта Дворфов &8» &c&nи выкопайте их аквики"
+    - "&bШахта Дворфов &8» &7Для получения наград шахты"
+  completed:
+    - "&bШахта Дворфов &8» &6&lШахта дворфов уничтожена"

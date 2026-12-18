@@ -1,0 +1,936 @@
+default_items:
+  1:
+    material: SHIELD
+    name: '&e&lЦыганский щит'
+    price: 99
+    needLvl: 1
+    count: 1
+    slot: 10
+    commands:
+      - 'si give цыганский_щит 1 %player%'
+      - 'cashback give %player% tokens 99'
+    lore:
+      - '&7Шипы X'
+      - '&9Неразрушаемый'
+      - ''
+      - '&fЦена:&6 99 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  2:
+    material: NETHERITE_SHOVEL
+    name: '&6&lЛопата &8Песочника'
+    price: 59
+    needLvl: 1
+    count: 1
+    slot: 11
+    commands:
+      - 'si give лопата_песочника 1 %player%'
+      - 'cashback give %player% tokens 59'
+    lore:
+      - '&7Эффективность VIII'
+      - '&7Удача III'
+      - '&7Прочность III'
+      - ''
+      - '&fЦена:&6 59 &f%cloudapi_romashka%'
+      - ''
+    attributes: true
+    enchants: true
+    potions: true
+  3:
+    material: NETHERITE_PICKAXE
+    name: '&5&lВезунчик'
+    price: 149
+    needLvl: 1
+    count: 1
+    slot: 12
+    commands:
+      - 'si give везунчик 1 %player%'
+      - 'cashback give %player% tokens 149'
+    lore:
+      - '&7Удача V'
+      - '&7Починка '
+      - '&7Прочность III'
+      - ''
+      - '&fЦена:&6 149 &f%cloudapi_romashka%'
+      - ''
+    attributes: true
+    enchants: true
+    potions: true
+  4:
+    material: ENCHANTED_BOOK
+    name: '&6Чародейская книга'
+    price: 39
+    needLvl: 1
+    count: 1
+    slot: 13
+    commands:
+      - 'cloudenchants give LIGHTNER_BOOK %player%'
+      - 'cashback give %player% tokens 39'
+    lore:
+      - '&7Светлячок (Подсвечивает игрока)'
+      - ''
+      - '&fЦена:&6 39 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  5:
+    material: CROSSBOW
+    name: '&f&lАрбалет Домера'
+    price: 199
+    needLvl: 1
+    count: 1
+    slot: 14
+    commands:
+      - 'si give арбалет_домера 1 %player%'
+      - 'cashback give %player% tokens 199'
+    lore:
+      - '&7Починка '
+      - '&7Тройной выстрел '
+      - '&7Пронзание IV'
+      - '&7Сила V'
+      - '&7Быстрая перезарядка III'
+      - '&7Прочность III'
+      - ''
+      - '&fЦена:&6 199 &f%cloudapi_romashka%'
+      - ''
+    attributes: true
+    enchants: true
+    potions: true
+  6:
+    material: POTION
+    name: '&c&lПаучее Чутьё'
+    price: 59
+    needLvl: 1
+    count: 1
+    slot: 15
+    color: 16711680
+    commands:
+      - 'si give паучее_чутьё 1 %player%'
+      - 'cashback give %player% tokens 59'
+    lore:
+      - '&9Скорость III (01:00)'
+      - '&9Спешка (00:15)'
+      - '&9Сила III (01:00)'
+      - '&9Тошнота (00:40)'
+      - '&9Огнестойкость (10:00)'
+      - ''
+      - '&fЦена:&6 59 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  7:
+    material: TIPPED_ARROW
+    name: '&f&lКлирик'
+    price: 59
+    needLvl: 1
+    count: 2
+    slot: 16
+    commands:
+      - 'clouditems give clear_arrow %player%'
+      - 'clouditems give clear_arrow %player%'
+      - 'cashback give %player% tokens 59'
+    lore:
+      - '&9Очищает все эффекты c врага'
+      - ''
+      - '&fЦена:&6 59 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: false
+    potions: true
+  8:
+    material: ENCHANTED_BOOK
+    name: '&6Чародейская книга'
+    price: 59
+    needLvl: 2
+    count: 1
+    slot: 19
+    commands:
+      - 'cloudenchants give DRILL_BOOK %player%'
+      - 'cashback give %player% tokens 59'
+    lore:
+      - '&7Бур (Копает 3х3)'
+      - ''
+      - '&fЦена:&6 59 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  9:
+    material: NETHERITE_AXE
+    name: '&6&lСекира'
+    price: 119
+    needLvl: 2
+    count: 1
+    slot: 20
+    commands:
+      - 'si give секира 1 %player%'
+      - 'cashback give %player% tokens 119'
+    lore:
+      - '&7Эффективность X'
+      - '&7Удача III'
+      - '&7Прочность III'
+      - ''
+      - '&fЦена:&6 119 &f%cloudapi_romashka%'
+      - ''
+    attributes: true
+    enchants: true
+    potions: true
+  10:
+    material: FIREWORK_STAR
+    name: '&5Анти Полёт'
+    price: 239
+    needLvl: 2
+    count: 1
+    slot: 21
+    commands:
+      - 'si give анти_полёт 1 %player%'
+      - 'cashback give %player% tokens 239'
+    lore:
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&9Запрещает полёты в радиусе 16 блоков'
+      - ''
+      - '&fЦена:&6 239 &f%cloudapi_romashka%'
+      - ''
+    enchants: true
+  11:
+    material: NETHERITE_PICKAXE
+    name: '&9&lКирка Каменщика'
+    price: 119
+    needLvl: 2
+    count: 1
+    slot: 22
+    commands:
+      - 'si give кирка_каменщика 1 %player%'
+      - 'cashback give %player% tokens 119'
+    lore:
+      - '&7Эффективность X'
+      - '&7Прочность III'
+      - ''
+      - '&fЦена:&6 119 &f%cloudapi_romashka%'
+      - ''
+    attributes: true
+    enchants: true
+  12:
+    material: BOW
+    name: '&7&lПушечка'
+    price: 159
+    needLvl: 2
+    count: 1
+    slot: 23
+    commands:
+      - 'si give пушечка 1 %player%'
+      - 'cashback give %player% tokens 159'
+    lore:
+      - '&7Воспламенение '
+      - '&7Бесконечность '
+      - '&7Починка '
+      - '&7Сила V'
+      - '&7Отбрасывание V'
+      - '&7Прочность II'
+      - ''
+      - '&fЦена:&6 159 &f%cloudapi_romashka%'
+      - ''
+    enchants: true
+  13:
+    material: NETHERITE_SWORD
+    name: '&b&lФростморн'
+    price: 299
+    needLvl: 2
+    count: 1
+    slot: 24
+    commands:
+      - 'si give фростморн 1 %player%'
+      - 'cashback give %player% tokens 299'
+    lore:
+      - '&7Заговор огня II'
+      - '&7Острота VI'
+      - '&7Прочность III'
+      - '&9Неразрушаемый'
+      - ''
+      - '&fЦена:&6 299 &f%cloudapi_romashka%'
+      - ''
+    attributes: true
+    enchants: true
+  14:
+    material: NETHERITE_AXE
+    modelData: 101
+    name: '&a&lПасхальный топор'
+    price: 299
+    needLvl: 2
+    count: 1
+    slot: 25
+    commands:
+      - 'si give пасхальный_топор 1 %player%'
+      - 'cashback give %player% tokens 299'
+    lore:
+      - '&7Заговор огня II'
+      - '&7Острота VI'
+      - '&7Прочность III'
+      - ''
+      - '&fЦена:&6 299 &f%cloudapi_romashka%'
+      - ''
+    attributes: true
+    enchants: true
+  15:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWFmMzI4Yzg3YjA2ODUwOWFjYTk4MzRlZmFjZTE5NzcwNWZlNWQ0ZjA4NzE3MzFiN2IyMWNkOTliOWZkZGMifX19'
+    name: '&a&lШар огородника'
+    price: 229
+    needLvl: 3
+    count: 1
+    slot: 28
+    commands:
+      - 'si give шар_огородника 1 %player%'
+      - 'cashback give %player% tokens 229'
+    lore:
+      - '&7Удача III (На растения)'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&9Выращивает растения вокруг вас'
+      - ''
+      - '&fЦена:&6 229 &f%cloudapi_romashka%'
+      - ''
+  16:
+    material: ENCHANTED_GOLDEN_APPLE
+    name: '&6Зачарованное золотое яблоко'
+    price: 89
+    needLvl: 3
+    count: 1
+    slot: 29
+    commands:
+      - 'give %player% enchanted_golden_apple 1'
+      - 'cashback give %player% tokens 89'
+    lore:
+      - ''
+      - '&fЦена:&6 89 &f%cloudapi_romashka%'
+      - ''
+  17:
+    material: NETHERITE_SWORD
+    name: '&6&lФарм Меч'
+    price: 179
+    needLvl: 3
+    count: 1
+    slot: 30
+    commands:
+      - 'si give фарм_меч 1 %player%'
+      - 'cashback give %player% tokens 179'
+    lore:
+      - '&7Добыча V'
+      - '&7Прочность V'
+      - ''
+      - '&fЦена:&6 179 &f%cloudapi_romashka%'
+      - ''
+    attributes: true
+    enchants: true
+  18:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=='
+    modelData: 5005
+    name: '&9&lШар Воды'
+    price: 129
+    needLvl: 3
+    count: 1
+    slot: 31
+    commands:
+      - 'si give шар_воды 1 %player%'
+      - 'cashback give %player% tokens 129'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7Подводное дыхание (01:00)'
+      - '&7Грация дельфина (00:10)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +30% Скорость передвижения'
+      - '&9 +12 Макс. здоровье'
+      - ''
+      - '&fЦена:&6 129 &f%cloudapi_romashka%'
+      - ''
+  19:
+    material: FURNACE
+    name: '&5Комбинированая Печь'
+    price: 229
+    needLvl: 3
+    count: 1
+    slot: 32
+    commands:
+      - 'cloudfurnaces give combination_furnace %player%'
+      - 'cashback give %player% tokens 229'
+    lore:
+      - '&7Имеет &6100% &7шанс удвоить ресурс'
+      - '&7Работает на &630% &7быстрее'
+      - '&7Потребляет &cочень много &7топлива'
+      - ''
+      - '&fЦена:&6 229 &f%cloudapi_romashka%'
+      - ''
+    enchants: true
+  20:
+    material: FLOWER_BANNER_PATTERN
+    name: '&eСвиток опыта'
+    price: 199
+    needLvl: 3
+    count: 1
+    slot: 33
+    commands:
+      - 'si give свиток_опыта 1 %player%'
+      - 'cashback give %player% tokens 199'
+    lore:
+      - ''
+      - '&7  &7||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||  '
+      - '&7  &70 &fꐇ'
+      - ''
+      - '&9Когда во второй руке:'
+      - '  &eСобирает в себя весь опыт'
+      - ''
+      - '&9Когда в основной руке'
+      - '&9При нажатии ПКМ:'
+      - '  &eДает вам 5 опыта'
+      - ''
+      - '&fЦена:&6 199 &f%cloudapi_romashka%'
+      - ''
+  21:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGNhMDNmN2U2Mzg1MTJjNzBhNDRjNDI5OTQyZTc4YzM2YTNkYWY5ZDBhNTMyOThhOWU4NjYyYzJiNjMyZTEyOSJ9fX0='
+    name: '&8&lШар BUNNY'
+    price: 319
+    needLvl: 3
+    count: 1
+    slot: 34
+    commands:
+      - 'si give шар_bunny 1 %player%'
+      - 'cashback give %player% tokens 319'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Огнестойкость'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +21% Скорость передвижения'
+      - '&9 +3.9 Броня'
+      - ''
+      - '&fЦена:&6 319 &f%cloudapi_romashka%'
+      - ''
+  22:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=='
+    modelData: 5006
+    name: '&d&lШар Порядка'
+    price: 149
+    needLvl: 4
+    count: 1
+    slot: 37
+    commands:
+      - 'si give шар_порядка 1 %player%'
+      - 'cashback give %player% tokens 149'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7Регенерация II (00:08)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +15% Скорость передвижения'
+      - '&9 +20 Макс. здоровье'
+      - '&9 +2 Броня'
+      - ''
+      - '&fЦена:&6 149 &f%cloudapi_romashka%'
+      - ''
+  23:
+    material: TOTEM_OF_UNDYING
+    name: '&6Тотем Драконида'
+    price: 99
+    needLvl: 4
+    count: 1
+    slot: 38
+    commands:
+      - 'si give тотем_драконида 1 %player%'
+      - 'cashback give %player% tokens 99'
+    lore:
+      - ''
+      - '&7Срабатывает, когда'
+      - '&7лежит в инвентаре'
+      - ''
+      - '&fЦена:&6 99 &f%cloudapi_romashka%'
+      - ''
+    enchants: true
+  24:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=='
+    modelData: 5002
+    name: '&6&lШар Земли'
+    price: 169
+    needLvl: 4
+    count: 1
+    slot: 39
+    commands:
+      - 'si give шар_земли 1 %player%'
+      - 'cashback give %player% tokens 169'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7Спешка II (00:08)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +4.5 Броня'
+      - '&9 +2 Сопротивление отбрасыванию'
+      - '&9 +4 Прочность брони'
+      - ''
+      - '&fЦена:&6 169 &f%cloudapi_romashka%'
+      - ''
+  25:
+    material: GOLD_NUGGET
+    name: '&bАура Богача'
+    price: 139
+    needLvl: 4
+    count: 1
+    slot: 40
+    commands:
+      - 'cloudauras give rich_aura %player%'
+      - 'cashback give %player% tokens 139'
+    lore:
+      - '&7Увеличивает множитель добычи денег'
+      - '&7с мобов на &61.0'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+      - ''
+      - '&fЦена:&6 139 &f%cloudapi_romashka%'
+      - ''
+    enchants: true
+  26:
+    material: CLAY_BALL
+    name: '&bАура Твёрдости Брони'
+    price: 419
+    needLvl: 4
+    count: 1
+    slot: 41
+    commands:
+      - 'cloudauras give armor_aura %player%'
+      - 'cashback give %player% tokens 419'
+    lore:
+      - '&7Уменьшает входящий урон от игрока'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+      - ''
+      - '&fЦена:&6 419 &f%cloudapi_romashka%'
+      - ''
+    enchants: true
+  27:
+    material: ELYTRA
+    name: '&3&lКрылья Ангела'
+    price: 399
+    needLvl: 4
+    count: 1
+    slot: 42
+    commands:
+      - 'si give крылья_ангела 1 %player%'
+      - 'cashback give %player% tokens 399'
+    lore:
+      - '&7Починка '
+      - '&7Шипы '
+      - '&7Прочность V'
+      - ''
+      - '&fЦена:&6 399 &f%cloudapi_romashka%'
+      - ''
+    enchants: true
+  28:
+    material: PLAYER_HEAD
+    headId: 'ewogICJ0aW1lc3RhbXAiIDogMTY0MDM0NTUwMTk5MSwKICAicHJvZmlsZUlkIiA6ICI2MmJiNjAyZjE0Nzk0NzZiYjlkMmQ0MWZiNDc0NDA1YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTb2NpYWxpc21vIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHcloudOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJjMTYyYzE2ZTAxNDMzYjNkYTY2NzRkNjQyYzNlYWI0YmU5ZTZkNzFlMjBhMzMyNTU2NGM0ZDAzYTgxMjYwNmEiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHcloudOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIzNDBjMGUwM2RkMjRhMTFiMTVhOGIzM2MyYTdlOWUzMmFiYjIwNTFiMjQ4MWQwYmE3ZGVmZDYzNWNhN2E5MzMiCiAgICB9CiAgfQp9'
+    name: '&6&lТигринная голова'
+    price: 439
+    needLvl: 4
+    count: 1
+    slot: 43
+    commands:
+      - 'si give шар_tiger 1 %player%'
+      - 'cashback give %player% tokens 439'
+    lore:
+      - '&cПроклятие утраты'
+      - '&cКогда во второй руке:'
+      - '&6+2.5 к урону'
+      - '&6+25% к скорости'
+      - '&6+1 здоровье'
+      - ''
+      - '&fЦена:&6 439 &f%cloudapi_romashka%'
+      - ''
+
+random_items:
+  random0:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAxODdkMjE4OTU0MWJhZjQ0NjlhZDc4YTE0ZjNhZTU1Mzk3OTliNmYyN2E3ZmFhYTU2OTdkN2U0ZjcifX19'
+    name: '&8&lГолова БетМена'
+    price: 119
+    needLvl: 1
+    count: 1
+    slot: 46
+    commands:
+      - 'si give шар_бетмена 1 %player%'
+      - 'cashback give %player% tokens 119'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второстепенной руке:'
+      - '&9 +1.5 Урон'
+      - '&9 +2.5 Броня'
+      - '&9 +0.3 Скорость атаки'
+      - ''
+      - '&fЦена: &6119 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  random1:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=='
+    name: '&e&lШар Света'
+    price: 149
+    needLvl: 1
+    count: 1
+    slot: 46
+    modelData: 5004
+    commands:
+      - 'si give шар_света 1 %player%'
+      - 'cashback give %player% tokens 149'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7В радиусе 16 блоков'
+      - '&7Светлячок (01:00)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +2 Урон атаки'
+      - '&9 +3.5 Удача'
+      - '&9 +3 Броня'
+      - ''
+      - '&fЦена:&6 149 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  random2:
+    material: NETHERITE_AXE
+    name: '&c&lТопор Кратоса'
+    price: 319
+    needLvl: 1
+    count: 1
+    slot: 46
+    commands:
+      - 'si give топор_кратоса 1 %player%'
+      - 'cashback give %player% tokens 319'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&7Заговор огня II'
+      - '&7Острота VI'
+      - '&7Прочность III'
+      - ''
+      - '&7Когда в руке'
+      - '&cЗамедление II'
+      - ''
+      - '&fЦена:&6 319 &f%cloudapi_romashka%'
+      - ''
+    attributes: true
+    enchants: true
+    potions: true
+  random3:
+    material: ENCHANTED_BOOK
+    name: '&6Чародейская книга'
+    price: 49
+    needLvl: 1
+    count: 1
+    slot: 46
+    modelData: 10001
+    commands:
+      - 'cloudenchants give WOODCUTTER_BOOK %player%'
+      - 'cashback give %player% tokens 49'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&7Лесоруб'
+      - ''
+      - '&fЦена: &649 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true  
+  random4:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDA5MjFjZWJjZTE3NDFlNzg0NjQ0MGEyZmQzMmI4MjIxY2NlZmY0NTU4ZDJlN2VkMTk3ZmY0NDhkMWNhZmYzZSJ9fX0='
+    name: '&e&lГолова Железного Человека'
+    price: 169
+    needLvl: 1
+    count: 1
+    slot: 46
+    commands:
+      - 'si give шар_железного_человека 1 %player%'
+      - 'cashback give %player% tokens 169'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второстепенной руке:'
+      - '&9 +10 Максимальное здоровье'
+      - '&9 +4 Броня'
+      - '&c -25% Скорость'
+      - ''
+      - '&fЦена: &6169 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  
+  random5:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=='
+    name: '&f&lШар Воздуха'
+    price: 149
+    needLvl: 1
+    count: 1
+    slot: 49
+    modelData: 5001
+    commands:
+      - 'si give шар_воздуха 1 %player%'
+      - 'cashback give %player% tokens 149'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7Левитация II (00:08)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +2.3 Урон атаки'
+      - '&9 +35% Скорость передвижения'
+      - '&9 +1.5 Отбрасывание атаки'
+      - ''
+      - '&fЦена: &6149 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  random6:
+    material: ENCHANTED_BOOK
+    name: '&6Чародейская книга'
+    price: 39
+    needLvl: 1
+    count: 1
+    slot: 49
+    modelData: 10001
+    commands:
+      - 'cloudenchants give DRILL_BOOK %player%'
+      - 'cashback give %player% tokens 39'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&7Бур (Копает 3х3)'
+      - ''
+      - '&fЦена: &639 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  random7:
+    material: POTION
+    name: '&4&lФлакон Раздора'
+    price: 79
+    needLvl: 1
+    count: 1
+    slot: 49
+    color: 16711680
+    commands:
+      - 'si give флакон_раздора 1 %player%'
+      - 'cashback give %player% tokens 79'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&9Сила III (01:00)'
+      - '&9Медлительность (01:30)'
+      - '&9Регенерация (00:15)'
+      - ''
+      - '&fЦена:&6 79 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true  
+  random8:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTc0MGM5ZjkxYmM5YmFiYzYzM2JmYWQ0NWNhNWFkOWU5ZDYyZDk0YjdkNDM1OTM2OWYyNTBhOGI2NjA4In19fQ=='
+    name: '&c&lГолова Человека-Паука'
+    price: 139
+    needLvl: 1
+    count: 1
+    slot: 49
+    commands:
+      - 'si give шар_человека_паука 1 %player%'
+      - 'cashback give %player% tokens 139'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второстепенной руке:'
+      - '&c -8 Максимальное здоровье'
+      - '&9 +2.5 Урон'
+      - '&9 +25% Скорость'
+      - '&9 +0.3 Скорость атаки'
+      - ''
+      - '&fЦена: &6139 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true  
+  random9:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmE5ZjgzMzI5YTJlNDc1YTc1MzM1YjM5NDlhYTRkMDU0ZjlkZTQxM2JmYjI4YWE2MGRlMmU1MjU5ZWNhYWQxIn19fQ=='
+    name: '&b&lГолова Тора'
+    price: 179
+    needLvl: 1
+    count: 1
+    slot: 49
+    commands:
+      - 'si give шар_тора 1 %player%'
+      - 'cashback give %player% tokens 179'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второстепенной руке:'
+      - '&c -10 Максимальное здоровье'
+      - '&9 +10 Сопротивление атаки'
+      - '&9 +4 Урон'
+      - '&9 +100 Скорость полёта'
+      - '&9 +100 Везение'
+      - ''
+      - '&fЦена: &6179 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  
+  random10:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=='
+    name: '&5&lШар Хаоса'
+    price: 169
+    needLvl: 1
+    count: 1
+    slot: 52
+    modelData: 5007
+    commands:
+      - 'si give шар_хаоса 1 %player%'
+      - 'cashback give %player% tokens 169'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&7В радиусе 8 блоков'
+      - '&7Слабость II (00:10)'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +3 Урон атаки'
+      - '&9 +0.4 Скорость атаки'
+      - '&9 -10 Макс. здоровье'
+      - '&9 +2.5 Броня'
+      - ''
+      - '&fЦена:&6 169 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  random11:
+    material: ENCHANTED_BOOK
+    name: '&6Чародейская книга'
+    price: 49
+    needLvl: 1
+    count: 1
+    slot: 52
+    modelData: 10001
+    commands:
+      - 'cloudenchants give WISDOM_BOOK %player%'
+      - 'cashback give %player% tokens 49'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&7Мудрец'
+      - ''
+      - '&fЦена:&6 49 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true
+  random12:
+    material: TRIDENT
+    name: '&b&lТрезубец Нептуна'
+    price: 519
+    needLvl: 1
+    count: 1
+    slot: 52
+    modelData: 10001
+    commands:
+      - 'si give трезубец_нептуна 1 %player%'
+      - 'cashback give %player% tokens 519'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&7Громовержец'
+      - '&7Пронзание V'
+      - '&7Верность III '
+      - '&7Починка'
+      - '&7Прочность III'
+      - '&7Даёт рывок к цели, при успешном попадании трезубцем на расстоянии'
+      - ''
+      - '&fЦена:&6 519 &f%cloudapi_romashka%'
+      - ''
+    attributes: true
+    enchants: true
+    potions: false  
+  random13:
+    material: PLAYER_HEAD
+    headId: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2NkY2MyMzJjYTRiY2M0MjgyZWNjZDdlYzI1ODQ4ODE2ODFhNWZhNGRlZGJkNWU0YmEyYjhiNDdmMzY5ZGUifX19'
+    name: '&2&lГОЛОВА ХАЛКА'
+    price: 219
+    needLvl: 1
+    count: 1
+    slot: 52
+    commands:
+      - 'si give шар_халка 1 %player%'
+      - 'cashback give %player% tokens 219'
+    lore:
+      - '&6Случайный предмет'
+      - ''
+      - '&cПроклятие утраты'
+      - ''
+      - '&7Когда во второстепенной руке:'
+      - '&9 +15 Максимальное здоровье'
+      - '&9 +3 Урон'
+      - '&9 +5 Сопротивление атаки'
+      - ''
+      - '&fЦена: &6219 &f%cloudapi_romashka%'
+      - ''
+    attributes: false
+    enchants: true
+    potions: true

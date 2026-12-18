@@ -1,0 +1,30 @@
+settings:
+  shard-item:
+    name-suffix: '&7(Осколок)'
+    lore:
+      - '&7Осколок разрушенного предмета'
+      - ''
+      - '&b⚡ Соберите &34 осколка&b, чтобы'
+      - '&b⚡ восстановить целый предмет'
+      - ''
+      - '&8Используйте верстак для крафта'
+
+messages:
+  no-permission: '&bОсколки &7» &cНедостаточно прав'
+  root-usage: '&bОсколки &7» &f/cloudshards create/list/reload/get'
+  unknown-subcommand: '&bОсколки &7» &cНеизвестная подкоманда'
+  create-usage: '&bОсколки &7» &f/cloudshards create <metaId> <modelData> <material> [displayName]'
+  invalid-meta: '&bОсколки &7» &cmetaId может содержать только a-z, 0-9, _, /, - и быть не длиннее 64 символов'
+  shard-exists: '&bОсколки &7» &cОсколок с таким metaId уже существует'
+  model-data-number: '&bОсколки &7» &cmodelData должен быть числом'
+  model-data-negative: '&bОсколки &7» &cmodelData не может быть отрицательным'
+  invalid-material: '&bОсколки &7» &cНеверный материал предмета'
+  empty-main-hand: '&bОсколки &7» &cДержи в руке предмет, который будет восстанавливаться из осколков'
+  final-ball-exists: '&bОсколки &7» &cОсколок для такого предмета уже существует'
+  shard-save-failed: '&bОсколки &7» &cНе удалось сохранить shards.yml'
+  shard-created: '&bОсколки &7» &aОсколок создан: &f{meta} &7| &f{material} &7| &f{modelData}'
+  get-usage: '&bОсколки &7» &f/cloudshards get <meta>'
+  shard-not-found: '&bОсколки &7» &cОсколок с таким meta не найден'
+  shard-received: '&bОсколки &7» &aВы получили осколок: &f{name}'
+  list-line: '&bОсколки &7» &eОсколок: &a{meta} &e| Имя: &a{name} &e| Материал: &a{material} &e| МодельДата: &a{modelData}'
+  reloaded: '&bОсколки &7» &aКонфиг перезагружен'

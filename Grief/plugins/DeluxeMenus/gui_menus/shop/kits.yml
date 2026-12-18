@@ -1,0 +1,308 @@
+menu_title: '%cloudapi_menu_shop_kits%'
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7у администрации сервера'
+
+  start:
+    material: light_gray_shulker_box
+    slot: 20
+    display_name: '&7Начальный набор'
+    lore:
+      - ''
+      - '&8 &fЦена: &69 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 9
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 9'
+      - '[console] kit start %player_name%'
+      - '[refresh]'
+  hero:
+    material: blue_shulker_box
+    slot: 21
+    display_name: '&7Набор &9&lHERO'
+    lore:
+      - ''
+      - '&8 &fЦена: &619 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 19
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 19'
+      - '[console] kit hero %player_name%'
+      - '[refresh]'
+  titan:
+    material: yellow_shulker_box
+    slot: 22
+    display_name: '&7Набор &e&lTITAN'
+    lore:
+      - ''
+      - '&8 &fЦена: &649 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 49'
+      - '[console] kit titan %player_name%'
+      - '[refresh]'
+  avenger:
+    material: lime_shulker_box
+    slot: 23
+    display_name: '&7Набор &a&lAVENGER'
+    lore:
+      - ''
+      - '&8 &fЦена: &679 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 79
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 79'
+      - '[console] kit avenger %player_name%'
+      - '[refresh]'
+  overlord:
+    material: cyan_shulker_box
+    slot: 24
+    display_name: '&7Набор &b&lOVERLORD'
+    lore:
+      - ''
+      - '&8 &fЦена: &6109 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 109
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 109'
+      - '[console] kit overlord %player_name%'
+      - '[refresh]'
+  magister:
+    material: orange_shulker_box
+    slot: 29
+    display_name: '&7Набор &6&lMAGISTER'
+    lore:
+      - ''
+      - '&8 &fЦена: &6249 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 249'
+      - '[console] kit magister %player_name%'
+      - '[refresh]'
+  imperator:
+    material: red_shulker_box
+    slot: 30
+    display_name: '&7Набор &c&lIMPERATOR'
+    lore:
+      - ''
+      - '&8 &fЦена: &6499 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 499
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 499'
+      - '[console] kit imperator %player_name%'
+      - '[refresh]'
+  dragon:
+    material: purple_shulker_box
+    slot: 31
+    display_name: '&7Набор &d&lDRAGON'
+    lore:
+      - ''
+      - '&8 &fЦена: &6699 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 699
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 699'
+      - '[console] kit dragon %player_name%'
+      - '[refresh]'
+  plus:
+    material: orange_shulker_box
+    slot: 32
+    display_name: '&7Набор &6&lPLUS'
+    lore:
+      - ''
+      - '&8 &fЦена: &6399 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 399
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 399'
+      - '[console] kit plus %player_name%'
+      - '[refresh]'
+  pluspro:
+    material: red_shulker_box
+    slot: 33
+    display_name: '&7Набор &4&lPLUSPRO'
+    lore:
+      - ''
+      - '&8 &fЦена: &6999 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 999
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 999'
+      - '[console] kit pluspro %player_name%'
+      - '[refresh]'
+  pve:
+    material: brown_shulker_box
+    slot: 39
+    display_name: '&7Набор &x&E&0&B&0&8&0&lP&x&A&D&7&D&4&F&lV&x&7&A&4&A&1&E&lE'
+    lore:
+      - ''
+      - '&8 &fЦена: &6499 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 499
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 499'
+      - '[console] kit pve %player_name%'
+      - '[refresh]'
+  farm:
+    material: green_shulker_box
+    slot: 40
+    display_name: '&7Набор &x&C&6&F&F&4&D&lF&x&9&3&D&F&3&3&lA&x&6&1&B&E&1&A&lR&x&2&E&9&E&0&0&lM'
+    lore:
+      - ''
+      - '&8 &fЦена: &6599 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 599
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 599'
+      - '[console] kit farm %player_name%'
+      - '[refresh]'
+  pvp:
+    material: red_shulker_box
+    slot: 41
+    display_name: '&7Набор &x&F&F&4&D&4&D&lP&x&C&5&2&6&2&6&lV&x&8&B&0&0&0&0&lP'
+    lore:
+      - ''
+      - '&8 &fЦена: &6699 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 699
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 699'
+      - '[console] kit pvp %player_name%'
+      - '[refresh]'

@@ -1,0 +1,52 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+
+gui:
+  title: '%cloudapi_menu_kit_preview%'
+  size: 54
+  item-slots: [9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44]
+  claim-button:
+    material: SLIME_BLOCK
+    slot: 53
+    display-name: '&a&lПолучить набор'
+    lore:
+      - ''
+      - '&fНажмите, чтобы &6получить'
+      - '&fданный набор'
+      - ''
+      - '&fЗадержка: &6{cooldown}'
+  back-button:
+    material: ARROW
+    model-data: 10002
+    slot: 45
+    display-name: '&6Назад'
+    click-commands:
+      - '[openguimenu] kits'
+
+messages:
+  admin-usage: '&f/cloudkits create|setinv|setcd|give|reload'
+  only-player: '&bНабор &7» &cКоманда доступна только от лица игрока'
+  no-permission: '&bНабор &7» &cУ вас недостаточно прав для использования этой команды'
+  kit-no-permission: '&bНабор &7» &cВам недоступен этот набор'
+  unknown-kit: '&bНабор &7» &cНеизвестный набор'
+  cooldown: '&bНабор &7» &fПожалуйста, подождите &6{cooldown} &fперед получением следующего набора'
+  received: '&bНабор &7» &aВы успешно получили набор'
+  kit-empty: '&bНабор &7» &cВ наборе нет предметов'
+  kit-created: '&bНабор &7» &aКит &6{kit} &aсоздан. Право чтобы взять кит &6{permission}'
+  kit-exists: '&bНабор &7» &cКит &6{kit} &cуже существует'
+  kit-set: '&bНабор &7» &aСодержимое кита &6{kit} &aсохранено'
+  kit-set-empty: '&bНабор &7» &cВ вашем инвентаре нету предметов'
+  kit-cooldown-set: '&bНабор &7» &aЗадержка на взятие кита &6{kit} &aустановлено на &6{cooldown}'
+  invalid-cooldown: '&bНабор &7» &cНеверный формат кулдауна'
+  kit-given: '&bНабор &7» &aНабор &6{kit} &aвыдан игроку &6{player}'
+  player-not-found: '&bНабор &7» &cИгрок &6{player} &cне найден'
+  specify-kit: '&bНабор &7» &cУкажите название набора'
+  specify-player-kit: '&bНабор &7» &cУкажите игрока и название набора'
+  specify-cooldown: '&bНабор &7» &cУкажите значение кулдауна'
+  invalid-kit-name: '&bНабор &7» &cНазвание набора может содержать только буквы'
+  reloaded: '&bНабор &7» &aКонфиг перезагружен'

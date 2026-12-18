@@ -1,0 +1,164 @@
+database:
+  type: "SQLite" # Доступны: SQLite, MySQL
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+
+settings:
+  minPrice: 1
+  maxPrice: 1000000
+  refreshInterval: 20
+  itemRestrictions:
+    allowArrows: false
+    allowPotions: false
+    allowEnchanted: false
+    allowArmor: false
+    allowWeapons: false
+    allowSpawnEggs: false
+    allowFilledContainers: false
+    restrictedItems:
+      - PLAYER_HEAD
+      - TOTEM_OF_UNDYING
+      - SHIELD
+      - TRIDENT
+      - BOW
+      - CROSSBOW
+      - ENCHANTED_BOOK
+
+interfaceMain:
+  size: 54
+  name: '%cloudapi_menu_market%'
+  itemInfo:
+    - '&7Количество предметов на маркете: &6%amount%'
+    - ''
+    - '&7Минимальная цена: &6%minimal-value%'
+    - '&7Средняя цена: &6%srednee-value%'
+    - ''
+    - '&cНажмите, чтобы перейти к покупке'
+
+interfacePersonal:
+  size: 54
+  name: '%cloudapi_menu_market_my%'
+  itemLore:
+    - '&7Цена за предмет: &6%price%'
+    - '&7Количество: &6%amount%'
+    - ''
+    - '&6Нажмите, чтобы забрать с маркета'
+
+interfacePurchase:
+  size: 54
+  name: '%cloudapi_menu_market_purchase%'
+  purchaseDetails:
+    slot: 22
+    offerLines: 4
+    spacerLine: ''
+    selectedLine: '&7▪ &6%amount% &7%item-word% по &6%price% &7= &6%total%'
+    offerLine: '&7▪ &6%amount% &7%item-word% по &6%price% &7= &6%total%'
+    moreOffersLine: '&7▪ &6...'
+    totalLine: '&7Итого: &6%total%'
+
+loadingDisplay:
+  lore:
+    - ''
+    - '&7Загрузка...'
+    - ''
+
+navigation:
+  nextPage:
+    name: '&6Следующая страница'
+    material: ARROW
+    model: 10003
+    slot: 53
+    lore: []
+
+  prevPage:
+    name: '&6Предыдущая страница'
+    material: ARROW
+    model: 10002
+    slot: 45
+    lore: []
+
+  myItems:
+    name: '&6Ваши товары'
+    material: OAK_DOOR
+    model: 10004
+    slot: 49
+    lore:
+      - ''
+      - '&6Нажмите, чтобы просмотреть свои товары'
+
+  back:
+    name: '&6Вернуться назад'
+    material: OAK_DOOR
+    model: 10004
+    slot: 49
+    lore: []
+
+  decreaseAmount:
+    name: '&6Купить меньше'
+    material: ARROW
+    model: 10002
+    slot: 20
+    lore:
+      - ''
+      - '&7ЛКМ убрать 1'
+      - '&7SHIFT+ЛКМ убрать 16'
+
+  increaseAmount:
+    name: '&6Купить больше'
+    material: ARROW
+    model: 10003
+    slot: 24
+    lore:
+      - ''
+      - '&7ЛКМ добавить 1'
+      - '&7SHIFT+ЛКМ добавить 16'
+
+messages:
+  errors:
+    noMoney: '&bМаркет &8» &cУ вас недостаточно денег для покупки!'
+    inventoryFull: '&bМаркет &8» &cВ вашем инвентаре недостаточно места!'
+    nothingInHand: '&bМаркет &8» &cУ вас нет предмета в руке.'
+    wrongPrice: '&bМаркет &8» &cНеверный формат цены. Используйте целое число.'
+    incorrectFormat: '&bМаркет &8» &cНеверный формат цены. Используйте целое число.'
+    usageSellCommand: '&bМаркет &8» &6/market sell (цена за штуку)'
+    usageSearch: '&bМаркет &8» &6/market search <предмет>'
+    limitItem: '&bМаркет &8» &cНедостаточно предметов на маркете'
+    blacklistItems: '&bМаркет &8» &cНельзя выставить на продажу уникальные или модифицированные предметы.'
+    itemUnavailable: '&bМаркет &8» &cЭтот предмет больше недоступен!'
+    itemNotFound: '&bМаркет &8» &cПредмет не найден. Попробуйте обновить страницу.'
+    generalError: '&bМаркет &8» &cОшибка!'
+    transactionFailed: '&bМаркет &8» &cПроизошла ошибка при списании средств'
+    noItems: '&bМаркет &8» &cУ вас нет предметов на маркете'
+    playersOnly: '&bМаркет &8» &cДанная команда доступна только для игрока'
+    noPerms: '&bМаркет &8» &cУ вас нет прав'
+    reloadComplete: '&bМаркет &8» &aКонфиг перезагружен'
+    resetDbComplete: '&bМаркет &8» &aБаза данных очищена'
+    marketUsage:
+      - '&bМаркет &8» &cИспользование'
+      - '&bМаркет &8» &6/market &7- Открыть маркет'
+      - '&bМаркет &8» &6/market my &7- Посмотреть свои товары'
+      - '&bМаркет &8» &6/market sell (цена за штуку) &7- Выставить предмет на продажу'
+    adminUsage:
+      - '&bМаркет &8» &cИспользование'
+      - '&bМаркет &8» &6/cloudmarket reload &7- Перезагрузить конфиг'
+      - '&bМаркет &8» &6/cloudmarket resetdb &7- Очистить базу данных'
+
+  sell:
+    sellItem:
+      - '&bМаркет &8» &fВаш предмет выставлен на продажу за &6%exhibited% &fмонет за штуку.'
+      - '&bМаркет &8» &fОбщая стоимость: &6%all% &fмонет.'
+
+  purchase:
+    singularItem: 'товар'
+    pluralItem: 'товара'
+    pluralItemMany: 'товаров'
+    canBuy: '&6Нажмите, чтобы купить'
+    noMoney: '&cНедостаточно средств для покупки'
+    buySuccess: '&bМаркет &8» &fВы успешно купили &6%bought% &fпредметов за &6%total% &fмонет.'
+    sellerProfit: '&bМаркет &8» &7Вы получили &a%received% &7монет с маркета!'
+
+  myItems:
+    itemRemoved: '&bМаркет &8» &fВы сняли товары с продажи.'

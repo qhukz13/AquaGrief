@@ -1,0 +1,283 @@
+settings:
+  money-from-mobs:
+    earn-message: '&bОхота &7» &fВы заработали &6&l%amount%'
+    default-mob-money:
+      min: 1.0
+      max: 5.0
+    group-multipliers:
+      default: 1.0
+
+    mobs:
+      cow:
+        min: 7.0
+        max: 13.0
+      pig:
+        min: 6.0
+        max: 14.0
+      sheep:
+        min: 8.0
+        max: 15.0
+      chicken:
+        min: 5.0
+        max: 12.0
+      rabbit:
+        min: 6.0
+        max: 13.0
+      horse:
+        min: 9.0
+        max: 15.0
+      donkey:
+        min: 8.0
+        max: 14.0
+      mule:
+        min: 7.0
+        max: 15.0
+      llama:
+        min: 8.0
+        max: 14.0
+      cat:
+        min: 5.0
+        max: 11.0
+      ocelot:
+        min: 6.0
+        max: 12.0
+      wolf:
+        min: 7.0
+        max: 14.0
+      parrot:
+        min: 5.0
+        max: 10.0
+      bat:
+        min: 5.0
+        max: 9.0
+      squid:
+        min: 6.0
+        max: 13.0
+      cod:
+        min: 5.0
+        max: 10.0
+      salmon:
+        min: 6.0
+        max: 11.0
+      pufferfish:
+        min: 7.0
+        max: 12.0
+      tropical_fish:
+        min: 5.0
+        max: 11.0
+      turtle:
+        min: 8.0
+        max: 15.0
+      panda:
+        min: 9.0
+        max: 15.0
+      fox:
+        min: 7.0
+        max: 13.0
+      bee:
+        min: 5.0
+        max: 12.0
+      mooshroom:
+        min: 8.0
+        max: 15.0
+      strider:
+        min: 7.0
+        max: 14.0
+      villager:
+        min: 5.0
+        max: 10.0
+      wandering_trader:
+        min: 6.0
+        max: 13.0
+      snow_golem:
+        min: 5.0
+        max: 11.0
+      dolphin:
+        min: 8.0
+        max: 15.0
+      zombie:
+        min: 18.0
+        max: 26.0
+      skeleton:
+        min: 19.0
+        max: 27.0
+      spider:
+        min: 17.0
+        max: 25.0
+      cave_spider:
+        min: 20.0
+        max: 28.0
+      slime:
+        min: 16.0
+        max: 24.0
+      silverfish:
+        min: 16.0
+        max: 22.0
+      endermite:
+        min: 17.0
+        max: 23.0
+      husk:
+        min: 19.0
+        max: 27.0
+      stray:
+        min: 18.0
+        max: 26.0
+      drowned:
+        min: 20.0
+        max: 28.0
+      zombie_villager:
+        min: 18.0
+        max: 25.0
+      zombified_piglin:
+        min: 17.0
+        max: 26.0
+      magma_cube:
+        min: 19.0
+        max: 28.0
+      creeper:
+        min: 32.0
+        max: 43.0
+      enderman:
+        min: 35.0
+        max: 45.0
+      blaze:
+        min: 33.0
+        max: 44.0
+      witch:
+        min: 31.0
+        max: 42.0
+      phantom:
+        min: 30.0
+        max: 40.0
+      vex:
+        min: 29.0
+        max: 38.0
+      vindicator:
+        min: 34.0
+        max: 45.0
+      pillager:
+        min: 31.0
+        max: 41.0
+      piglin:
+        min: 30.0
+        max: 42.0
+      hoglin:
+        min: 33.0
+        max: 44.0
+      zoglin:
+        min: 35.0
+        max: 45.0
+      guardian:
+        min: 32.0
+        max: 43.0
+      shulker:
+        min: 34.0
+        max: 45.0
+      polar_bear:
+        min: 29.0
+        max: 39.0
+      iron_golem:
+        min: 31.0
+        max: 42.0
+      wither_skeleton:
+        min: 55.0
+        max: 85.0
+      ghast:
+        min: 60.0
+        max: 95.0
+      evoker:
+        min: 65.0
+        max: 100.0
+      ravager:
+        min: 70.0
+        max: 100.0
+      piglin_brute:
+        min: 58.0
+        max: 90.0
+      elder_guardian:
+        min: 75.0
+        max: 100.0
+      ender_dragon:
+        min: 700.0
+        max: 1000.0
+      wither:
+        min: 600.0
+        max: 1000.0
+
+items:
+  hunter_aura:
+    name: '&e&lАура Охотника'
+    material: 'SUNFLOWER'
+    texture: ''
+    lore:
+      - '&7Увеличивает количество'
+      - '&7ресурсов с убитого моба'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+
+  armor_aura:
+    name: '&bАура Твердости Брони'
+    material: 'CLAY_BALL'
+    texture: ''
+    lore:
+      - '&7Уменьшает входящий урон от игрока'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+    settings:
+      damageReduction: 0.3
+
+  teleport_aura:
+    name: '&5&lАура Телепортации'
+    material: 'POPPED_CHORUS_FRUIT'
+    texture: ''
+    lore:
+      - '&7Увеличивает радиус'
+      - '&7телепортации хоруса'
+      - '&7до &616 блоков'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+    settings:
+      teleportRadius: 16
+      teleportMessage: '&5&lАура Телепортации &8» &fТелепортация...'
+
+  rich_aura:
+    name: '&bАура Богача'
+    material: 'GOLD_NUGGET'
+    texture: ''
+    lore:
+      - '&7Увеличивает множитель добычи денег'
+      - '&7с мобов на &61.0'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+
+  fall_protection_aura:
+    name: '&bАура Защиты От Падения'
+    material: 'WHITE_DYE'
+    texture: ''
+    lore:
+      - '&7Уменьшает урона от падения на &680%'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+    settings:
+      damageReduction: 0.8
+
+  crystal_protection_aura:
+    name: '&bАура Защиты От Кристаллов'
+    material: 'GHAST_TEAR'
+    texture: ''
+    lore:
+      - '&7Уменьшает урона от кристаллов на &620%'
+      - ''
+      - '&8Одновременно работает только одна аура!'
+    settings:
+      damageReduction: 0.2
+
+messages:
+  no-perm: '&bАуры &7» &cУ вас нет прав'
+  admin-usage: '&bАуры &7» &f/cloudauras <give|reload>'
+  give-usage: '&bАуры &7» &f/cloudauras give <аура> [ник]'
+  player-not-found: '&bАуры &7» &cИгрок не найден'
+  player-required: '&bАуры &7» &cУкажите игрока'
+  unknown-item: '&bАуры &7» &cНеизвестная аура'
+  reloaded: '&bАуры &7» &aКонфиг перезагружен'
+  given: '&bАуры &7» &fВыдан &6%item% &fигроку &6%player%'

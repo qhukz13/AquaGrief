@@ -1,0 +1,43 @@
+chests:
+  '1':
+    type: DEFAULT
+    world: world_spawn
+    x: -82
+    y: 54
+    z: 33
+  '2':
+    type: DEFAULT
+    world: world_spawn
+    x: -36
+    y: 54
+    z: 29
+  '3':
+    type: DEFAULT
+    world: world_spawn
+    x: -77
+    y: 45
+    z: -38
+  '4':
+    type: DEFAULT
+    world: world_spawn
+    x: -73
+    y: 76
+    z: 5
+  '5':
+    type: DEFAULT
+    world: world_spawn
+    x: -86
+    y: 45
+    z: 17
+  '6':
+    type: DEFAULT
+    world: world_spawn
+    x: -46
+    y: 45
+    z: 20
+  '7':
+    type: LEGENDARY
+    world: world_spawn
+    x: -58
+    y: 46
+    z: 5

@@ -1,0 +1,179 @@
+settings:
+  openCooldown: 300
+  deleteCooldown: 120
+  waitingKill: 900
+  xCords: 2000
+  zCords: 2000
+  schematicPath: plugins/CloudAirDrop/airdrop.schem
+  schematicRadius: 35
+  maxSchematicBlocks: 4096
+  pasteAirBlocks: true
+  locationAttempts: 64
+  preferLoadedChunks: true
+  generateNewChunks: false
+  loadedChunkAttempts: 32
+  locationChunkMargin: 4
+  activateMaterial: RESPAWN_ANCHOR
+  worldName: world
+
+schedule:
+  timezone: Europe/Moscow
+  monday:
+  - 01:00
+  - 09:00
+  - '11:00'
+  - '13:00'
+  - '15:00'
+  - '17:00'
+  - '19:00'
+  - '21:00'
+  - '23:00'
+  tuesday:
+  - 01:00
+  - 09:00
+  - '11:00'
+  - '13:00'
+  - '15:00'
+  - '17:00'
+  - '19:00'
+  - '21:00'
+  - '23:00'
+  wednesday:
+  - 01:00
+  - 09:00
+  - '11:00'
+  - '13:00'
+  - '15:00'
+  - '17:00'
+  - '19:00'
+  - '21:00'
+  - '23:00'
+  thursday:
+  - 01:00
+  - 09:00
+  - '11:00'
+  - '13:00'
+  - '15:00'
+  - '17:00'
+  - '19:00'
+  - '21:00'
+  - '23:00'
+  friday:
+  - 01:00
+  - 09:00
+  - '11:00'
+  - '13:00'
+  - '15:00'
+  - '17:00'
+  - '19:00'
+  - '21:00'
+  - '23:00'
+  saturday:
+  - 01:00
+  - 09:00
+  - '11:00'
+  - '13:00'
+  - '15:00'
+  - '17:00'
+  - '19:00'
+  - '21:00'
+  - '23:00'
+  sunday:
+  - 01:00
+  - 09:00
+  - '11:00'
+  - '13:00'
+  - '15:00'
+  - '17:00'
+  - '19:00'
+  - '21:00'
+  - '23:00'
+
+bosses:
+  goblin:
+    command: mm mobs spawn goblin_3 1 %world%,%x%,%y%,%z%
+
+hologram:
+  closedTitle: '%airType%: &cзакрыт'
+  openedTitle: '%airType%: &aоткрыт'
+  airdropClosed: '&7Нажмите для активации'
+  killBoss: '&7Для открытия победите босса'
+  killedBoss: '&7Открытие через &e%time% &7сек'
+  openedAir: '&7Соберите награды'
+
+bossbars:
+  tickingBarColor: YELLOW
+  tickingBarStyle: SOLID
+  spawnBarColor: RED
+  spawnBarStyle: SOLID
+  openBarColor: GREEN
+  openBarStyle: SOLID
+  bossBarColor: RED
+  bossBarStyle: SOLID
+  spawnName: '%airType% &8| &cНе активирован &8| &bx: &7%xCord% &bz: &7%zCord%'
+  bossDontKilled: '%airType% &8| &cБосс не убит &8| &bx: &7%xCord% &bz: &7%zCord%'
+  tickingName: '%airType% &8| &eОткрытие через &7%time% &eсек &8| &bx: &7%xCord% &bz:
+    &7%zCord%'
+  openedName: '%airType% &8| &aОткрыт &8| &bx: &7%xCord% &bz: &7%zCord%'
+
+airDrops:
+  legendaryName: §x§F§9§9§2§0§4§lЛегендарный Аирдроп
+  mythicName: §x§E§D§0§F§0§E§lМифический Аирдроп
+  epicName: §x§B§5§3§F§F§C&lЭпический Аирдроп
+  rareName: §x§3§9§7§D§F§C&lРедкий Аирдроп
+  commonName: §x§3§9§D§E§4§3§lОбычный Аирдроп
+  legendaryChance: 5
+  mythicChance: 10
+  epicChance: 15
+  rareChance: 30
+  commonChance: 40
+  legendaryLootCount: 13
+  mythicLootCount: 11
+  epicLootCount: 9
+  rareLootCount: 7
+  commonLootCount: 5
+
+notification:
+  sound: true
+  soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+  message: true
+  messageText:
+  - '&bАирДроп &7» &fПоявился %airType%&f!'
+  - '&bАирДроп &7» &fНаграда за открытие:'
+  - '%loot%'
+  - '&bАирДроп &7» &fКоординаты: &8[&6%xCord%&8; &6%zCord%&8]'
+  - '&bАирДроп &7» &cЗа убийство босса ваш клан'
+  - '&bАирДроп &7» &cполучит клановые &bКоины &cи &bОпыт'
+
+clans:
+  expReward: 200
+  pointsReward: 200
+  rewardMessage:
+  - '&bКланы &7» &aВаш клан получил &6%exp% Опыта&7, &6%points% Коинов'
+  - '&bКланы &7» &aЗа: &6Убийство босса'
+
+region:
+  allowedFlags:
+  - pvp
+  - damage-animals
+  denyFlags:
+  - fire-spread
+
+messages:
+  no-perm: '&bАирДроп &7» &cУ вас нет прав'
+  admin-usage:
+  - '&bАирДроп &7» &f/cloudairdrop reload'
+  - '&bАирДроп &7» &f/cloudairdrop start [common|rare|epic|mythic|legendary]'
+  - '&bАирДроп &7» &f/cloudairdrop stop'
+  - '&bАирДроп &7» &f/cloudairdrop add <common|rare|epic|mythic|legendary>'
+  reloaded: '&bАирДроп &7» &aКонфиг перезагружен'
+  started: '&bАирДроп &7» &aАирдроп запущен'
+  stopped: '&bАирДроп &7» &cАирдроп остановлен'
+  not-started: '&bАирДроп &7» &cАирдроп не запущен'
+  wrong-type: '&bАирДроп &7» &cНеверный тип аирдропа'
+  only-player: '&bАирДроп &7» &cКоманда доступна только от лица игрока'
+  editor-opened: '&bАирДроп &7» &aРедактор наград открыт'
+  editor-saved: '&bАирДроп &7» &aНаграды сохранены'
+  edit-title: Редактор %type%
+  activateAir: '&bАирДроп &7» &fИгрок &6%player% &fоткрыл аирдроп'
+  bossKilled: '&bАирДроп &7» &fИгрок &6%killer% &fубил босса'

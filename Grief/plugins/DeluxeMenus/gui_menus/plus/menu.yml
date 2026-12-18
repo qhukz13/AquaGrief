@@ -1,0 +1,175 @@
+menu_title: '%cloudapi_menu_plus%'
+open_command:
+- plus
+- aquaplus
+- sub
+- subscribe
+- subscription
+size: 54
+items:
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 4
+    display_name: '&6&lИнформация'
+    lore:
+    - ''
+    - ' &fПодписка &6AquaPlus &f- уникальная возможность '
+    - ' &fматериально &6помочь &fпроекту и получить много '
+    - ' &6крутых плюшек &fв обмен. '
+    - ''
+    - ' &fВсем подписчикам представляется &65 уникальных '
+    - ' &fбонусов, каждый из которых можно &6докупать по '
+    - ' &fцене &6ниже&f, чем в магазине. '
+    - ' &6Ознакомиться &fсо списком плюшек и докупить их '
+    - ' &fможно по предметам ниже. '
+    - ''
+    - ' &fОплата за подписку &6ежемесячная, &fвозможности '
+    - ' &fплюшек &6сбрасываются &fдо исходных &6каждый вайп. '
+    - ' &fПриобрести подписку можно в меню &6за аквики '
+    - ' &fнажав по предмету &6справа &7(&6&lОформить подписку&7) '
+    - ''
+  
+  plus_deny:
+    material: NAME_TAG
+    slot: 11
+    priority: 2
+    display_name: '&6&lСтатус подписки'
+    lore:
+    - ''
+    - ' &fСтатус подписки: %cloudplus_status% '
+    - ''
+    - '&fОформить подписку можно за &6аквики,'
+    - '&fиспользуя иконку справа'
+  
+  plus_allow:
+    material: NAME_TAG
+    slot: 11
+    priority: 1
+    display_name: '&6&lСтатус подписки'
+    lore:
+    - ''
+    - ' &fСтатус подписки: %cloudplus_status% '
+    - ' &fДо истечения: &6%cloudplus_time% '
+    - ''
+    - '&fНе забывайте &6продлевать &fподписку!'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'plus.active'
+  
+  buy:
+    material: BOOK
+    slot: 15
+    display_name: '&6&lОформить подписку'
+    lore:
+    - ''
+    - '&fДействует &6несколько &fпериодов'
+    - '&fподписки &6AquaPlus'
+    - ''
+    - '&6Нажмите &fдля просмотра &6подробной'
+    - '&6информации &fи оформления подписки'
+    click_commands:
+    - '[openguimenu] plus_buy' 
+  
+  bonus_unavailable:
+    material: NOTE_BLOCK
+    slot: 29
+    priority: 3
+    display_name: ' &6&l2 кейса с китами'
+    lore:
+    - ''
+    - ' &fВсе подписчики &6AquaPlus &fполучают '
+    - ' &62 бесплатных &fкейса с китами каждый '
+    - ' &fвайп &7(±каждый месяц) '
+    - ''
+    - ' &cВы &lне являетесь &cподписчиком AquaPlus '
+    - ' &cи не можете получить 2 кейса с китами. '
+    - ''
+  
+  bonus_available:
+    material: NOTE_BLOCK
+    slot: 29
+    priority: 2
+    display_name: ' &6&l2 кейса с китами'
+    lore:
+    - ''
+    - ' &fВсе подписчики &6AquaPlus &fполучают '
+    - ' &62 бесплатных &fкейса с китами каждый '
+    - ' &fвайп &7(±каждый месяц) '
+    - ''
+    - ' &fТак же, все подписчики &6AquaPlus &fмогут '
+    - ' &6докупать &fкейсы с китами по более '
+    - ' &fнизкой цене: &6&l15 &c&m99&6 аквиков '
+    - ''
+    - ' &fНажмите по предмету, если хотите '
+    - ' &6докупить &fкейсы с китами в кол-ве 2 шт. '
+    - ''
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'plus.active'
+    click_commands: 
+      - '[openguimenu] plus_buy_cases'  
+  
+  bonus_received:
+    material: NOTE_BLOCK
+    slot: 29
+    priority: 1
+    display_name: ' &6&l2 кейса с китами'
+    lore:
+    - ''
+    - ' &fВсе подписчики &6AquaPlus &fполучают '
+    - ' &62 бесплатных &fкейса с китами каждый '
+    - ' &fвайп &7(±каждый месяц) '
+    - ''
+    - ' &fТак же, все подписчики &6AquaPlus &fмогут '
+    - ' &6докупать &fкейсы с китами по более '
+    - ' &fнизкой цене: &6&l15 &c&m99&6 аквиков '
+    - ''
+    - ' &fНажмите по предмету, если хотите '
+    - ' &6докупить &fкейсы с китами в кол-ве 0 шт. '
+    - ''
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'plus.bonus.yes'
+  
+  clan_sale:
+    material: BLAZE_POWDER
+    slot: 30
+    display_name: ' &6&lСкидка 50% на создание клана'
+    lore:
+    - ''
+    - ' &fВсем подписчикам &6AquaPlus &fдаётся '
+    - ' &fскидка &650% &fна создание одного '
+    - ' &6собственного клана '
+    - ''
+    - ' &fКоманда для создания: &6&l/clan create '
+    - ''
+  
+  create_warps:
+    material: COMPASS
+    slot: 32
+    display_name: ' &6&lСоздание варпов'
+    lore:
+    - ''
+    - ' &fВсем подписчикам &6AquaPlus &fдаётся '
+    - ' &fправо на создание '
+    - ' &6собственного варпа '
+    - ''
+    - ' &fКоманда для создания: &6/setwarp '
+    - ''
+  
+  battlepass:
+    material: WRITABLE_BOOK
+    slot: 33
+    display_name: ' &6&lДополнительные награды'
+    lore:
+    - ''
+    - ' &fВсем подписчикам &6AquaPlus &fдоступны '
+    - ' &fдополнительные награды боевого пропуска '
+    - ''

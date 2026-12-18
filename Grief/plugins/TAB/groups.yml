@@ -1,0 +1,20 @@
+_DEFAULT_:
+  tabprefix: " %condition:voice_status% &f%rel_cloudapi_prefix% &7"
+  tagprefix: " %condition:voice_status% &f%rel_cloudapi_prefix% &7"
+  customtabname: "%displayname%"
+  tabsuffix: "&f%cloudplus_symbol%%cloudclans_clan_tab%"
+  tagsuffix: "&f%cloudplus_symbol%%cloudclans_clan_tab%"
+
+default:
+  tabprefix: " %condition:voice_status%&f%rel_cloudapi_default% &7"
+  tagprefix: " %condition:voice_status%&f%rel_cloudapi_default% &7"
+  customtabname: "%displayname%"
+  tabsuffix: "&f%cloudplus_symbol%%cloudclans_clan_tab%"
+  tagsuffix: "&f%cloudplus_symbol%%cloudclans_clan_tab%"
+
+youtube:
+  tabprefix: " %condition:voice_status% &f%rel_cloudapi_youtube% &7"
+  tagprefix: " %condition:voice_status% &f%rel_cloudapi_youtube% &7"
+  customtabname: "%displayname%"
+  tabsuffix: "&f%cloudplus_symbol%%cloudclans_clan_tab%"
+  tagsuffix: "&f%cloudplus_symbol%%cloudclans_clan_tab%"

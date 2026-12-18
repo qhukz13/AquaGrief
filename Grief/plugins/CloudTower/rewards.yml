@@ -1,0 +1,10 @@
+loot:
+  blue:
+    amount: "3-5"
+    items: {}
+  green:
+    amount: "5-9"
+    items: {}
+  red:
+    amount: "10-15"
+    items: {}

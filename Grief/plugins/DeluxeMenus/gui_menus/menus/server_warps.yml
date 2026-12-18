@@ -1,0 +1,122 @@
+menu_title: '%cloudapi_menu_server_warps%'
+size: 54
+items:
+  'casino':
+    display_name: '&7Варп &8- &6casino'
+    slot: 7
+    material: gold_nugget
+    lore:
+      - '&7Нажмите, чтобы перейти на &6/warp casino'
+    hide_attributes: true
+    click_commands:
+      - '[player] warp casino'
+      - '[close]'
+
+  'portals':
+    display_name: '&7Варп &8- &6portals'
+    slot: 10
+    material: end_portal_frame
+    lore:
+      - '&7Нажмите, чтобы перейти на &6/warp portals'
+    hide_attributes: true
+    click_commands:
+      - '[player] warp portals'
+      - '[close]'
+
+  'ah':
+    display_name: '&7Варп &8- &6ah'
+    slot: 5
+    material: sunflower
+    lore:
+      - '&7Нажмите, чтобы перейти на &6/warp ah'
+    hide_attributes: true
+    click_commands:
+      - '[player] warp ah'
+      - '[close]'
+
+  'mine':
+    display_name: '&7Варп &8- &6mine'
+    slot: 2
+    material: diamond_ore
+    lore:
+      - '&7Нажмите, чтобы перейти на &6/warp mine'
+    hide_attributes: true
+    click_commands:
+      - '[player] warp mine'
+      - '[close]'
+
+  'pvp':
+    display_name: '&7Варп &8- &6pvp'
+    slot: 12
+    material: netherite_sword
+    damage: 0
+    lore:
+      - '&7Нажмите, чтобы перейти на &6/warp pvp'
+    hide_attributes: true
+    click_commands:
+      - '[player] warp pvp'
+      - '[close]'
+
+  'end':
+    display_name: '&7Варп &8- &6end'
+    slot: 11
+    material: ender_eye
+    lore:
+      - '&7Нажмите, чтобы перейти на &6/warp end'
+    hide_attributes: true
+    click_commands:
+      - '[player] warp end'
+      - '[close]'
+
+  'farm':
+    display_name: '&7Варп &8- &6farm'
+    slot: 1
+    material: wheat
+    lore:
+      - '&7Нажмите, чтобы перейти на &6/warp farm'
+    hide_attributes: true
+    click_commands:
+      - '[player] warp farm'
+      - '[close]'
+
+  'case':
+    display_name: '&7Варп &8- &6case'
+    slot: 6
+    material: trapped_chest
+    lore:
+      - '&7Нажмите, чтобы перейти на &6/warp case'
+    hide_attributes: true
+    click_commands:
+      - '[player] warp case'
+      - '[close]'
+
+  'les':
+    display_name: '&7Варп &8- &6les'
+    slot: 4
+    material: oak_log
+    lore:
+      - '&7Нажмите, чтобы перейти на &6/warp les'
+    hide_attributes: true
+    click_commands:
+      - '[player] warp les':
+      - '[close]'
+
+  'fish':
+    display_name: '&7Варп &8- &6fish'
+    slot: 3
+    material: tropical_fish
+    lore:
+      - '&7Нажмите, чтобы перейти на &6/warp fish'
+    hide_attributes: true
+    click_commands:
+      - '[player] warp fish'
+      - '[close]'
+
+  'назад':
+    material: oak_door
+    model_data: 10004
+    slot: 49
+    display_name: '&eВ главное меню'
+    click_commands:
+      - '[openguimenu] warps'
+      - '[close]'

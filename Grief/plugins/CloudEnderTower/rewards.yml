@@ -1,0 +1,9 @@
+loot:
+  ender_tower_1:
+    amount: 3-5
+    shards: 1-3
+    items: {}
+  ender_tower_2:
+    amount: 5-9
+    shards: 2-5
+    items: {}

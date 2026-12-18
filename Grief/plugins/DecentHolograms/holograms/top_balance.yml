@@ -1,0 +1,32 @@
+location: world_spawn:6,500:74,783:-6,500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: Топ богачей на сервере <#fabc00>&l%cloudapi_grief%</#f85a28>
+    height: 0.6
+  - content: '%cloudtops_eco_1%'
+    height: 0.3
+  - content: '%cloudtops_eco_2%'
+    height: 0.3
+  - content: '%cloudtops_eco_3%'
+    height: 0.3
+  - content: '%cloudtops_eco_4%'
+    height: 0.3
+  - content: '%cloudtops_eco_5%'
+    height: 0.3
+  - content: '%cloudtops_eco_6%'
+    height: 0.3
+  - content: '%cloudtops_eco_7%'
+    height: 0.3
+  - content: '%cloudtops_eco_8%'
+    height: 0.3
+  - content: '%cloudtops_eco_9%'
+    height: 0.3
+  - content: '%cloudtops_eco_10%'
+    height: 0.3
+  actions: {}

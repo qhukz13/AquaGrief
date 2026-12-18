@@ -1,0 +1,28 @@
+menu_title: '%cloudapi_menu_warps%'
+open_command:
+  - warplist
+  - warp
+  - warps
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] menu'
+  
+  server:
+    material: COMMAND_BLOCK
+    slot: 21
+    display_name: '&6Серверные варпы'
+    click_commands:
+      - '[openguimenu] server_warps'
+  
+  donate:
+    material: DIAMOND
+    slot: 23
+    display_name: '&6Донатерские варпы'
+    click_commands:
+      - '[player] donatorwarps'

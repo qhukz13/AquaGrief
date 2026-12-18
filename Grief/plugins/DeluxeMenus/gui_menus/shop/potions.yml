@@ -1,0 +1,414 @@
+menu_title: '%cloudapi_menu_shop_potions%'
+open_command: ''
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+  
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7у администрации сервера'
+  
+  levitation_arrow:
+    display_name: '&f&oГравитационная стрела'
+    nbt_int: CustomPotionColor:15658476
+    slot: 33
+    material: TIPPED_ARROW
+    amount: 8
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&cЛевитация (0:01)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 99 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 99'
+    - '[console] cashback give %player_name% points 99'
+    - '[console] si give гравитационная_стрела 8 %player_name%'
+    - '[refresh]'
+  
+  arrow_frostbite:
+    display_name: '&bСтрела обморожения'
+    slot: 39
+    material: TIPPED_ARROW
+    nbt_int: CustomPotionColor:5860224
+    amount: 8
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&9Слепота (0:04)'
+    - '&9Стан (0:04)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 109 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 109
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 109'
+    - '[console] cashback give %player_name% points 109'
+    - '[console] si give стрела_обморожения 8 %player_name%'
+    - '[refresh]'
+  
+  arrow_storm:
+    display_name: '&b&lСтрела Бури'
+    slot: 40
+    material: TIPPED_ARROW
+    nbt_int: CustomPotionColor:6436427
+    amount: 8
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&4Тошнота &7(00:12)'
+    - '&4Регенирация &7(00:10)'
+    - '&4Слепота &7(00:12)'
+    - '&4Утомление &7(00:12)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 99 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 99'
+    - '[console] cashback give %player_name% points 99'
+    - '[console] si give стрела_бури 8 %player_name%'
+    - '[refresh]'
+  
+  clear_arrow:
+    display_name: '&f&lКлирик'
+    slot: 41
+    material: TIPPED_ARROW
+    nbt_int: CustomPotionColor:15658476
+    amount: 2
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&9Очищает все эффекты c врага'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 219 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 219'
+    - '[console] cashback give %player_name% points 219'
+    - '[console] clouditems give clear_arrow %player_name%'
+    - '[console] clouditems give clear_arrow %player_name%'
+    - '[refresh]'
+
+  
+  arrowdamageii:
+    display_name: '&fСтрела вреда'
+    slot: 29
+    material: TIPPED_ARROW
+    nbt_int: CustomPotionColor:4393481
+    amount: 32
+    item_flags:
+    item_flags: [HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+    - '&cМоментальный урон II'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 99 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 99'
+    - '[console] cashback give %player_name% points 99'
+    - '[console] give %player_name% arrowdamageii 32'
+    - '[refresh]'
+  
+  faster_wind:
+    display_name: '&f&lБыстрее ветра'
+    nbt_int: CustomPotionColor:15658476
+    slot: 30
+    material: POTION
+    item_flags: [HIDE_ENCHANTS, HIDE_ADDITIONAL_TOOLTIP]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+    - '&cЛевитация II (0:12)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 59 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 59
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 59'
+    - '[console] cashback give %player_name% points 59'
+    - '[console] si give быстрее_ветра 1 %player_name%'
+    - '[refresh]'
+  
+  razdor_potion:
+    display_name: '&4&lФлакон Раздора'
+    slot: 13
+    material: POTION
+    nbt_int: CustomPotionColor:9780818
+    item_flags: [HIDE_ENCHANTS, HIDE_ADDITIONAL_TOOLTIP]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+    - '&9Сила III (01:00)'
+    - '&9Медлительность (01:30)'
+    - '&9Регенерация (00:15)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 89 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 89
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 89'
+    - '[console] cashback give %player_name% points 89'
+    - '[console] si give флакон_раздора 1 %player_name%'
+    - '[refresh]'
+  
+  abyss_potion:
+    display_name: '&c&lЗелье Бездны'
+    slot: 21
+    material: POTION
+    nbt_int: CustomPotionColor:10452573
+    item_flags: [HIDE_ENCHANTS, HIDE_ADDITIONAL_TOOLTIP]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+    - '&9Сила III (00:45)'
+    - '&9Скорость III (00:45)'
+    - '&9Огнестойкость III (08:00)'
+    - '&9Отравление (00:45)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 119 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 119'
+    - '[console] cashback give %player_name% points 119'
+    - '[console] si give зелье_бездны 1 %player_name%'
+    - '[refresh]'
+  
+  
+  harmony_potion:
+    display_name: '&d&lЗелье Гармонии'
+    nbt_int: CustomPotionColor:14645616
+    slot: 32
+    material: POTION
+    item_flags: [HIDE_ENCHANTS, HIDE_ADDITIONAL_TOOLTIP]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+    - '&9Прибавка здоровья III (00:17)'
+    - '&9Регенерация III (00:17)'
+    - '&9Сопротивление (00:30)'
+    - '&9Медленное падение (00:30)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 79 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 79
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 79'
+    - '[console] cashback give %player_name% points 79'
+    - '[console] si give зелье_гармонии 1 %player_name%'
+    - '[refresh]'
+  
+  healer_potion:
+    display_name: '&d&lЗелье Целителя'
+    nbt_int: CustomPotionColor:7783935
+    slot: 22
+    material: POTION
+    item_flags: [HIDE_ENCHANTS, HIDE_ADDITIONAL_TOOLTIP]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+    - '&9Прибавка здоровья III (00:30)'
+    - '&9Скорость (01:20)'
+    - '&9Регенерация III (00:15)'
+    - '&9Усталость IV (00:15)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 69 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 69
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 69'
+    - '[console] cashback give %player_name% points 69'
+    - '[console] si give зелье_целителя 1 %player_name%'
+    - '[refresh]'
+  
+  random_potion:
+    display_name: '&b&lРандомное зелье'
+    slot: 23
+    material: POTION
+    item_flags: [HIDE_ENCHANTS, HIDE_ADDITIONAL_TOOLTIP]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+    - '&9Неизготавливаемое зелье'
+    - '&9&kРандомное зелье'
+    - '&9Дает 3 случайных эффекта'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 79 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 79
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 79'
+    - '[console] cashback give %player_name% points 79'
+    - '[console] clouditems give random_potion %player_name%'
+    - '[refresh]'
+
+  fault_potion:
+    display_name: '&5&lЗелье Разлома'
+    nbt_int: CustomPotionColor:8158049
+    slot: 31
+    material: POTION
+    item_flags: [HIDE_ENCHANTS, HIDE_ADDITIONAL_TOOLTIP]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+    - '&9Огнестойкость (10:00)'
+    - '&9Невидимость (04:00)'
+    - '&9Голод IV (00:30)'
+    - '&9Сила (01:30)'
+    - '&9Скорость (01:30)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 69 &f%cloudapi_really%'
+    - ''
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 69
+          deny_commands:
+          - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+          - '[message] &bАквики &7» &fПополнить баланс может администрация сервера' 
+    click_commands:
+    - '[message] &bАквики &7» &fУспешная покупка!'
+    - '[console] rubles take %player_name% 69'
+    - '[console] cashback give %player_name% points 69'
+    - '[console] si give зелье_разлома 1 %player_name%'
+    - '[refresh]'

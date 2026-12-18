@@ -1,0 +1,77 @@
+schedule:
+  timezone: "Europe/Moscow"
+  monday:
+    - "19:30"
+  tuesday:
+    - "19:30"
+  wednesday:
+    - "19:30"
+  thursday:
+    - "19:30"
+  friday:
+    - "19:30"
+  saturday:
+    - "19:30"
+  sunday:
+    - "19:30"
+
+settings:
+  world: "world"
+  x-radius: 4000
+  z-radius: 4000
+  points-bank: 1000
+  points-for-standing: 1
+  region-radius: 35
+  capture-update-seconds: 1
+
+schematics:
+  name: "mascot.schem"
+  sink-into-ground: 0
+  offset-y: 0
+
+rewards:
+  clan-exp: 50
+  clan-points: 50
+
+region:
+  allow-flags: []
+  deny-flags:
+    - "mob-spawning"
+
+bossbars:
+  enabled: true
+  update-seconds: 5
+  started:
+    color: "BLUE"
+    style: "SOLID"
+    name: "&6Талисман: &f%xCord% %zCord% &8| &6Лидер: &f%leader% &8| &6Очки: &f%bank%"
+
+messages:
+  no-perm: "&bТалисман &7» &cУ вас нет прав"
+  admin-usage:
+    - "&bТалисман &7» &f/cloudmascot start"
+    - "&bТалисман &7» &f/cloudmascot stop"
+    - "&bТалисман &7» &f/cloudmascot reload"
+  started: "&bТалисман &7» &aИвент запущен"
+  stopped: "&bТалисман &7» &cИвент остановлен"
+  already-started: "&bТалисман &7» &cИвент уже запущен"
+  not-started: "&bТалисман &7» &cИвент не запущен"
+  reloaded: "&bТалисман &7» &aКонфиг перезагружен"
+  no-leader-placeholder: "&c&lНет Лидера"
+  action-bar: "&fОчки захвата талисмана: &6%bank%&8/&6%max_bank%"
+  event-start:
+    - "&bТалисман &7» &fПоявился талисман!"
+    - "&bТалисман &7» &fКоординаты талисмана &6%x% %z%"
+    - "&bТалисман &7» &fКланы получают очки захвата талисмана за:"
+    - "&bТалисман &7» &fНахождение на талисмане"
+    - "&bТалисман &7» &fУбийства членов другого клана"
+    - "&bТалисман &7» &cТоп 3 клана получат клановые &bКоины &cи &bОпыт"
+  event-win:
+    - "&bТалисман &7» &fКлан &6%leader% &fзахватил талисман!"
+    - "&bТалисман &7» &fСтатистика клана:"
+    - "&bТалисман &7» &fЗахват территории: &6%clanReward%"
+    - "&bТалисман &7» &fУбийств: &6%kills%"
+    - "&bТалисман &7» &fСмертей: &6%deaths%"
+  clan-reward:
+    - "&bКланы &7» &aВаш клан получил &6%exp% Опыта&7, &6%points% Коинов"
+    - "&bКланы &7» &aЗа: &6Захват талисмана"

@@ -1,0 +1,32 @@
+location: world_spawn:-39,500:77,000:6,500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: Топ по &bЕLO &fна сервере <#fabc00>&lAquaGrief</#f85a28>
+    height: 0.6
+  - content: '%cloudtops_elo_1%'
+    height: 0.3
+  - content: '%cloudtops_elo_2%'
+    height: 0.3
+  - content: '%cloudtops_elo_3%'
+    height: 0.3
+  - content: '%cloudtops_elo_4%'
+    height: 0.3
+  - content: '%cloudtops_elo_5%'
+    height: 0.3
+  - content: '%cloudtops_elo_6%'
+    height: 0.3
+  - content: '%cloudtops_elo_7%'
+    height: 0.3
+  - content: '%cloudtops_elo_8%'
+    height: 0.3
+  - content: '%cloudtops_elo_9%'
+    height: 0.3
+  - content: '%cloudtops_elo_10%'
+    height: 0.3
+  actions: {}

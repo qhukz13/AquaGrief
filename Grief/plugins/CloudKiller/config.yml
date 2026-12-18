@@ -1,0 +1,53 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  orderDatabase: "data"
+
+menuName: "%cloudapi_menu_killer%"
+
+offerHead:
+  - '    &c&lРазыскивается: &7%victim%&c&l!    '
+  - ''
+  - ''
+  - '   &aНаграда за голову:   '
+  - '    &6%salary% &8(&7%killer%&8)    '
+  - ''
+
+infoDesc:
+  - ' &fЗакажи убийство игрока! '
+  - '   &6/killer (Игрок) (Сумма)   '
+  - ''
+  - '  &7Игрок, который убьет  '
+  - '  &7Заказанного игрока  '
+  - '  &7Получит все вашу сумму!  '
+  - ''
+
+messages:
+  no-perm: '&bКиллер &7» &cУ вас нет прав'
+  admin-usage: '&bКиллер &7» &f/cloudkiller reload'
+  reloaded: '&bКиллер &7» &aКонфиг перезагружен'
+  help:
+    - '&bКиллер &7» &6/killer &8- &fОткрыть меню'
+    - '&bКиллер &7» &6/killer (Игрок) (Сумма) &8- &fНазначить награду за голову'
+  order-created: '&bКиллер &7» &fЗаказ на игрока был создан'
+  order-updated: '&bКиллер &7» &fВы увеличили награду за &6{victim} &fдо &6{reward}'
+  order-broadcast:
+    - '&bКиллер &7» &fИгрок &6{killer} &fназначил награду &6{reward} &fза убийство игрока &6{victim}'
+  order-completed:
+    - '&bКиллер &7» &fИгрок &6{killer} &fубил игрока &6{victim} &fи получил &6{reward}'
+  player-leave:
+    - '&bКиллер &7» &cИгрок &6{player} &cвышел из сети! Заказ заморожен до его входа!'
+  player-join:
+    - '&bКиллер &7» &fИгрок &6{player} &fвернулся на сервер! Заказ снова активен!'
+  player-offline: '&bКиллер &7» &cИгрок не найден'
+  min-reward: '&bКиллер &7» &cМинимальная сумма вознаграждения: &610000'
+  not-enough-money: '&bКиллер &7» &cНедостаточно средств'
+  invalid-amount: '&bКиллер &7» &cНеверно указана сумма награды'
+  menu-full: '&bКиллер &7» &cДостигнуто максимальное количество заказов, подождите пока места освободятся!'
+  cannot-order-self: '&bКиллер &7» &cНельзя заказать самого себя!'
+  economy-unavailable: '&bКиллер &7» &cЭкономика недоступна'
+  database-error: '&bКиллер &7» &cНе удалось сохранить заказ'
+  only-player: '&bКиллер &7» &cКоманда доступна только игроку'

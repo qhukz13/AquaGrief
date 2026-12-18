@@ -1,0 +1,70 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &efarm"
+    slot: 26
+    material: WRITTEN_BOOK
+    
+  farm_ball:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWFmMzI4Yzg3YjA2ODUwOWFjYTk4MzRlZmFjZTE5NzcwNWZlNWQ0ZjA4NzE3MzFiN2IyMWNkOTliOWZkZGMifX19
+    slot: 24
+    display_name: '&a&lШар огородника'
+    lore:
+      - '&7Удача III (На растения)'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&9Выращивает растения вокруг вас'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efarm'
+      - '&eНажмите для просмотра'
+  
+  sweet_berries:
+    material: SWEET_BERRIES
+    slot: 11
+  
+  melon_slice:
+    material: MELON_SLICE
+    slot: 12
+  
+  chorus_fruit:
+    material: CHORUS_FRUIT
+    slot: 13
+  
+  beetroot:
+    material: BEETROOT
+    slot: 20
+  
+  cookie:
+    material: COOKIE
+    slot: 22
+  
+  potato:
+    material: POTATO
+    slot: 29
+  
+  carrot:
+    material: CARROT
+    slot: 30
+  
+  cake:
+    material: CAKE
+    slot: 31
+  
+  bubble_coral:
+    display_name: '&5Осколок Энда'
+    material: BUBBLE_CORAL
+    model_data: 100
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    slot: 21

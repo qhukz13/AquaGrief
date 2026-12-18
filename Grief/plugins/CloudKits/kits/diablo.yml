@@ -1,0 +1,267 @@
+name: diablo
+cooldown: 7d
+permission: cloudkits.kit.diablo
+items:
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_sword
+    count: 1
+    components:
+      minecraft:unbreakable: '{}'
+      minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Фростморн",underlined:0b}],text:""}'
+      minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:sharpness":6,"minecraft:unbreaking":3}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_axe
+    count: 1
+    components:
+      minecraft:repair_cost: '3'
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:fortune":3,"minecraft:unbreaking":3,"minecraft:vanishing_curse":1}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_pickaxe
+    count: 1
+    components:
+      minecraft:repair_cost: '15'
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:unbreaking":3}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_shovel
+    count: 1
+    components:
+      minecraft:repair_cost: '3'
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:unbreaking":3}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:bow
+    count: 1
+    components:
+      minecraft:enchantments: '{"minecraft:flame":1,"minecraft:infinity":1,"minecraft:mending":1,"minecraft:power":5,"minecraft:punch":2,"minecraft:unbreaking":2}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:potion
+    count: 1
+    components:
+      minecraft:potion_contents: '{custom_color:15470601,custom_effects:[{duration:2400,id:"minecraft:speed",show_icon:0b,show_particles:0b},{duration:2400,id:"minecraft:strength",show_icon:0b,show_particles:0b},{duration:16000,id:"minecraft:fire_resistance",show_icon:0b,show_particles:0b}]}'
+      minecraft:custom_name: '{bold:1b,color:"red",italic:0b,obfuscated:0b,strikethrough:0b,text:"Паучья
+        Сила",underlined:0b}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:golden_apple
+    count: 32
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:golden_carrot
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:ender_pearl
+    count: 16
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:arrow
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:tipped_arrow
+    count: 64
+    components:
+      minecraft:potion_contents: '{potion:"minecraft:strong_harming"}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:tipped_arrow
+    count: 64
+    components:
+      minecraft:potion_contents: '{potion:"minecraft:strong_harming"}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:tipped_arrow
+    count: 2
+    components:
+      minecraft:lore: '[{extra:[{bold:0b,color:"blue",italic:0b,obfuscated:0b,strikethrough:0b,text:"Очищает
+        все эффекты c врага",underlined:0b}],text:""}]'
+      minecraft:potion_contents: '{custom_color:16777215}'
+      minecraft:tooltip_display: '{hidden_components:["minecraft:charged_projectiles","minecraft:firework_explosion","minecraft:block_state","minecraft:block_entity_data","minecraft:bees","minecraft:bundle_contents","minecraft:instrument","minecraft:pot_decorations","minecraft:written_book_content","minecraft:potion_contents","minecraft:banner_patterns","minecraft:container_loot","minecraft:fireworks","minecraft:map_id","minecraft:painting/variant","minecraft:jukebox_playable","minecraft:tropical_fish/pattern","minecraft:container"]}'
+      minecraft:custom_name: '{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Клирик",underlined:0b}],text:""}'
+      minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"clear_arrow"}}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:ghast_tear
+    count: 1
+    components:
+      minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Уменьшает
+        урона от кристаллов на ",underlined:0b},{color:"gold",italic:0b,text:"20%"}],text:""},"",{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Одновременно
+        работает только одна аура!",underlined:0b}],text:""}]'
+      minecraft:custom_name: '{extra:[{bold:0b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Аура
+        Защиты От Кристаллов",underlined:0b}],text:""}'
+      minecraft:custom_data: '{PublicBukkitValues:{"cloudauras:cloudauras-item":"crystal_protection_aura"}}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:ender_pearl
+    count: 16
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:red_shulker_box
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:red_wool
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:red_stained_glass
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:obsidian
+    count: 32
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:end_crystal
+    count: 16
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:red_shulker_box
+    count: 1
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:red_terracotta
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:red_concrete
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:potion
+    count: 1
+    components:
+      minecraft:potion_contents: '{custom_color:16777215,custom_effects:[{duration:240,id:"minecraft:levitation",show_icon:1b}]}'
+      minecraft:custom_name: '{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Быстрее
+        ветра",underlined:0b}],text:""}'
+      minecraft:custom_data: '{"rw_item:id":"levi_potion"}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:chorus_fruit
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:heart_of_the_sea
+    count: 2
+    components:
+      minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При
+        нажатии ПКМ:",underlined:0b}],text:""},{extra:[{bold:0b,color:"blue",italic:0b,obfuscated:0b,strikethrough:0b,text:"Ставит
+        ловушку вокруг игрока",underlined:0b}],text:""}]'
+      minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Ловушка",underlined:0b}],text:""}'
+      minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+      minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"trap","cloudshards:ball_meta":"trap","cloudshards:trap_ball":''""''}}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:enchanted_golden_apple
+    count: 2
+    schema_version: 1
+  armor:
+    helmet:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-616224965,1859996591,-1691798990,-735984518],properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTY4Y2NhZDg1MWI3ZGQ2YzJmY2VhNzcyNGI5MGEyMmE5ZGQ0MDFlN2MwMzQwZDRmOWE5NTJjMjQ4N2IzOWE1YyJ9fX0="}]}'
+        minecraft:attribute_modifiers: '[{amount:20.0d,id:"aquagrief:jack_health",operation:"add_value",slot:"head",type:"minecraft:max_health"},{amount:0.01d,id:"aquagrief:jack_speed",operation:"add_value",slot:"head",type:"minecraft:movement_speed"}]'
+        minecraft:lore: '[{color:"gray",italic:0b,text:"Защита IV"},{color:"red",italic:0b,text:"Проклятие
+          утраты"},{italic:0b,text:""},{color:"gray",italic:0b,text:"При экипировке
+          в голове:"},{color:"blue",italic:0b,text:" +20 Макс. здоровье"},{color:"blue",italic:0b,text:"
+          +0.01 Скорость передвижения"}]'
+        minecraft:custom_name: '{bold:1b,color:"gold",italic:0b,text:"Голова Джека"}'
+        minecraft:enchantments: '{"minecraft:protection":4}'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers"]}'
+      schema_version: 1
+    chestplate:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:netherite_chestplate
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+        minecraft:custom_data: '{PublicBukkitValues:{}}'
+      schema_version: 1
+    leggings:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:netherite_leggings
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+      schema_version: 1
+    boots:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:netherite_boots
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:depth_strider":3,"minecraft:feather_falling":2,"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+      schema_version: 1
+  offhand:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:player_head
+    count: 1
+    components:
+      minecraft:profile: '{id:[I;-1321562133,-2047457180,-1573515618,539782460],properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODI4N2IzOTdkYWY5NTE2YTBiZDc2ZjVmMWI3YmY5Nzk1MTVkZjNkNWQ4MzNlMDYzNWZhNjhiMzdlZTA4MjIxMiJ9fX0="}]}'
+      minecraft:attribute_modifiers: '[{amount:2.0d,id:"aquagrief:diablo_damage",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:7.0d,id:"aquagrief:diablo_health",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:3.0d,id:"aquagrief:diablo_toughness",operation:"add_value",slot:"offhand",type:"minecraft:armor_toughness"}]'
+      minecraft:lore: '[{color:"red",italic:0b,text:"Проклятие утраты"},{italic:0b,text:""},{color:"gray",italic:0b,text:"При
+        экипировке в левой руке:"},{color:"blue",italic:0b,text:" +2 Урон атаки"},{color:"blue",italic:0b,text:"
+        +7 Макс. здоровье"},{color:"blue",italic:0b,text:" +3 Прочность брони"}]'
+      minecraft:tooltip_display: '{hidden_components:["minecraft:attribute_modifiers"]}'
+      minecraft:custom_name: '{bold:1b,color:"dark_red",italic:0b,text:"Шар Диабло"}'
+      minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"diablo","cloudshards:diablo_ball":""}}'
+    schema_version: 1
+claim-access-line: '&fДоступен &aвсем'

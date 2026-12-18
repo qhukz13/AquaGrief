@@ -1,0 +1,54 @@
+main_settings:
+  serializer: LEGACY
+  rtp_command: 'rtp'
+  rtp_aliases: []
+  rtp_tab_complete: false
+  default_channel: 'default'
+  papi_support: true
+  enable_metrics: false
+  update_checker: false
+  proxy:
+    enabled: false
+    server_id: 'server1'
+
+channels:
+  default:
+    file: 'default.yml'
+  near:
+    file: 'near.yml'
+  far:
+    file: 'far.yml'
+
+messages:
+  prefix: '&bРтп &7»'
+  no_perms: '%prefix% &cУ вас не достаточно прав на использование данного вида телепортации'
+  invalid_world: '%prefix% &fВы не можете использовать данный канал рандомной телепортации в этом мире.'
+  not_enough_players: '%prefix% &fДля работы этой функции необходимо минимум &a3 игрока &fонлайн'
+  not_enough_money: '%prefix% &cУ вас не достаточно денег чтобы телепортироваться по данному каналу. Стоимость: &6%required% монет.'
+  not_enough_hunger: '%prefix% &cУ вас не достаточно очков голода чтобы телепортироваться по данному каналу. Необходимо: &6%required%.'
+  not_enough_experience: '%prefix% &cУ вас не достаточно очков опыта чтобы телепортироваться по данному каналу. Необходимо: &6%required%.'
+  cooldown: '%prefix% &fПожалуйста, подождите &6%time% &fдо повторного использования команды'
+  moved_on_teleport: '%prefix% &cВы двинулись! Телепортация отменена.'
+  teleported_on_teleport: '%prefix% &cВы телепортировались в процессе РТП! Телепортация отменена.'
+  damaged_on_teleport: '%prefix% &cВы получили урон! Телепортация отменена.'
+  damaged_other_on_teleport: '%prefix% &cВы нанесли урон! Телепортация отменена.'
+  fail_to_find_location: '%prefix% &6Не удалось подобрать необходимую локацию. Попробуйте снова позже!'
+  incorrect_channel: '%prefix% &cУказанного канала рандомной телепортации не существует!'
+  channel_not_specified: '%prefix% &cВам необходимо указать канал рандомной телепортации!'
+  canceled: '%prefix% &aТелепортация отменена!'
+  placeholders:
+    no_cooldown: 'кулдаун отсутствует'
+    no_value: 'отсутствует'
+    time:
+      hours: ' часов'
+      minutes: ' минут'
+      seconds: ' секунд'
+  admin:
+    reload: '%prefix% &aКонфиг перезагружен'
+    unknown_argument: '%prefix% &cВы ввели недопустимы(й/е) аргумент(ы) к команде!'
+    player_not_found: '%prefix% &cУказанный игрок не найден!'
+    admin_help: |-
+      %prefix% Помощь по админ.командам.
+      &a/rtp admin reload &f- перезагрузить плагин
+      &a/rtp admin forceteleport <игрок> <канал> &8<force> &f- телепортировать игрока по указанному каналу
+  

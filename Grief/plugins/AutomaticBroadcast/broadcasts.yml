@@ -1,0 +1,70 @@
+# Use this document to configure the messages of your AutomaticBroadcast Plugin.
+# If you require any assistance with the plugin, please contact me on discord (https://discord.io/AnimalPlugins).
+#   _____     _                 _   _     _____               _             _
+#  |  _  |_ _| |_ ___ _____ ___| |_|_|___| __  |___ ___ ___ _| |___ ___ ___| |_
+#  |     | | |  _| . |     | .'|  _| |  _| __ -|  _| . | .'| . |  _| .'|_ -|  _|
+#  |__|__|___|_| |___|_|_|_|__,|_| |_|___|_____|_| |___|__,|___|___|__,|___|_|
+#
+# Placeholders:
+# Use '&' to use the basic minecraft color code.
+# The plugin also supports hex colors : '&#123456'
+# To center a message line, put '[centered]' at its start.
+# To create color gradients, you can use : https://rgb.birdflop.com/
+# >> -> Changes automatically to the double arrow character.
+# AutomaticBroadcast also supports PlaceHolderAPI placeholders (make sure the extension(s) you need are downloaded!)
+# Please refer to PAPI's wiki : https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
+
+# The broadcasts that will be displayed automatically.
+broadcasts:
+  1:
+    messages:
+      - ""
+      - " &#00E5FF%cloudapi_scoreboard_1% &fДобро пожаловать на &b&lAquaGrief&f!"
+      - " &#14CBFF%cloudapi_scoreboard_2% &fВсе возможности сервера собраны в меню: &b/menu"
+      - ""
+    hover:
+      - ""
+    click: ""
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  2:
+    messages:
+      - ""
+      - " &#00E5FF%cloudapi_scoreboard_1% &fНе знаете, с чего начать?"
+      - " &#14CBFF%cloudapi_scoreboard_1% &fВозьмите стартовый набор: &b/kit"
+      - " &#28B2FF%cloudapi_scoreboard_2% &fи отправляйтесь в случайную точку: &b/rtp"
+      - ""
+    hover:
+      - ""
+    click: ""
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  3:
+    messages:
+      - ""
+      - " &#00E5FF%cloudapi_scoreboard_1% &fНикому не сообщайте свой пароль!"
+      - " &#14CBFF%cloudapi_scoreboard_1% &fАдминистрация &b&lникогда &fего не спрашивает."
+      - " &#28B2FF%cloudapi_scoreboard_2% &fСменить пароль: &b/cp &fв лобби"
+      - ""
+    hover:
+      - ""
+    click: ""
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  4:
+    messages:
+      - ""
+      - " &#00E5FF%cloudapi_scoreboard_1% &fЗаметили нарушителя?"
+      - " &#14CBFF%cloudapi_scoreboard_2% &fОтправьте жалобу: &b/report"
+      - ""
+    hover:
+      - ""
+    click: ""
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  5:
+    messages:
+      - ""
+      - " &#00E5FF%cloudapi_scoreboard_1% &fВыполняйте задания боевого пропуска"
+      - " &#14CBFF%cloudapi_scoreboard_2% &fи получайте награды: &b/battlepass"
+      - ""
+    hover:
+      - ""
+    click: ""
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP

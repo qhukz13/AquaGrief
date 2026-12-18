@@ -1,0 +1,18 @@
+debug-enabled: false
+view-distance: 32
+storage-type: YAML
+auto-save-interval: 300
+line-spacing: 0.3
+look-property-distance: 10.0
+tab-hide-delay: 60
+tab-display-name: ZNPC[{id}]
+fake-enforce-secure-chat: false
+hologram-view-distance: 32
+database-config:
+  port: 3306
+  host: localhost
+  password: password
+  username: znpcsplus
+  use-ssl: false
+  database-name: znpcsplus
+disable-skin-fetcher-warnings: false

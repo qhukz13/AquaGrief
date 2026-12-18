@@ -1,0 +1,87 @@
+settings:
+  staff-bypass: true
+  teleport-warnings:
+    - 15
+    - 10
+    - 5
+    - 3
+    - 2
+    - 1
+
+spawn:
+  world: 'world_spawn'
+  x: -29.5
+  y: 71.0
+  z: 0.5
+  yaw: 90.0
+  pitch: 0.0
+
+game:
+  play_time: 300
+  time_left: 15
+
+rooms:
+  room_1:
+    room:
+      pos1:
+        world: 'world_spawn'
+        x: -26
+        y: 73
+        z: -17
+      pos2:
+        world: 'world_spawn'
+        x: -20
+        y: 79
+        z: -5
+    door:
+      block: LIGHT_GRAY_STAINED_GLASS
+      pos1:
+        world: 'world_spawn'
+        x: -25
+        y: 73
+        z: -5
+      pos2:
+        world: 'world_spawn'
+        x: -21
+        y: 78
+        z: -5
+  room_2:
+    room:
+      pos1:
+        world: 'world_spawn'
+        x: -26
+        y: 73
+        z: 5
+      pos2:
+        world: 'world_spawn'
+        x: -20
+        y: 79
+        z: 17
+    door:
+      block: LIGHT_GRAY_STAINED_GLASS
+      pos1:
+        world: 'world_spawn'
+        x: -25
+        y: 73
+        z: 5
+      pos2:
+        world: 'world_spawn'
+        x: -21
+        y: 78
+        z: 5
+
+messages:
+  join: '&bAquaGrief &7» &fВы вошли в PVP кабинку'
+  exit: '&bAquaGrief &7» &fВы покинули PVP кабинку'
+  busy: '&bAquaGrief &7» &fКабинка занята'
+  start: '&bAquaGrief &7» &fPVP началось'
+  info: '&bAquaGrief &7» &fPVP закончится через &6{time} &fсек.'
+  win: '&bAquaGrief &7» &fВы выиграли своего оппонента'
+  lose: '&bAquaGrief &7» &fВы проиграли своему оппоненту'
+  draw: '&bAquaGrief &7» &fВремя вышло! Ничья'
+  teleport: '&bAquaGrief &7» &fУ вас осталось &6{time} &fсек, чтобы подобрать ресурсы'
+  opponent-left: '&bAquaGrief &7» &fВаш оппонент сбежал, вы победили'
+  third-player: '&bAquaGrief &7» &fКомната уже заполнена'
+  no-perm: '&bAquaGrief &7» &cУ вас нет прав'
+  admin-usage: '&bAquaGrief &7» &f/cloudpvproom reload'
+  reloaded: '&bAquaGrief &7» &aКонфиг перезагружен'

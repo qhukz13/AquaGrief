@@ -1,0 +1,266 @@
+menu_title: '%cloudapi_menu_crafts%'
+open_command: 
+  - рецепты
+  - recipes
+  - crafts
+register_command: true
+size: 54
+items:
+  back:
+    display_name: '&cЗакрыть'
+    slot: 49
+    material: BARRIER
+    click_commands:
+      - '[close]'
+
+  witch_brewing_stand_3:
+    display_name: '&fЗельеварка ведьмы &63 уровня'
+    slot: 1
+    material: BREWING_STAND
+    lore:
+      - '&7Скорость варки &610 сек'
+      - '&7Тратит в &63 раза больше порошка'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &ealch'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_witch_brewing_stand'
+
+  faster_wind:
+    display_name: '&f&lБыстрее ветра'
+    slot: 2
+    material: POTION
+    nbt_int: CustomPotionColor:15658476
+    item_flags: [HIDE_ENCHANTS, HIDE_ADDITIONAL_TOOLTIP]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&cЛевитация II (0:12)'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &ealch'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_faster_wind'
+  
+  clear_arrow:
+    display_name: '&f&lКлирик'
+    slot: 3
+    amount: 2
+    material: TIPPED_ARROW
+    nbt_int: CustomPotionColor:15658476
+    item_flags: [HIDE_ENCHANTS, HIDE_ADDITIONAL_TOOLTIP]
+    lore:
+      - '&9Очищает все эффекты c врага'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &ealch'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_clear_arrow'
+
+  speed_pickaxe:
+    display_name: '&9&lКирка Каменщика'
+    slot: 4
+    material: NETHERITE_PICKAXE
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&7Эффективность X'
+      - '&7Прочность III'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &emine'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_speed_pickaxe'
+
+  super_shears:
+    display_name: '&6&lСупер Ножницы &7- &63 &7использований'
+    slot: 5
+    material: SHEARS
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&7Эффективность 25'
+      - '&7Этими ножницами можно &6ломать &7спавнера'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &emine'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_super_shears'
+
+  lucky_pickaxe:
+    display_name: '&5&lВезунчик'
+    slot: 6
+    material: NETHERITE_PICKAXE
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&7Удача V'
+      - '&7Починка '
+      - '&7Прочность III'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &emine'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_lucky_pickaxe'
+
+  trap:
+    display_name: '&b&lЛовушка'
+    slot: 7
+    material: HEART_OF_THE_SEA
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7При нажатии ПКМ:'
+      - '&9Ставит ловушку вокруг игрока'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efish'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_trap'
+
+  anti_fly:
+    display_name: '&5Анти Полет'
+    slot: 10
+    material: FIREWORK_STAR
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&9Запрещает полеты в радиусе 16 блоков'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efish'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_anti_fly'
+
+  farm_sword:
+    display_name: '&6&lФарм Меч'
+    slot: 11
+    material: NETHERITE_SWORD
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&7Добыча V'
+      - '&7Прочность V'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efish'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_farm_sword'
+
+  farm_ball:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWFmMzI4Yzg3YjA2ODUwOWFjYTk4MzRlZmFjZTE5NzcwNWZlNWQ0ZjA4NzE3MzFiN2IyMWNkOTliOWZkZGMifX19
+    slot: 12
+    display_name: '&a&lШар огородника'
+    lore:
+      - '&7Удача III (На растения)'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&9Выращивает растения вокруг вас'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efarm'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_farm_ball'
+
+  spawner:
+    material: SPAWNER
+    slot: 13
+    display_name: '&fРассадник'
+    lore:
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efarm'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_spawner'
+
+  combination_furnace:
+    material: FURNACE
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 14
+    display_name: '&5Комбинированая Печь'
+    lore:
+      - '&7Имеет &6100% &7шанс удвоить ресурс'
+      - '&7Работает на &630% &7быстрее'
+      - '&7Потребляет &cочень много &7топлива'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efarm'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_combination_furnace'
+
+  sekira:
+    display_name: '&6&lСекира'
+    slot: 15
+    material: netherite_axe
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&7Эффективность X'
+      - '&7Удача III'
+      - '&7Прочность III'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &ewood'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_sekira'
+
+  woodcutter:
+    material: ENCHANTED_BOOK
+    slot: 16
+    display_name: '&eЧародейская книга'
+    lore:
+      - '&7Лесник'
+      - ''      
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &ewood'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_woodcutter'
+
+  kratos_axe:
+    display_name: '&c&lТопор Кратоса'
+    slot: 19
+    material: netherite_axe
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&7Заговор огня II'
+      - '&7Острота VI'
+      - '&7Прочность III'
+      - ''
+      - '&7Когда в руке'
+      - '&cЗамедление II'
+      - ''      
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &ewood'
+      - '&eНажмите для просмотра'
+    click_commands:
+      - '[openguimenu] craft_kratos_axe'

@@ -1,0 +1,84 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+
+settings:
+  limit: 3
+  restricted-worlds:
+    - world_boss
+    - world_spawn
+    - world_duels
+    - world_siege
+    - world_nether
+    - world_the_end
+  server-warps:
+    - case
+    - casino
+    - end
+    - farm
+    - fish
+    - les
+    - mine
+    - portals
+    - pvp
+    - ah
+    - wood
+
+menu:
+  main:
+    size: 54
+    name: '%cloudapi_menu_donatorwarps%'
+    warps:
+      name: '&7Варп &8- &6{name}'
+      material: 'CHEST'
+      description:
+        - ''
+        - ' &7Владелец: &6{owner} '
+        - ' &7Истекает через: &6{time} '
+        - ''
+        - ' &7Нажми, чтобы перейти на &6/warp {name} '
+    back:
+      name: '&eВ главное меню'
+      material: 'OAK_DOOR'
+      model_data: 10004
+      command_on_click: 'dm open warps {player}'
+    previous:
+      name: '&6Предыдущая страница'
+      material: 'ARROW'
+      model_data: 10002
+    next:
+      name: '&6Следующая страница'
+      material: 'ARROW'
+      model_data: 10003
+  confirm:
+    size: 54
+    name: '%cloudapi_menu_warp_accept%'
+    items:
+      confirm:
+        name: '&aТелепортироваться'
+        material: 'EMERALD_BLOCK'
+      cancel:
+        name: '&cНе телепортироваться'
+        material: 'REDSTONE_BLOCK'
+
+messages:
+  no-permission: '&bВарпы &7» &cУ вас нет прав'
+  admin-usage: '&bВарпы &7» &f/cloudwarps reload'
+  reloaded: '&bВарпы &7» &aКонфиг перезагружен'
+  warp-set: '&bВарпы &7» &fВарп &6{name} &fсоздан на &6{days} &fдней'
+  warp-deleted: '&bВарпы &7» &fВарп &6{name} &fудален'
+  warp-not-owner: '&bВарпы &7» &cВы не можете удалить данный варп'
+  warp-name-exists: '&bВарпы &7» &cДанный варп уже существует'
+  warp-expired: '&bВарпы &7» &fВаш варп &6{name} &fистек и был удален'
+  no-permission-setwarp: '&bПодписка &7» &fЭта функция доступна только подписчикам ReallyPlus'
+  no-permission-delwarp: '&bВарпы &7» &fУ вас нет прав на удаление варпа'
+  provide-warp-name: '&bВарпы &7» &cУкажите название варпа'
+  warp-does-not-exist: '&bВарпы &7» &fВарпа с таким именем не существует'
+  warp-teleported: '&bВарпы &7» &fВы телепортированы на варп &6{name}'
+  invalid-location: '&bВарпы &7» &cНельзя создать варп в воздухе, воде или лаве'
+  restricted-world: '&bВарпы &7» &cВ данном мире нельзя установить варп'
+  warp-limit-reached: '&bВарпы &7» &cЛимит на установку варпов: {limit} шт.'

@@ -1,0 +1,16 @@
+settings:
+  world: 'world'
+
+menus:
+  warning-title: '&4&lВНИМАНИЕ!'
+  pvp-title: '&0&lPVP &6» &8Ожидание...'
+  head-lore:
+    - ''
+    - '&cНажмите, чтобы начать PVP'
+    - ''
+
+messages:
+  no-perm: '&b&lPVP &7» &cУ вас нет прав'
+  admin-usage: '&b&lPVP &7» &f/cloudpvp reload'
+  reloaded: '&b&lPVP &7» &aКонфиг перезагружен'
+  self-pvp: '&b&lPVP &7» &cВы не можете выбрать себя'

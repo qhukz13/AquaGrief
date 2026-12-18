@@ -1,0 +1,133 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+
+settings:
+  prefixes-per-page: 28
+  min-length: 3
+  max-length: 16
+  allowed-characters: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789&абвгдеёжзийклмнопрстуфхцчшщъыьэюяАБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ_<>./"
+  price: 499
+  price-per-char: 0
+  color-prices:
+    '&0': 398
+    '&1': 398
+    '&2': 398
+    '&3': 398
+    '&4': 398
+    '&5': 398
+    '&6': 398
+    '&7': 398
+    '&8': 398
+    '&9': 398
+    '&a': 398
+    '&b': 398
+    '&c': 398
+    '&d': 398
+    '&e': 398
+    '&l': 398
+    '&r': 0
+    '&f': 0
+    hex: 398
+
+menus:
+  main:
+    size: 54
+    name: "%cloudapi_menu_prefix%"
+    info:
+      material: "CLOCK"
+      name: "&6&lКастомные Префиксы"
+      model-data: 10001
+      lore:
+        - "&fВ данном разделе вы можете"
+        - "&fкупить свой личный префикс"
+        - ""
+        - "&fВы можете использовать дополнительные"
+        - "&fцвета за дополнительную плату"
+        - "&7(1 цвет - &6398 &7аквиков)"
+        - ""
+        - "&fДоступные цвета"
+        - "&1&&11 &2&&22 &3&&33 &4&&44"
+        - "&5&&55 &6&&66 &7&&77 &8&&88"
+        - "&9&&99 &0&&00 &a&&aa &b&&bb"
+        - "&c&&cc &d&&dd &e&&ee &f&&ff"
+        - "&6&l&&6&ll &f- для &lжирного &fтекста"
+        - ""
+        - "&fПример:"
+        - "&7/prefix buy &7&&7aОкрошка  &8[&aОкрошка&8]"
+        - "&7/prefix buy &7&&76&7&&7lОливье  &8[&6&lОливье&8]"
+        - "&7/prefix buy  &7&&74&7&&7lRw&7&&72&7&&7lTop  &8[&4&lRw&2&lTop&8]"
+        - ""
+    remove:
+      material: "BARRIER"
+      name: "&cОчистить префикс"
+      lore: []
+    prefix-head:
+      material: "PAPER"
+      name: "{prefix} &7{player}"
+      lore:
+        - "&7Нажмите, чтобы установить данный префикс"
+    back:
+      material: "ARROW"
+      name: "&6Предыдущая страница"
+      model-data: 10002
+    next:
+      material: "ARROW"
+      name: "&6Следующая страница"
+      model-data: 10003
+
+  confirm:
+    size: 54
+    name: "%cloudapi_menu_prefix_purchase%"
+    confirm:
+      material: "PAPER"
+      name: "{prefix} &7{player}"
+      lore:
+        - ""
+        - " &7Стоимость:"
+        - "  &7Префикс: &6{base_price}"
+        - "  &7Доп. цвета: &6{color_price}"
+        - ""
+        - " &7Итого: &6{total_price}"
+        - ""
+        - " &6Нажмите, чтобы купить префикс."
+        - ""
+        - ""
+        - " &4&lВНИМАНИЕ!"
+        - ""
+        - " &cВсе префиксы должны следовать регламенту"
+        - " &cкоторый указан на вашем сервере"
+        - ""
+        - " &7Обработка префикса может длиться"
+        - " &7от 30 минут до 2-х рабочих дней."
+        - ""
+
+messages:
+  invalid-characters: "&bПрефикс &7» &cПрефикс содержит запрещенные символы"
+  prefix-too-short: "&bПрефикс &7» &cПрефикс слишком короткий"
+  prefix-too-long: "&bПрефикс &7» &cПрефикс слишком длинный"
+  already-purchased: "&bПрефикс &7» &cВы уже купили данный префикс"
+  prefix-purchased: "&bПрефикс &7» &aВы купили префикс: &r{prefix}"
+  prefix-set: "&bПрефикс &7» &aПрефикс &r{prefix} &aустановлен"
+  prefix-removed: "&bПрефикс &7» &aПрефикс был очищен"
+  no-arguments:
+    - "&bПрефикс &7» &6Используйте: &f/prefix buy <префикс>"
+    - "&bПрефикс &7» &6Пример: &f/prefix buy &f&&f6Огородник"
+  already-owned: "&bПрефикс &7» &cВы уже купили этот префикс!"
+  insufficient-points:
+    - "&bАквики &7» &cНедостаточно аквиков для покупки"
+    - "&bАквики &7» &fПополнить баланс может администрация сервера"
+  admin-give-success: "&bПрефикс &7» &aВы выдали префикс &r{prefix} &aигроку &6{player}"
+  admin-give-received: "&bПрефикс &7» &aВам выдали префикс: &r{prefix}"
+  admin-already-owned: "&bПрефикс &7» &cУ игрока &6{player} &cуже есть префикс &r{prefix}"
+  admin-remove-success: "&bПрефикс &7» &cВы забрали префикс &r{prefix} &cу игрока &6{player}"
+  admin-remove-received: "&bПрефикс &7» &cУ вас забрали префикс: &r{prefix}"
+  admin-prefix-not-owned: "&bПрефикс &7» &cУ игрока &6{player} &cнет префикса &r{prefix}"
+  admin-usage: "&bПрефикс &7» &f/cloudprefix <give|remove|reload> <игрок> <префикс>"
+  no-perm: "&bПрефикс &7» &cУ вас нет прав"
+  config-reloaded: "&bПрефикс &7» &aКонфиг перезагружен"
+  points-unavailable: "&bПрефикс &7» &cPlayerPoints недоступен"

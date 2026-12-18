@@ -1,0 +1,147 @@
+menu_title: '%cloudapi_menu_main%'
+open_command: menu
+size: 54
+items:
+  'item_1':
+    material: structure_void
+    slots:
+    - 0
+    - 1
+    - 2
+    - 9
+    - 10
+    - 11
+    - 18
+    - 19
+    - 20
+    - 27
+    - 28
+    - 29
+    display_name: '&6&lДОНАТЫ'
+    lore:
+    - ''
+    - '&7Все привилегии сервера:'
+    - '&7возможности, киты и префиксы'
+    - ''
+    - '&8 &fВаш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+    - ''
+    - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] donate'
+  'item_4':
+    material: structure_void
+    slots:
+    - 3
+    - 4
+    - 5
+    - 12
+    - 13
+    - 14
+    display_name: '&6&lКРАФТЫ'
+    lore:
+    - ''
+    - '&7Все рецепты сервера в одном'
+    - '&7месте: от базовых до уникальных'
+    - ''
+    - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  'item_7':
+    material: structure_void
+    slots:
+    - 6
+    - 7
+    - 8
+    - 15
+    - 16
+    - 17
+    display_name: '&6&lМАРКЕТ'
+    lore:
+    - ''
+    - '&7Торговая площадка игроков:'
+    - '&7покупай и продавай что угодно'
+    - ''
+    - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[player] market'
+  'item_22':
+    material: structure_void
+    slots:
+    - 21
+    - 22
+    - 23
+    - 30
+    - 31
+    - 32
+    display_name: '&6&lДОНАТ МАГАЗИН'
+    lore:
+    - ''
+    - '&7Киты, спавнеры, ауры, зелья'
+    - '&7и всё остальное за аквики'
+    - ''
+    - '&8 &fВаш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+    - ''
+    - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] shop'
+  'item_25':
+    material: structure_void
+    slots:
+    - 24
+    - 25
+    - 26
+    - 33
+    - 34
+    - 35
+    display_name: '&6&lАУКЦИОН'
+    lore:
+    - ''
+    - '&7Выставляй предметы на продажу'
+    - '&7и покупай лоты других игроков'
+    - ''
+    - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[player] ah'
+  'item_37':
+    material: structure_void
+    slots:
+    - 36
+    - 37
+    - 38
+    - 45
+    - 46
+    - 47
+    display_name: '&6&lРАБОТЫ'
+    lore:
+    - ''
+    - '&7Копай, руби, фарми и лови рыбу'
+    - '&7за это платят аквики'
+    - ''
+    - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] jobs'
+  'item_40':
+    material: structure_void
+    slots:
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 48
+    - 49
+    - 50
+    - 51
+    - 52
+    - 53
+    display_name: '&6&lПУТЕВОДИТЕЛЬ'
+    lore:
+    - ''
+    - '&7Не знаешь с чего начать?'
+    - '&7Здесь собрано всё об устройстве'
+    - '&7сервера, механиках и событиях'
+    - ''
+    - '&eНажми, чтобы открыть'
+    click_commands:
+      - '[openguimenu] guide'

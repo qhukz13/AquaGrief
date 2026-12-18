@@ -1,0 +1,148 @@
+settings:
+  teleport-to-spawn: true
+  spawn-location:
+    world: world
+    x: 0.5
+    y: 65.0
+    z: 0.5
+    yaw: -180.0
+    pitch: 0.0
+  allow-commands:
+  - /cp
+  - /dm
+  - /hub
+  - /link
+  - /skin
+  - /spawn
+  - /voice
+  blocked-commands:
+  - pl
+  - plugins
+  - ver
+  - version
+  - about
+  - help
+  - null: null
+  - reload
+  - rl
+  - stop
+  - restart
+  - plugman
+  - plugmanx
+  - pluginmanager
+  - pm
+  - bukkit:pl
+  - bukkit:plugins
+  - bukkit:ver
+  - bukkit:version
+  - bukkit:about
+  - bukkit:help
+  - bukkit:reload
+  - minecraft:reload
+  - minecraft:stop
+  - spigot:restart
+  - op
+  - deop
+  - tps
+  - mspt
+  - gc
+  - spark
+  - lp
+  - lpx
+  - ef
+  - exploitfixer
+  - exploit
+  - server
+  - find
+  - blacklist
+  - ':'
+messages:
+  no-perm: '&bЛобби &7» &cУ вас нет прав'
+  admin-usage: '&bЛобби &7» &f/cloudlobby <reload|restart>'
+  restart-usage: '&bЛобби &7» &f/cloudlobby restart <start|stop>'
+  reloaded: '&bЛобби &7» &aКонфиг перезагружен'
+  setspawn-success: '&bСпавн установлен'
+  spawn-teleport: '&bТелепортация'
+  unknown-command: '&bAquaGrief &7» &fКоманда не найдена'
+  blocked-command: '&bAquaGrief &7» &cКоманда запрещена. При повторной попытке вы
+    будете временно заблокированы.'
+  restart-start-notify: '&bПерезагрузка Лобби &8» &fПерезагрузка лобби через &b{time}
+    &fсек.'
+  restart-stop-notify: '&bПерезагрузка Лобби &8» &bПерезагрузка остановлена'
+  restart-final-notify: '&bПерезагрузка лобби'
+  restart-already-running: '&bПерезагрузка Лобби &8» &cПерезагрузка уже запущена'
+  restart-not-running: '&bПерезагрузка Лобби &8» &cПерезагрузка не запущена'
+join:
+  title: '&b&lAquaGrief'
+  subtitle: '&fДобро пожаловать!'
+  message:
+  - '&fДобро пожаловать на сервер &bAquaGrief&f!'
+  - ''
+  - '  &7» &bВыбрать сервер &fможно компасом или у NPC'
+  - '  &7» &bСменить пароль&f: &b/cp'
+  - '  &7» &bГолосовой чат&f: &b/voice'
+  - ''
+voice:
+  messages:
+  - '&bAquaGrief &7» &fДля использования голосового чата'
+  - '&bAquaGrief &7» &r{forge} &f| &r{fabric}'
+  - '&bAquaGrief &7» &fДля других версий {others}'
+  text:
+    forge: '&b&nforge 1.21.11'
+    fabric: '&b&nfabric 1.21.11'
+    others: '&b&nтут'
+  links:
+    forge: https://modrinth.com/plugin/simple-voice-chat?version=1.21.11&loader=forge#download
+    fabric: https://modrinth.com/plugin/simple-voice-chat?version=1.21.11&loader=fabric#download
+    others: https://modrinth.com/plugin/simple-voice-chat/versions
+link:
+  messages:
+  - '&bAquaGrief &7» &fПривязка аккаунта пока не настроена'
+restart:
+  scheduled-times: []
+  notify-times:
+  - 300
+  - 60
+  - 30
+  - 29
+  - 28
+  - 27
+  - 26
+  - 25
+  - 24
+  - 23
+  - 22
+  - 21
+  - 20
+  - 19
+  - 18
+  - 17
+  - 16
+  - 15
+  - 14
+  - 13
+  - 12
+  - 11
+  - 10
+  - 9
+  - 8
+  - 7
+  - 6
+  - 5
+  - 4
+  - 3
+  - 2
+  - 1
+  pre-shutdown-commands: []
+  bossbar: '&4&lВНИМАНИЕ! &fПерезагрузка через &b&l{time} &fсек.'
+  title: '&4&lВНИМАНИЕ!'
+  subtitle: '&fПерезагрузка через &b&l{time} &fсек.'
+  final-title: '&4&lВнимание!'
+  final-subtitle: '&b&lПерезагрузка лобби'
+items:
+- slot: 0
+  material: COMPASS
+  name: '&bВЫБОР СЕРВЕРА &7(ПКМ)'
+  lore:
+  - '&7Кликни [ПКМ], чтобы открыть меню!'
+  command: dm open main {player}

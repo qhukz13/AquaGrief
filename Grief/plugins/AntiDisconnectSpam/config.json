@@ -1,0 +1,10 @@
+{
+  "sendWarnMessage": true,
+  "warnMessage": "&bAquaGrief &7» &c&lНе спамь!",
+  "disabledKicks": [
+    "disconnect.spam",
+    "disconnect spam",
+    "Kicked for spamming",
+    "spamming"
+  ]
+}

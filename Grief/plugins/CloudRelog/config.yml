@@ -1,0 +1,77 @@
+settings:
+  golden-apple-cooldown: 15
+  enchanted-golden-apple-cooldown: 30
+  ender-pearl-cooldown: 15
+  chorus-cooldown: 15
+  firework-cooldown: 5
+  totem-cooldown: 0
+  trident-cooldown: 15
+  riptide-cooldown: 10
+  spear-cooldown: 10
+  wind-charge-cooldown: 10
+  mace-wind-burst-cooldown: 40
+  disable-ender-chest-in-pvp: true
+  pvp-time: 30
+  disable-commands-in-pvp: true
+  commands-whitelist:
+    - m
+    - msg
+    - t
+    - tell
+    - r
+    - reply
+    - w
+    - whisper
+    - spec
+  cancel-interact-with-entities: false
+  kill-on-leave: true
+  kill-on-kick: true
+  run-commands-on-kick: true
+  kick-messages:
+    - спам
+    - реклама
+    - анти-чит
+  commands-on-leave: []
+  disable-powerups: true
+  commands-on-powerups-disable: []
+  disable-teleports-in-pvp: true
+  hide-join-message: true
+  hide-leave-message: true
+  hide-death-message: true
+  disabled-worlds:
+    - world1
+    - world2
+
+messages:
+  no-perm: '&bАнтиРелог &7» &cУ вас нет прав'
+  admin-usage:
+    - '&bАнтиРелог &7» &f/cloudrelog reload'
+  reloaded: '&bАнтиРелог &7» &aКонфиг перезагружен'
+  pvp-started: '&bАнтиРелог &7» &fВы вошли в PVP режим. За выход с сервера - &cсмерть&7.'
+  pvp-stopped: '&bАнтиРелог &7» &fPVP режим &aзакончился. &fМожно спокойно выходить'
+  in-pvp-bossbar: '&7До окончания PvP режима &c%time% &7сек.'
+  commands-disabled: '&bАнтиРелог &7» &cКоманды недоступны в PVP режиме'
+  item-cooldown: '&bАнтиРелог &7» &fПредмет будет доступен через &b%time% &f%formated-sec%'
+  item-disabled-in-pvp: '&bАнтиРелог &7» &fИспользование этого предмета во время боя - запрещено.'
+  riptide-cooldown: '&bТрезубец &7» &cПодождите %time% секунд'
+  ender-chest-disabled-in-pvp: '&bАнтиРелог &7» &cНедоступно в PVP режиме'
+
+scoreboard:
+  enabled: true
+  update-interval: 20
+  title: <#08F1FA>&lPVP</#2EB1F8>
+  start: '#10E4FA'
+  end: '#2CB5F8'
+  lines:
+    - ''
+    - '{opponents}'
+    - ''
+    - ' {c}%cloudapi_scoreboard_1% &fДо окончания PVP'
+    - ' {c}%cloudapi_scoreboard_2% &fрежима {c}{timer}!'
+    - ''
+    - '    <#08F1FA>&l%cloudapi_server_scoreboard%</#2EB1F8>    '
+    - ''
+  opponent_line: '{opponent_symbol}&f{player_name}: {c}{health} хп'
+  opponent_symbol: ' {c}%rel_cloudapi_scoreboard_1% '
+  last_opponent_symbol: ' {c}%rel_cloudapi_scoreboard_2% '
+  max-opponents: 8

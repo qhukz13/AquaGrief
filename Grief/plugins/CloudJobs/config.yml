@@ -1,0 +1,534 @@
+database:
+  type: SQLite
+  host: localhost
+  port: 3306
+  username: admin
+  password: admin
+  playerDatabase: data
+
+settings:
+  world: world_spawn
+  regions:
+    mine: jobs_mine
+    farm: jobs_farm
+    fishing: jobs_fish
+    snow: jobs_snow
+  reload:
+    mine: 30
+    farm: 15
+    snow: 10
+  bonus:
+    min: 10
+    max: 25
+
+messages:
+  snow-empty: '&bРаботы &7» &fСначала уберите снег в рабочей зоне.'
+  snow-paid: '&bРаботы &7» &fВаша зарплата: &6%salary%'
+  snow-payment-failed: '&bРаботы &7» &cНе удалось начислить зарплату. Попробуйте ещё раз.'
+  no-perm: '&bРаботы &7» &cУ вас нет прав'
+  admin-usage: '&bРаботы &7» &f/cloudjobs reload|resetlimits'
+  reloaded: '&bРаботы &7» &aКонфиг перезагружен'
+  reset-limits: '&bРаботы &7» &aДневные лимиты успешно сброшены'
+  not-enough-level: '&bРаботы &7» &fНеобходим &6%level% уровень &fпрофессии для продажи'
+  limit-reached: '&bРаботы &7» &fВы достигли лимита на продажу предметов'
+  not-enough-items: '&bРаботы &7» &fНедостаточно предметов в инвентаре'
+  sold-items:
+  - '&bРаботы &7» &fВаш текущий опыт работы: &6%exp%'
+  - '&bРаботы &7» &fВаш уровень работы: &6%level%'
+  - '&bРаботы &7» &fВы продали предметов на сумму &6%price%&f!'
+  - '&bРаботы &7» &fВаша премия: &6%bonus%'
+  salary:
+  - '&bРаботы &7» &fВаша зарплата: &6%salary%'
+  - '&bРаботы &7» &fВаша премия: &6%bonus%'
+  buyer-item-default-lore:
+  - ''
+  - '  &6Цена продажи &7%price% &f%cloudapi_money%  '
+  - ''
+  level-data-error: '&cНе удалось получить данные об уровне'
+  level-config-error: '&cНе удалось получить конфигурацию уровня'
+  left-job-title: '&6Вы покинули работу'
+
+prices:
+  SNOW_price: 1
+  SNOW_BLOCK_price: 3
+  YAZ_price: 500
+  OKUN_price: 500
+  SHUKA_price: 500
+  PIRANYA_price: 500
+  ERSH_price: 500
+  LESH_price: 500
+  SOM_price: 500
+  KARP_price: 500
+  COAL_ORE_price: 5
+  DIAMOND_ORE_price: 14
+  EMERALD_ORE_price: 18
+  IRON_ORE_price: 4
+  STONE_price: 0
+  LAPIS_ORE_price: 4
+  REDSTONE_ORE_price: 6
+  GOLD_ORE_price: 8
+  WHEAT_price: 2
+  CARROTS_price: 2
+  POTATOES_price: 2
+  BEETROOTS_price: 2
+  MELON_price: 4
+  PUMPKIN_price: 4
+
+mine:
+  title: '<#fabc00>&lГРИФ #1</#f85a28>'
+  scoreboard:
+  - ''
+  - ' &#f86126%cloudapi_scoreboard_1% &fЗолото: &#f86126%gold_ore% шт.'
+  - ' &#f86823%cloudapi_scoreboard_1% &fИзумруды: &#f86823%emerald_ore% шт.'
+  - ' &#f86f20%cloudapi_scoreboard_1% &fАлмазы: &#f86f20%diamond_ore% шт.'
+  - ' &#f9761d%cloudapi_scoreboard_1% &fУголь: &#f9761d%coal_ore% шт.'
+  - ' &#f97d1a%cloudapi_scoreboard_1% &fЛазурит: &#f97d1a%lapis_ore% шт.'
+  - ' &#f98317%cloudapi_scoreboard_1% &fКамень: &#f98317%stone% шт.'
+  - ' &#f98b15%cloudapi_scoreboard_1% &fЖелезо: &#f98b15 %iron_ore% шт.'
+  - ' &#f99212%cloudapi_scoreboard_2% &fРедстоун: &#f99212 %redstone_ore% шт.'
+  - ''
+  - ' &#f9990f%cloudapi_scoreboard_1% &fЗарплата: &#f9990f%salary% &f%cloudapi_scoreboard_money%'
+  - ' &#f9a00c%cloudapi_scoreboard_2% &#f9a00cНе забудь сдать!'
+  - ''
+  - '    <#fabc00>&l%cloudapi_server_scoreboard%</#f85a28>    '
+  - ''
+  items:
+    STONE:
+      material: STONE
+      price: 10
+      level: 1
+      slot: 20
+    ANDESITE:
+      material: ANDESITE
+      price: 100
+      level: 2
+      slot: 21
+    RAW_IRON:
+      material: RAW_IRON
+      price: 50
+      level: 2
+      slot: 22
+    OBSIDIAN:
+      material: OBSIDIAN
+      price: 50
+      level: 2
+      slot: 23
+    GOLD_ORE:
+      material: GOLD_ORE
+      price: 100
+      level: 5
+      slot: 24
+    DIORITE:
+      material: DIORITE
+      price: 100
+      level: 1
+      slot: 29
+    FLINT:
+      material: FLINT
+      price: 100
+      level: 2
+      slot: 30
+    IRON_ORE:
+      material: IRON_ORE
+      price: 50
+      level: 5
+      slot: 31
+    RAW_GOLD:
+      material: RAW_GOLD
+      price: 135
+      level: 3
+      slot: 32
+    DEEPSLATE_GOLD_ORE:
+      material: DEEPSLATE_GOLD_ORE
+      price: 100
+      level: 5
+      slot: 33
+    GRANITE:
+      material: GRANITE
+      price: 100
+      level: 2
+      slot: 38
+    COAL:
+      material: COAL
+      price: 50
+      level: 1
+      slot: 39
+    DEEPSLATE_IRON_ORE:
+      material: DEEPSLATE_IRON_ORE
+      price: 50
+      level: 5
+      slot: 40
+    GOLD_INGOT:
+      material: GOLD_INGOT
+      price: 270
+      level: 3
+      slot: 41
+    EMERALD_ORE:
+      material: EMERALD_ORE
+      price: 50
+      level: 4
+      slot: 42
+    LAPIS_LAZULI:
+      material: LAPIS_LAZULI
+      price: 75
+      level: 3
+      slot: 47
+    COAL_ORE:
+      material: COAL_ORE
+      price: 50
+      level: 4
+      slot: 48
+    LAPIS_ORE:
+      material: LAPIS_ORE
+      price: 100
+      level: 4
+      slot: 49
+    DIAMOND:
+      material: DIAMOND
+      price: 50
+      level: 3
+      slot: 50
+    ANCIENT_DEBRIS:
+      material: ANCIENT_DEBRIS
+      price: 100
+      level: 5
+      slot: 51
+
+farm:
+  title: '<#fabc00>&lГРИФ #1</#f85a28>'
+  scoreboard:
+  - ''
+  - ' &#f86126%cloudapi_scoreboard_1% &fАрбуз: &#f86126%melon% шт.'
+  - ' &#f86823%cloudapi_scoreboard_1% &fСвекла: &#f86823%beetroots% шт.'
+  - ' &#f86f20%cloudapi_scoreboard_1% &fМорковь: &#f86f20%carrots% шт.'
+  - ' &#f9761d%cloudapi_scoreboard_1% &fПшеница: &#f9761d%wheat% шт.'
+  - ' &#f97d1a%cloudapi_scoreboard_1% &fКартошка: &#f97d1a%potatoes% шт.'
+  - ' &#f98317%cloudapi_scoreboard_2% &fТыква: &#f98317%pumpkin% шт.'
+  - ''
+  - ' &#f98b15%cloudapi_scoreboard_1% &fЗарплата: &#f98b15%salary% &f%cloudapi_scoreboard_money%'
+  - ' &#f99212%cloudapi_scoreboard_2% &#f99212Не забудь сдать!'
+  - ''
+  - '    <#fabc00>&l%cloudapi_server_scoreboard%</#f85a28>    '
+  - ''
+  items:
+    BAMBOO:
+      material: BAMBOO
+      price: 40
+      level: 1
+      slot: 20
+    SWEET_BERRIES:
+      material: SWEET_BERRIES
+      price: 60
+      level: 1
+      slot: 21
+    GLOW_BERRIES:
+      material: GLOW_BERRIES
+      price: 90
+      level: 2
+      slot: 22
+    HONEYCOMB:
+      material: HONEYCOMB
+      price: 100
+      level: 2
+      slot: 23
+    CHORUS_FRUIT:
+      material: CHORUS_FRUIT
+      price: 120
+      level: 3
+      slot: 24
+    PUMPKIN_SEEDS:
+      material: PUMPKIN_SEEDS
+      price: 32
+      level: 3
+      slot: 29
+    BEEF:
+      material: BEEF
+      price: 90
+      level: 2
+      slot: 30
+    NETHER_WART:
+      material: NETHER_WART
+      price: 75
+      level: 2
+      slot: 31
+    GLISTERING_MELON_SLICE:
+      material: GLISTERING_MELON_SLICE
+      price: 135
+      level: 1
+      slot: 32
+    MELON:
+      material: MELON
+      price: 125
+      level: 2
+      slot: 33
+    MELON_SEEDS:
+      material: MELON_SEEDS
+      price: 32
+      level: 2
+      slot: 38
+    CACTUS:
+      material: CACTUS
+      price: 60
+      level: 1
+      slot: 39
+    CARROT:
+      material: CARROT
+      price: 85
+      level: 5
+      slot: 40
+    PUMPKIN:
+      material: PUMPKIN
+      price: 125
+      level: 3
+      slot: 41
+    POISONOUS_POTATO:
+      material: POISONOUS_POTATO
+      price: 500
+      level: 1
+      slot: 42
+    WHEAT_SEEDS:
+      material: WHEAT_SEEDS
+      price: 32
+      level: 1
+      slot: 47
+    PORKCHOP:
+      material: PORKCHOP
+      price: 90
+      level: 2
+      slot: 48
+    SUGAR_CANE:
+      material: SUGAR_CANE
+      price: 100
+      level: 4
+      slot: 49
+    POTATO:
+      material: POTATO
+      price: 135
+      level: 5
+      slot: 50
+    CAKE:
+      material: CAKE
+      price: 400
+      level: 4
+      slot: 51
+
+woodCutter:
+  title: '<#fabc00>&lГРИФ #1</#f85a28>'
+  scoreboard:
+  - ''
+  - ' &#f86126%cloudapi_scoreboard_2% &fДревесина: &#f86126%WOOD% шт.'
+  - ''
+  - ' &#f86823%cloudapi_scoreboard_1% &fЗарплата: &#f86823%salary% &f%cloudapi_scoreboard_money%'
+  - ' &#f86f20%cloudapi_scoreboard_2% &#f86f20Не забудь сдать!'
+  - ''
+  - '    <#fabc00>&l%cloudapi_server_scoreboard%</#f85a28>    '
+  - ''
+  items:
+    ACACIA_SAPLING:
+      material: ACACIA_SAPLING
+      price: 54
+      level: 1
+      slot: 20
+    SPRUCE_SAPLING:
+      material: SPRUCE_SAPLING
+      price: 46
+      level: 2
+      slot: 21
+    OAK_SAPLING:
+      material: OAK_SAPLING
+      price: 47
+      level: 3
+      slot: 22
+    BIRCH_SAPLING:
+      material: BIRCH_SAPLING
+      price: 87
+      level: 4
+      slot: 23
+    JUNGLE_SAPLING:
+      material: JUNGLE_SAPLING
+      price: 79
+      level: 5
+      slot: 24
+    ACACIA_LEAVES:
+      material: ACACIA_LEAVES
+      price: 13
+      level: 1
+      slot: 29
+    SPRUCE_LEAVES:
+      material: SPRUCE_LEAVES
+      price: 11
+      level: 2
+      slot: 30
+    OAK_LEAVES:
+      material: OAK_LEAVES
+      price: 9
+      level: 3
+      slot: 31
+    BIRCH_LEAVES:
+      material: BIRCH_LEAVES
+      price: 29
+      level: 4
+      slot: 32
+    JUNGLE_LEAVES:
+      material: JUNGLE_LEAVES
+      price: 39
+      level: 5
+      slot: 33
+    ACACIA_LOG:
+      material: ACACIA_LOG
+      price: 29
+      level: 1
+      slot: 38
+    SPRUCE_LOG:
+      material: SPRUCE_LOG
+      price: 23
+      level: 2
+      slot: 39
+    OAK_LOG:
+      material: OAK_LOG
+      price: 11
+      level: 3
+      slot: 40
+    BIRCH_LOG:
+      material: BIRCH_LOG
+      price: 37
+      level: 4
+      slot: 41
+    JUNGLE_LOG:
+      material: JUNGLE_LOG
+      price: 37
+      level: 5
+      slot: 42
+
+fishing:
+  title: '<#fabc00>&lГРИФ #1</#f85a28>'
+  scoreboard:
+  - ''
+  - ' &#f86126%cloudapi_scoreboard_1% &fОкунь: &#f86126%OKUN% шт.'
+  - ' &#f86823%cloudapi_scoreboard_1% &fПиранья: &#f86823%PIRANYA% шт.'
+  - ' &#f86f20%cloudapi_scoreboard_1% &fЯзь: &#f86f20%YAZ% шт.'
+  - ' &#f9761d%cloudapi_scoreboard_1% &fЩука: &#f9761d%SHUKA% шт.'
+  - ' &#f97d1a%cloudapi_scoreboard_1% &fЕрш: &#f97d1a%ERSH% шт.'
+  - ' &#f98317%cloudapi_scoreboard_1% &fЛещ: &#f98317%LESH% шт.'
+  - ' &#f98b15%cloudapi_scoreboard_1% &fСом: &#f98b15%SOM% шт.'
+  - ' &#f99212%cloudapi_scoreboard_2% &fКарп: &#f99212%KARP% шт.'
+  - ''
+  - ' &#f9990f%cloudapi_scoreboard_1% &fЗарплата: &#f9990f%salary% &f%cloudapi_scoreboard_money%'
+  - ' &#f9a00c%cloudapi_scoreboard_2% &#f9a00cНе забудь сдать!'
+  - ''
+  - '    <#fabc00>&l%cloudapi_server_scoreboard%</#f85a28>    '
+  - ''
+  items:
+    GUNPOWDER:
+      material: GUNPOWDER
+      price: 80
+      level: 1
+      slot: 20
+    GLOW_INK_SAC:
+      material: GLOW_INK_SAC
+      price: 120
+      level: 2
+      slot: 21
+    PUFFERFISH:
+      material: PUFFERFISH
+      price: 170
+      level: 4
+      slot: 22
+    END_CRYSTAL:
+      material: END_CRYSTAL
+      price: 1200
+      level: 3
+      slot: 23
+    SHULKER_SHELL:
+      material: SHULKER_SHELL
+      price: 1200
+      level: 5
+      slot: 24
+    ROTTEN_FLESH:
+      material: ROTTEN_FLESH
+      price: 50
+      level: 1
+      slot: 29
+    BLAZE_POWDER:
+      material: BLAZE_POWDER
+      price: 50
+      level: 2
+      slot: 30
+    ENDER_EYE:
+      material: ENDER_EYE
+      price: 350
+      level: 4
+      slot: 31
+    BREEZE_ROD:
+      material: BREEZE_ROD
+      price: 150
+      level: 3
+      slot: 32
+    WITHER_SKELETON_SKULL:
+      material: WITHER_SKELETON_SKULL
+      price: 2000
+      level: 5
+      slot: 33
+    BONE:
+      material: BONE
+      price: 90
+      level: 2
+      slot: 38
+    SPIDER_EYE:
+      material: SPIDER_EYE
+      price: 110
+      level: 2
+      slot: 39
+    WITHER_ROSE:
+      material: WITHER_ROSE
+      price: 200
+      level: 3
+      slot: 40
+    TURTLE_EGG:
+      material: TURTLE_EGG
+      price: 250
+      level: 3
+      slot: 41
+    SNIFFER_EGG:
+      material: SNIFFER_EGG
+      price: 1200
+      level: 5
+      slot: 42
+    LEATHER:
+      material: LEATHER
+      price: 160
+      level: 1
+      slot: 47
+    RABBIT_HIDE:
+      material: RABBIT_HIDE
+      price: 80
+      level: 1
+      slot: 48
+    PHANTOM_MEMBRANE:
+      material: PHANTOM_MEMBRANE
+      price: 150
+      level: 5
+      slot: 49
+    MAGMA_CREAM:
+      material: MAGMA_CREAM
+      price: 120
+      level: 3
+      slot: 50
+    NETHER_STAR:
+      material: NETHER_STAR
+      price: 10000
+      level: 3
+      slot: 51
+
+snow:
+  title: '<#fabc00>&lГРИФ #1</#f85a28>'
+  scoreboard:
+  - ''
+  - ' &#f86126%cloudapi_scoreboard_1% &fСнег: &#f86126%snow% шт.'
+  - ' &#f86823%cloudapi_scoreboard_2% &fСнежный блок: &#f86823%snow_block% шт.'
+  - ''
+  - ' &#f86f20%cloudapi_scoreboard_1% &fЗарплата: &#f86f20%salary% &f%cloudapi_scoreboard_money%'
+  - ' &#f9761d%cloudapi_scoreboard_2% &#f9761dНе забудь сдать!'
+  - ''
+  - '    <#fabc00>&l%cloudapi_server_scoreboard%</#f85a28>    '
+  - ''

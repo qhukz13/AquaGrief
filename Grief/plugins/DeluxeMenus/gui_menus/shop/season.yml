@@ -1,0 +1,421 @@
+menu_title: '%cloudapi_menu_shop_season%'
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - ' &fВаш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7у администрации сервера'
+
+  1:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTRlNDI0YjE2NzZmZWVjM2EzZjhlYmFkZTllN2Q2YTZmNzFmNzc1NmE4NjlmMzZmN2RmMGZjMTgyZDQzNmUifX19
+    slot: 12
+    display_name: '&c&lШар Деда Мороза'
+    lore:
+      - '&cПроклятие утраты'
+      - '&9 +20% Скорость передвижения'
+      - '&9 +2.5 Броня'
+      - '&9 +10 Макс. здоровье'
+      - ''
+      - '&fЦена: &6199 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] si give шар_деда_Мороза 1 %player_name%'
+      - '[refresh]'
+  2:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTRmMGI3NDc2MjI2OTczYmFlZDllODJmMGNhYzU5NTEzOTRkY2Q0YmUyYzE5Y2EwYzllNzE4MzI3YjIxMmRiZCJ9fX0=
+    slot: 14
+    display_name: '&b&lШар Ледяного Джека'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7При экипировке в голове:'
+      - '&9 +3 Урон атаки'
+      - '&9 +1.5 Броня'
+      - '&9 +6 Макс. здоровье'
+      - ''
+      - '&fЦена: &6239 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 239
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 239'
+      - '[console] cashback give %player_name% points 239'
+      - '[console] si give шар_ледяного_джека 1 %player_name%'
+      - '[refresh]'
+  3:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTI2YWIzZWQ5OGZmNDcwZTRhYTAzZmM2OWM3NDVmNjFjMGI2MTRmM2UxZWNiNDJiYWMxYzkyOTIyMzM2NDc4OSJ9fX0=
+    slot: 21
+    display_name: '&f&lШар Снеговика'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +20 Макс. здоровье'
+      - '&9 +2 Броня'
+      - '&c -25% Скорость передвижения'
+      - ''
+      - '&fЦена: &6199 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] si give шар_снеговика 1 %player_name%'
+      - '[refresh]'
+  4:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODZlNGVjYWIzMjljNjJlNWVjYmUzYmFiMzdiZGY4YzFkZGY3ZjZmOGVmNGI3MDI1Zjc1ZDcyZjIzZDkzZTA2NiJ9fX0=
+    slot: 22
+    display_name: '&9&lШар Эльфа'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +2 Броня'
+      - '&9 +2 Урон атаки'
+      - '&c -10% Скорость передвижения'
+      - ''
+      - '&fЦена: &6229 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 229
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 229'
+      - '[console] cashback give %player_name% points 229'
+      - '[console] si give шар_эльфа 1 %player_name%'
+      - '[refresh]'
+  5:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWVkYmRjNDFiZjQ4OWNjMWU5NjhmNDA0YWFjNWYyNDEwZTllZjk1MzViYjBhYWU3ZGEyZDljYTQxYWI1ZmY4MyJ9fX0=
+    slot: 23
+    display_name: '&2&lГолова Гринча'
+    lore:
+      - '&cПроклятие утраты'
+      - ''
+      - '&7При экипировке в левой руке:'
+      - '&9 +3 Урон атаки'
+      - '&9 +15% Скорость передвижения'
+      - '&9 +0.2 Скорость атаки'
+      - '&c -8 Макс. здоровье'
+      - ''
+      - '&fЦена: &6229 &f%cloudapi_really%'
+      - ''
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 229
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 229'
+      - '[console] cashback give %player_name% points 229'
+      - '[console] si give голова_гринча 1 %player_name%'
+      - '[refresh]'
+  1p:
+    material: potion
+    slot: 30
+    display_name: '&1&lМорозко'
+    lore:
+      - '&9Поглощение III'
+      - ''
+      - '&5При применении:'
+      - '&9Поглощение II (00:23)'
+      - '&9Медленное падение (00:20)'
+      - '&9Грация дельфина (00:13)'
+      - '&9Медлительность II (00:12)'
+      - '&9Левитация (00:12)'
+      - ''
+      - '&fЦена: &649 &f%cloudapi_really%'
+      - ''
+    rgb: 75, 0, 130
+    potion_effects:
+      - ABSORPTION;2;2
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 49'
+      - '[console] cashback give %player_name% points 49'
+      - '[console] si give морозко 1 %player_name%'
+      - '[refresh]'
+  2p:
+    material: potion
+    slot: 31
+    display_name: '&6&lФеликс Фелицис'
+    lore:
+      - '&9Поглощение III'
+      - ''
+      - '&5При применении:'
+      - '&9Мгновенное исцеление II (∞)'
+      - '&9Прыгучесть III (00:30)'
+      - '&9Прибавка здоровья II (00:13)'
+      - '&9Медленное падение (00:15)'
+      - '&9Темнота (00:10)'
+      - '&9Слабость II (00:10)'
+      - '&9Отравление (00:10)'
+      - ''
+      - '&fЦена: &667 &f%cloudapi_really%'
+      - ''
+    rgb: 255, 215, 0
+    potion_effects:
+      - ABSORPTION;2;2
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 67
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 67'
+      - '[console] cashback give %player_name% points 67'
+      - '[console] si give феликс_фелицис 1 %player_name%'
+      - '[refresh]'
+  3p:
+    material: potion
+    slot: 32
+    display_name: '&3&lЗимнее пойло'
+    lore:
+      - '&9Поглощение III'
+      - ''
+      - '&5При применении:'
+      - '&9Мгновенное исцеление III (∞)'
+      - '&9Регенерация II (00:15)'
+      - '&9Свечение (00:30)'
+      - '&9Тошнота (00:07)'
+      - '&9Слепота (00:07)'
+      - ''
+      - '&fЦена: &649 &f%cloudapi_really%'
+      - ''
+    rgb: 1, 50, 32
+    potion_effects:
+      - ABSORPTION;2;2
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 49'
+      - '[console] cashback give %player_name% points 49'
+      - '[console] si give зимнее_пойло 1 %player_name%'
+      - '[refresh]'
+  4p:
+    material: potion
+    slot: 39
+    display_name: '&c&lЗимнее чудо'
+    lore:
+      - '&9Поглощение III'
+      - ''
+      - '&5При применении:'
+      - '&9Скорость III (00:45)'
+      - '&9Сила III (00:45)'
+      - '&9Сопротивление II (00:10)'
+      - '&9Огнестойкость (05:00)'
+      - '&9Отравление (00:40)'
+      - ''
+      - '&fЦена: &669 &f%cloudapi_really%'
+      - ''
+    rgb: 107, 142, 35
+    potion_effects:
+      - ABSORPTION;2;2
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 69
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 69'
+      - '[console] cashback give %player_name% points 69'
+      - '[console] si give зимнее_чудо 1 %player_name%'
+      - '[refresh]'
+  5p:
+    material: potion
+    slot: 40
+    display_name: '&3&lЗелье Рудольфа'
+    lore:
+      - '&9Поглощение III'
+      - ''
+      - '&5При применении:'
+      - '&9Скорость III (02:00)'
+      - '&9Невидимость (02:00)'
+      - '&9Отравление (00:30)'
+      - ''
+      - '&fЦена: &659 &f%cloudapi_really%'
+      - ''
+    rgb: 255, 20, 147
+    potion_effects:
+      - ABSORPTION;2;2
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 59
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 59'
+      - '[console] cashback give %player_name% points 59'
+      - '[console] si give зелье_рудольфа 1 %player_name%'
+      - '[refresh]'
+  6p:
+    material: potion
+    slot: 41
+    display_name: '&2&lВуншпунш'
+    lore:
+      - '&9Поглощение III'
+      - ''
+      - '&5При применении:'
+      - '&9Медлительность IV (00:15)'
+      - '&9Усталость III (00:11)'
+      - '&9Тошнота (00:10)'
+      - '&9Слепота (00:15)'
+      - '&9Голод II (00:06)'
+      - '&9Свечение (00:30)'
+      - '&9Медленное падение (00:05)'
+      - ''
+      - '&fЦена: &679 &f%cloudapi_really%'
+      - ''
+    rgb: 102, 204, 255
+    potion_effects:
+      - ABSORPTION;2;2
+    enchantments:
+      - DAMAGE_ALL;1
+    item_flags:
+      - HIDE_ENCHANTS
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 79
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 79'
+      - '[console] cashback give %player_name% points 79'
+      - '[console] si give вуншпунш 1 %player_name%'
+      - '[refresh]'

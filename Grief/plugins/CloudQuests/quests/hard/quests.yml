@@ -1,0 +1,293 @@
+settings:
+  generate-on-startup: true
+  regenerate-on-every-startup: false
+  reset-progress-on-generate: true
+  rows: 5
+  max-amount-per-task: 3000
+  ignore-custom-items: true
+generator:
+  amount-multiplier: 14.0
+  min-score: 14.0
+  max-score: 150.0
+  custom-pool: {}
+quests:
+  '1':
+    slot: 0
+    type: TASK
+    action: BREAK
+    material: ACACIA_LOG
+    amount: 960
+    name: Акациевые Брёвна
+  '2':
+    slot: 1
+    type: TASK
+    action: BRING
+    material: MUD
+    amount: 768
+    name: Грязь
+  '3':
+    slot: 2
+    type: TASK
+    action: BREAK
+    material: CALCITE
+    amount: 576
+    name: Кальцит
+  '4':
+    slot: 3
+    type: TASK
+    action: CRAFT
+    material: RECOVERY_COMPASS
+    amount: 6
+    name: Компас Возвращения
+  '5':
+    slot: 4
+    type: TASK
+    action: BRING
+    material: EMERALD
+    amount: 120
+    name: Изумруды
+  '6':
+    slot: 5
+    type: TASK
+    action: BREAK
+    material: DIAMOND_ORE
+    amount: 176
+    name: Алмазная Руда
+  '7':
+    slot: 6
+    type: TASK
+    action: BREAK
+    material: CRIMSON_STEM
+    amount: 768
+    name: Багровые Стебли
+  '8':
+    slot: 7
+    type: TASK
+    action: BREAK
+    material: SAND
+    amount: 1216
+    name: Песок
+  '10':
+    slot: 9
+    type: TASK
+    action: CRAFT
+    material: WOLF_ARMOR
+    amount: 304
+    name: Броня для Волка
+  '11':
+    slot: 10
+    type: TASK
+    action: BRING
+    material: MUD
+    amount: 1984
+    name: Грязь
+  '12':
+    slot: 11
+    type: TASK
+    action: CRAFT
+    material: RECOVERY_COMPASS
+    amount: 160
+    name: Компас Возвращения
+  '13':
+    slot: 12
+    type: TASK
+    action: BREAK
+    material: SPRUCE_LOG
+    amount: 2816
+    name: Еловые Брёвна
+  '14':
+    slot: 13
+    type: TASK
+    action: BREAK
+    material: STONE
+    amount: 3000
+    name: Камень
+  '15':
+    slot: 14
+    type: TASK
+    action: BRING
+    material: EMERALD
+    amount: 320
+    name: Изумруды
+  '16':
+    slot: 15
+    type: TASK
+    action: BREAK
+    material: CRIMSON_STEM
+    amount: 2048
+    name: Багровые Стебли
+  '17':
+    slot: 16
+    type: TASK
+    action: BREAK
+    material: REDSTONE_ORE
+    amount: 960
+    name: Редстоуновая Руда
+  '19':
+    slot: 18
+    type: TASK
+    action: BRING
+    material: EMERALD
+    amount: 576
+    name: Изумруды
+  '20':
+    slot: 19
+    type: TASK
+    action: BRING
+    material: RESIN_CLUMP
+    amount: 896
+    name: Комки Смолы
+  '21':
+    slot: 20
+    type: TASK
+    action: BRING
+    material: WIND_CHARGE
+    amount: 832
+    name: Заряды Ветра
+  '22':
+    slot: 21
+    type: TASK
+    action: CRAFT
+    material: WOLF_ARMOR
+    amount: 480
+    name: Броня для Волка
+  '23':
+    slot: 22
+    type: TASK
+    action: BREAK
+    material: REDSTONE_ORE
+    amount: 1536
+    name: Редстоуновая Руда
+  '24':
+    slot: 23
+    type: TASK
+    action: BREAK
+    material: CALCITE
+    amount: 2304
+    name: Кальцит
+  '25':
+    slot: 24
+    type: TASK
+    action: BREAK
+    material: SCULK
+    amount: 1152
+    name: Скальк
+  '26':
+    slot: 25
+    type: TASK
+    action: BRING
+    material: MOSS_BLOCK
+    amount: 2176
+    name: Блоки Мха
+  '28':
+    slot: 27
+    type: TASK
+    action: BRING
+    material: DIAMOND
+    amount: 768
+    name: Алмазы
+  '29':
+    slot: 28
+    type: TASK
+    action: BRING
+    material: IRON_INGOT
+    amount: 2176
+    name: Железные Слитки
+  '30':
+    slot: 29
+    type: TASK
+    action: BREAK
+    material: GOLD_ORE
+    amount: 2176
+    name: Золотая Руда
+  '31':
+    slot: 30
+    type: TASK
+    action: BREAK
+    material: SCULK
+    amount: 1472
+    name: Скальк
+  '32':
+    slot: 31
+    type: TASK
+    action: BRING
+    material: OCHRE_FROGLIGHT
+    amount: 896
+    name: Охряный Лягушкосвет
+  '33':
+    slot: 32
+    type: TASK
+    action: BRING
+    material: AMETHYST_SHARD
+    amount: 1600
+    name: Аметистовые Осколки
+  '34':
+    slot: 33
+    type: TASK
+    action: BREAK
+    material: PALE_OAK_LOG
+    amount: 2944
+    name: Бледный Дуб
+  '35':
+    slot: 34
+    type: TASK
+    action: BRING
+    material: RESIN_BRICK
+    amount: 1344
+    name: Смоляные Кирпичи
+  '37':
+    slot: 36
+    type: TASK
+    action: BREAK
+    material: EMERALD_ORE
+    amount: 1024
+    name: Изумрудная Руда
+  '38':
+    slot: 37
+    type: TASK
+    action: BREAK
+    material: DIAMOND_ORE
+    amount: 1280
+    name: Алмазная Руда
+  '39':
+    slot: 38
+    type: TASK
+    action: BRING
+    material: RESIN_CLUMP
+    amount: 1536
+    name: Комки Смолы
+  '40':
+    slot: 39
+    type: TASK
+    action: BRING
+    material: RESIN_BRICK
+    amount: 1728
+    name: Смоляные Кирпичи
+  '41':
+    slot: 40
+    type: TASK
+    action: BRING
+    material: IRON_INGOT
+    amount: 2688
+    name: Железные Слитки
+  '42':
+    slot: 41
+    type: TASK
+    action: BRING
+    material: LAPIS_LAZULI
+    amount: 2944
+    name: Лазурит
+  '43':
+    slot: 42
+    type: TASK
+    action: BREAK
+    material: GOLD_ORE
+    amount: 2688
+    name: Золотая Руда
+  '44':
+    slot: 43
+    type: TASK
+    action: BRING
+    material: EMERALD
+    amount: 960
+    name: Изумруды

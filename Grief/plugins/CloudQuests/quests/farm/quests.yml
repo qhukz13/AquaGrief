@@ -1,0 +1,293 @@
+settings:
+  generate-on-startup: true
+  regenerate-on-every-startup: false
+  reset-progress-on-generate: true
+  rows: 5
+  max-amount-per-task: 3000
+  ignore-custom-items: true
+generator:
+  amount-multiplier: 3.4
+  min-score: 3.0
+  max-score: 60.0
+  custom-pool: {}
+quests:
+  '1':
+    slot: 0
+    type: TASK
+    action: CRAFT
+    material: GOLDEN_CARROT
+    amount: 24
+    name: Золотая Морковь
+  '2':
+    slot: 1
+    type: TASK
+    action: BRING
+    material: PUMPKIN
+    amount: 176
+    name: Тыквы
+  '3':
+    slot: 2
+    type: TASK
+    action: BRING
+    material: MELON_SLICE
+    amount: 240
+    name: Ломтики Арбуза
+  '4':
+    slot: 3
+    type: TASK
+    action: BRING
+    material: SUGAR_CANE
+    amount: 224
+    name: Сахарный Тростник
+  '5':
+    slot: 4
+    type: TASK
+    action: BREAK
+    material: WHEAT
+    amount: 288
+    name: Пшеница
+  '6':
+    slot: 5
+    type: TASK
+    action: BREAK
+    material: POTATO
+    amount: 288
+    name: Картошка
+  '7':
+    slot: 6
+    type: TASK
+    action: BRING
+    material: POTATO
+    amount: 224
+    name: Картошка
+  '8':
+    slot: 7
+    type: TASK
+    action: CRAFT
+    material: COOKIE
+    amount: 112
+    name: Печенье
+  '10':
+    slot: 9
+    type: TASK
+    action: CRAFT
+    material: CAKE
+    amount: 192
+    name: Торты
+  '11':
+    slot: 10
+    type: TASK
+    action: BRING
+    material: TORCHFLOWER
+    amount: 120
+    name: Факельник
+  '12':
+    slot: 11
+    type: TASK
+    action: BRING
+    material: CARROT
+    amount: 960
+    name: Морковь
+  '13':
+    slot: 12
+    type: TASK
+    action: BRING
+    material: PUMPKIN
+    amount: 768
+    name: Тыквы
+  '14':
+    slot: 13
+    type: TASK
+    action: BREAK
+    material: CARROT
+    amount: 1216
+    name: Морковь
+  '15':
+    slot: 14
+    type: TASK
+    action: BRING
+    material: MELON_SLICE
+    amount: 1024
+    name: Ломтики Арбуза
+  '16':
+    slot: 15
+    type: TASK
+    action: BRING
+    material: NETHER_WART
+    amount: 640
+    name: Незер Нарост
+  '17':
+    slot: 16
+    type: TASK
+    action: BRING
+    material: BAMBOO
+    amount: 960
+    name: Бамбук
+  '19':
+    slot: 18
+    type: TASK
+    action: CRAFT
+    material: GOLDEN_CARROT
+    amount: 288
+    name: Золотая Морковь
+  '20':
+    slot: 19
+    type: TASK
+    action: CRAFT
+    material: CAKE
+    amount: 336
+    name: Торты
+  '21':
+    slot: 20
+    type: TASK
+    action: BRING
+    material: TORCHFLOWER
+    amount: 208
+    name: Факельник
+  '22':
+    slot: 21
+    type: TASK
+    action: BREAK
+    material: WHEAT
+    amount: 2176
+    name: Пшеница
+  '23':
+    slot: 22
+    type: TASK
+    action: BRING
+    material: SUGAR_CANE
+    amount: 1600
+    name: Сахарный Тростник
+  '24':
+    slot: 23
+    type: TASK
+    action: BREAK
+    material: CARROT
+    amount: 2176
+    name: Морковь
+  '25':
+    slot: 24
+    type: TASK
+    action: BRING
+    material: GLOW_BERRIES
+    amount: 896
+    name: Светящиеся Ягоды
+  '26':
+    slot: 25
+    type: TASK
+    action: BRING
+    material: BEETROOT
+    amount: 1472
+    name: Свёкла
+  '28':
+    slot: 27
+    type: TASK
+    action: BRING
+    material: PUMPKIN
+    amount: 1920
+    name: Тыквы
+  '29':
+    slot: 28
+    type: TASK
+    action: BRING
+    material: WHEAT
+    amount: 2304
+    name: Пшеница
+  '30':
+    slot: 29
+    type: TASK
+    action: BRING
+    material: CARROT
+    amount: 2304
+    name: Морковь
+  '31':
+    slot: 30
+    type: TASK
+    action: BRING
+    material: POTATO
+    amount: 2304
+    name: Картошка
+  '32':
+    slot: 31
+    type: TASK
+    action: BRING
+    material: BEETROOT
+    amount: 2176
+    name: Свёкла
+  '33':
+    slot: 32
+    type: TASK
+    action: BRING
+    material: SUGAR_CANE
+    amount: 2304
+    name: Сахарный Тростник
+  '34':
+    slot: 33
+    type: TASK
+    action: BRING
+    material: MOSS_BLOCK
+    amount: 1152
+    name: Блоки Мха
+  '35':
+    slot: 34
+    type: TASK
+    action: BRING
+    material: MUD
+    amount: 1728
+    name: Грязь
+  '37':
+    slot: 36
+    type: TASK
+    action: BRING
+    material: PUMPKIN
+    amount: 2432
+    name: Тыквы
+  '38':
+    slot: 37
+    type: TASK
+    action: BRING
+    material: GLOW_BERRIES
+    amount: 1728
+    name: Светящиеся Ягоды
+  '39':
+    slot: 38
+    type: TASK
+    action: BRING
+    material: TORCHFLOWER
+    amount: 384
+    name: Факельник
+  '40':
+    slot: 39
+    type: TASK
+    action: BRING
+    material: WHEAT
+    amount: 3000
+    name: Пшеница
+  '41':
+    slot: 40
+    type: TASK
+    action: BRING
+    material: MUD
+    amount: 2304
+    name: Грязь
+  '42':
+    slot: 41
+    type: TASK
+    action: BRING
+    material: POTATO
+    amount: 3000
+    name: Картошка
+  '43':
+    slot: 42
+    type: TASK
+    action: BRING
+    material: NETHER_WART
+    amount: 1920
+    name: Незер Нарост
+  '44':
+    slot: 43
+    type: TASK
+    action: BRING
+    material: MOSS_BLOCK
+    amount: 1536
+    name: Блоки Мха

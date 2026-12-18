@@ -1,0 +1,28 @@
+id: auction
+is-processed: true
+allow-commands: true
+save: true
+enabled: true
+uuid: 4ce5dabc-f370-4a4c-b2bb-3a1c84847065
+world: world_spawn
+location:
+  x: 4.5
+  y: 69.0
+  z: -5.5
+  yaw: 40.358032
+  pitch: -2.8499777
+type: player
+properties:
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_hat: 'true'
+  skin_jacket: 'true'
+  force_body_rotation: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTcyNDEwMjgzMTk0NywKICAicHJvZmlsZUlkIiA6ICI5NWU5ODU1MzMwMmE0ZjdhYjRmNGQwYjZkZmE0MTkwMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJIX19JX19NIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzY0MjIxMDgxZDc4MTcwNDBhNTgyMDAwZjFiOGM1OTMxMTc3M2ZkNTJlNTE4NWYwOWYzODAxYmE4MDE3MzFiYTgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==;J9EXAQrcRu1ImB2gDt8yIjkLVVBtpXVTamgWdNOX9VNfOMvVmPzdV2b9NsEWoNo3Ss1PKkR3eBufF/u7Mn4W8I5GLW/PJ8wrupkkrv8V8nyReyDqcnlRNIQ0f4X8k/TuHaCH55NxYN7KIp+qKeiosEMsDTQbTznOJOV1osYCbDe8Zqa/CrqmD1ZXdFmJpYv1j6Kigj+Hqm8F/lclmhTF0/Yqyeo00jObWidkoQelhRa+Z7rDFAKkua2GIQ6oZoZn6vH08zecfNmPJuuDBcOow4mOOebV5RZyiaeuF+QqRMYZK/w3VPgPj7FmYfe9f+pX99sFU8+vmi+z6FBydDHQVhnh9HResuoyZb/w+E807iFlFOnynDhADetQVcJSERLxhdjCagJjW5M9UMiShSGixY2OCSKP+XixiU1pUk7+EAdFTH/1T99nUGoPkKP98Q+SHkVWU2Dv1FDdPVMSS8ll8hncOkn0A3wmC6UJciX+w7nxhUqBc6cOCP385kRKZdpNrf6nWo2kdeQGva3gCcNm2qxJuD3WfzRj3oantwLkLM6FoBYZ2sSoadl8xLPeeF3Uz6YMH1/xgN08i6DJNDY2nWmGK4U6g7CHWmUys00VARVlCfNG39a/4veyjnIClC0UV1eEWSEdhF0scQYLq3J9qzE8+a9Q4pp9NGykx7Ynv7A=;
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+hologram:
+  lines:
+  - '&e&lАУКЦИОН'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;YWg=;1000;RIGHT_CLICK;0

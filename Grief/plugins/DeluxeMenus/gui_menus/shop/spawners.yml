@@ -1,0 +1,1025 @@
+menu_title: '%cloudapi_menu_shop_spawners%'
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+  
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7у администрации сервера'
+  
+  spawner_1:
+    material: SPAWNER
+    slot: 2
+    display_name: '&6Рассадник'
+    lore:
+      - ''
+      - '&fЦена:&6 139 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 139
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 139'
+      - '[console] cashback give %player_name% points 139'
+      - '[console] si give спавнер 1 %player_name%'
+      - '[refresh]'
+  
+  spawner_3:
+    material: SPAWNER
+    slot: 3
+    amount: 3
+    display_name: '&6Рассадник'
+    lore:
+      - ''
+      - '&fЦена:&6 379 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 379
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 379'
+      - '[console] cashback give %player_name% points 379'
+      - '[console] si give спавнер 3 %player_name%'
+      - '[refresh]'
+  
+  spawner_6:
+    material: SPAWNER
+    slot: 4
+    amount: 6
+    display_name: '&6Рассадник'
+    lore:
+      - ''
+      - '&fЦена:&6 649 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 649
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 649'
+      - '[console] cashback give %player_name% points 649'
+      - '[console] si give спавнер 6 %player_name%'
+      - '[refresh]'
+  
+  spawner_9:
+    material: SPAWNER
+    slot: 5
+    amount: 9
+    display_name: '&6Рассадник'
+    lore:
+      - ''
+      - '&fЦена:&6 899 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 899
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 899'
+      - '[console] cashback give %player_name% points 899'
+      - '[console] si give спавнер 9 %player_name%'
+      - '[refresh]'
+  
+  spawner_12:
+    material: SPAWNER
+    slot: 6
+    amount: 12
+    display_name: '&6Рассадник'
+    lore:
+      - ''
+      - '&fЦена:&6 1099 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1099
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 1099'
+      - '[console] cashback give %player_name% points 1099'
+      - '[console] si give спавнер 12 %player_name%'
+      - '[refresh]'
+  
+  chicken:
+    material: CHICKEN_SPAWN_EGG
+    slot: 9
+    amount: 3
+    display_name: '&6Яйцо призыва курицы'
+    lore:
+      - ''
+      - '&fЦена:&6 89 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 89
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 89'
+      - '[console] cashback give %player_name% points 89'
+      - '[console] give %player_name% CHICKEN_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  stray:
+    material: STRAY_SPAWN_EGG
+    slot: 10
+    amount: 3
+    display_name: '&6Яйцо призыва зимогора'
+    lore:
+      - ''
+      - '&fЦена:&6 119 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 119'
+      - '[console] cashback give %player_name% points 119'
+      - '[console] give %player_name% STRAY_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  cow:
+    material: COW_SPAWN_EGG
+    slot: 11
+    amount: 3
+    display_name: '&6Яйцо призыва коровы'
+    lore:
+      - ''
+      - '&fЦена:&6 149 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 149'
+      - '[console] cashback give %player_name% points 149'
+      - '[console] give %player_name% COW_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  horse:
+    material: HORSE_SPAWN_EGG
+    slot: 12
+    amount: 3
+    display_name: '&6Яйцо призыва лошади'
+    lore:
+      - ''
+      - '&fЦена:&6 149 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 149'
+      - '[console] cashback give %player_name% points 149'
+      - '[console] give %player_name% HORSE_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  sheep:
+    material: SHEEP_SPAWN_EGG
+    slot: 13
+    amount: 3
+    display_name: '&6Яйцо призыва овцы'
+    lore:
+      - ''
+      - '&fЦена:&6 149 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 149'
+      - '[console] cashback give %player_name% points 149'
+      - '[console] give %player_name% SHEEP_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  spider:
+    material: SPIDER_SPAWN_EGG
+    slot: 14
+    amount: 3
+    display_name: '&6Яйцо призыва паука'
+    lore:
+      - ''
+      - '&fЦена:&6 149 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 149'
+      - '[console] cashback give %player_name% points 149'
+      - '[console] give %player_name% SPIDER_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  hoglin:
+    material: HOGLIN_SPAWN_EGG
+    slot: 15
+    amount: 3
+    display_name: '&6Яйцо призыва хоглина'
+    lore:
+      - ''
+      - '&fЦена:&6 179 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 179'
+      - '[console] cashback give %player_name% points 179'
+      - '[console] give %player_name% HOGLIN_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  phantom:
+    material: PHANTOM_SPAWN_EGG
+    slot: 16
+    amount: 3
+    display_name: '&6Яйцо призыва фантома'
+    lore:
+      - ''
+      - '&fЦена:&6 179 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 179'
+      - '[console] cashback give %player_name% points 179'
+      - '[console] give %player_name% PHANTOM_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  slime:
+    material: SLIME_SPAWN_EGG
+    slot: 17
+    amount: 3
+    display_name: '&6Яйцо призыва слизня'
+    lore:
+      - ''
+      - '&fЦена:&6 179 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 179'
+      - '[console] cashback give %player_name% points 179'
+      - '[console] give %player_name% SLIME_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  tropical_fish:
+    material: TROPICAL_FISH_SPAWN_EGG
+    slot: 18
+    amount: 3
+    display_name: '&6Яйцо призыва тропической рыбы'
+    lore:
+      - ''
+      - '&fЦена:&6 179 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 179'
+      - '[console] cashback give %player_name% points 179'
+      - '[console] give %player_name% TROPICAL_FISH_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  blaze:
+    material: BLAZE_SPAWN_EGG
+    slot: 19
+    amount: 3
+    display_name: '&6Яйцо призыва всполоха'
+    lore:
+      - ''
+      - '&fЦена:&6 199 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] give %player_name% BLAZE_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  cave_spider:
+    material: CAVE_SPIDER_SPAWN_EGG
+    slot: 20
+    amount: 3
+    display_name: '&6Яйцо призыва пещерного паука'
+    lore:
+      - ''
+      - '&fЦена:&6 199 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] give %player_name% CAVE_SPIDER_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  husk:
+    material: HUSK_SPAWN_EGG
+    slot: 21
+    amount: 3
+    display_name: '&6Яйцо призыва кадавра'
+    lore:
+      - ''
+      - '&fЦена:&6 199 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] give %player_name% HUSK_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  stray_2:
+    material: STRAY_SPAWN_EGG
+    slot: 22
+    amount: 3
+    display_name: '&6Яйцо призыва зимогора'
+    lore:
+      - ''
+      - '&fЦена:&6 199 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] give %player_name% STRAY_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  turtle:
+    material: TURTLE_SPAWN_EGG
+    slot: 23
+    amount: 3
+    display_name: '&6Яйцо призыва черепахи'
+    lore:
+      - ''
+      - '&fЦена:&6 199 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 199'
+      - '[console] cashback give %player_name% points 199'
+      - '[console] give %player_name% TURTLE_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  creeper:
+    material: CREEPER_SPAWN_EGG
+    slot: 24
+    amount: 3
+    display_name: '&6Яйцо призыва крипера'
+    lore:
+      - ''
+      - '&fЦена:&6 219 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 219'
+      - '[console] cashback give %player_name% points 219'
+      - '[console] give %player_name% CREEPER_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  pillager:
+    material: PILLAGER_SPAWN_EGG
+    slot: 25
+    amount: 3
+    display_name: '&6Яйцо призыва разбойника'
+    lore:
+      - ''
+      - '&fЦена:&6 219 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 219'
+      - '[console] cashback give %player_name% points 219'
+      - '[console] give %player_name% PILLAGER_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  zombie_horse:
+    material: ZOMBIE_HORSE_SPAWN_EGG
+    slot: 26
+    amount: 3
+    display_name: '&6Яйцо призыва лошади-зомби'
+    lore:
+      - ''
+      - '&fЦена:&6 240 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 240
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 240'
+      - '[console] cashback give %player_name% points 240'
+      - '[console] give %player_name% ZOMBIE_HORSE_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  zombified_piglin:
+    material: ZOMBIFIED_PIGLIN_SPAWN_EGG
+    slot: 27
+    amount: 3
+    display_name: '&6Яйцо призыва зомбифицированного пиглина'
+    lore:
+      - ''
+      - '&fЦена:&6 240 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 240
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 240'
+      - '[console] cashback give %player_name% points 240'
+      - '[console] give %player_name% ZOMBIFIED_PIGLIN_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  armadillo:
+    material: ARMADILLO_SPAWN_EGG
+    slot: 28
+    amount: 3
+    display_name: '&6Яйцо призывания броненосца'
+    lore:
+      - ''
+      - '&fЦена:&6 249 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 249'
+      - '[console] cashback give %player_name% points 249'
+      - '[console] give %player_name% ARMADILLO_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  magma_cube:
+    material: MAGMA_CUBE_SPAWN_EGG
+    slot: 29
+    amount: 3
+    display_name: '&6Яйцо призыва магмового куба'
+    lore:
+      - ''
+      - '&fЦена:&6 249 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 249'
+      - '[console] cashback give %player_name% points 249'
+      - '[console] give %player_name% MAGMA_CUBE_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  phantom_2:
+    material: PHANTOM_SPAWN_EGG
+    slot: 30
+    amount: 3
+    display_name: '&6Яйцо призыва фантома'
+    lore:
+      - ''
+      - '&fЦена:&6 249 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 249'
+      - '[console] cashback give %player_name% points 249'
+      - '[console] give %player_name% PHANTOM_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  pillager_2:
+    material: PILLAGER_SPAWN_EGG
+    slot: 31
+    amount: 3
+    display_name: '&6Яйцо призыва разбойника'
+    lore:
+      - ''
+      - '&fЦена:&6 249 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 249'
+      - '[console] cashback give %player_name% points 249'
+      - '[console] give %player_name% PILLAGER_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  rabbit:
+    material: RABBIT_SPAWN_EGG
+    slot: 32
+    amount: 3
+    display_name: '&6Яйцо призыва кролика'
+    lore:
+      - ''
+      - '&fЦена:&6 249 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 249'
+      - '[console] cashback give %player_name% points 249'
+      - '[console] give %player_name% RABBIT_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  zombie_villager:
+    material: ZOMBIE_VILLAGER_SPAWN_EGG
+    slot: 33
+    amount: 3
+    display_name: '&6Яйцо призыва зомби-крестьянина'
+    lore:
+      - ''
+      - '&fЦена:&6 299 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 299
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 299'
+      - '[console] cashback give %player_name% points 299'
+      - '[console] give %player_name% ZOMBIE_VILLAGER_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  sniffer:
+    material: SNIFFER_SPAWN_EGG
+    slot: 34
+    amount: 3
+    display_name: '&6Яйцо призывания нюхача'
+    lore:
+      - ''
+      - '&fЦена:&6 349 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 349
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 349'
+      - '[console] cashback give %player_name% points 349'
+      - '[console] give %player_name% SNIFFER_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  enderman:
+    material: ENDERMAN_SPAWN_EGG
+    slot: 35
+    amount: 3
+    display_name: '&6Яйцо призыва эндермена'
+    lore:
+      - ''
+      - '&fЦена:&6 379 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 379
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 379'
+      - '[console] cashback give %player_name% points 379'
+      - '[console] give %player_name% ENDERMAN_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  breeze:
+    material: BREEZE_SPAWN_EGG
+    slot: 37
+    amount: 3
+    display_name: '&6Яйцо призывания вихря'
+    lore:
+      - ''
+      - '&fЦена:&6 399 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 399
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 399'
+      - '[console] cashback give %player_name% points 399'
+      - '[console] give %player_name% BREEZE_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  piglin_brute:
+    material: PIGLIN_BRUTE_SPAWN_EGG
+    slot: 38
+    amount: 3
+    display_name: '&6Яйцо призыва брутального пиглина'
+    lore:
+      - ''
+      - '&fЦена:&6 399 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 399
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 399'
+      - '[console] cashback give %player_name% points 399'
+      - '[console] give %player_name% PIGLIN_BRUTE_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  witch:
+    material: WITCH_SPAWN_EGG
+    slot: 39
+    amount: 3
+    display_name: '&6Яйцо призыва ведьмы'
+    lore:
+      - ''
+      - '&fЦена:&6 429 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 429
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 429'
+      - '[console] cashback give %player_name% points 429'
+      - '[console] give %player_name% WITCH_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  iron_golem:
+    material: IRON_GOLEM_SPAWN_EGG
+    slot: 40
+    amount: 3
+    display_name: '&6Яйцо призыва железного голема'
+    lore:
+      - ''
+      - '&fЦена:&6 499 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 499
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 499'
+      - '[console] cashback give %player_name% points 499'
+      - '[console] give %player_name% IRON_GOLEM_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  shulker:
+    material: SHULKER_SPAWN_EGG
+    slot: 41
+    amount: 3
+    display_name: '&6Яйцо призыва шалкера'
+    lore:
+      - ''
+      - '&fЦена:&6 699 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 699
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 699'
+      - '[console] cashback give %player_name% points 699'
+      - '[console] give %player_name% SHULKER_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  wither_skeleton:
+    material: WITHER_SKELETON_SPAWN_EGG
+    slot: 42
+    amount: 3
+    display_name: '&6Яйцо призыва визер-скелета'
+    lore:
+      - ''
+      - '&fЦена:&6 699 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 699
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 699'
+      - '[console] cashback give %player_name% points 699'
+      - '[console] give %player_name% WITHER_SKELETON_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  vindicator:
+    material: VINDICATOR_SPAWN_EGG
+    slot: 43
+    amount: 3
+    display_name: '&6Яйцо призыва поборника'
+    lore:
+      - ''
+      - '&fЦена:&6 1499 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1499
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 1499'
+      - '[console] cashback give %player_name% points 1499'
+      - '[console] give %player_name% VINDICATOR_SPAWN_EGG 3'
+      - '[refresh]'
+  
+  random:
+    material: PIG_SPAWN_EGG
+    slot: 49
+    amount: 3
+    display_name: '&b&lРандомное яйцо'
+    lore:
+      - ''
+      - '  &9Призывает: &9&k1234567'
+      - ''
+      - '&fЦена:&6 119 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 119'
+      - '[console] cashback give %player_name% points 119'
+      - '[console] clouditems give random_egg %player_name%'
+      - '[console] clouditems give random_egg %player_name%'
+      - '[console] clouditems give random_egg %player_name%'
+      - '[refresh]'

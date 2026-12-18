@@ -1,0 +1,10 @@
+antiFlyWorlds: [world_the_end]
+otherBlockedCommands: [fly]
+elytraDisabled: false
+chatMessage: true
+titleMessage: false
+antiFlyCreative: false
+notifyNotFlying: true
+toggleFlyingInNonBlockedWorlds: false
+antiFlyFlagName: flight-enabled
+antiElytraFlagName: elytra-enabled

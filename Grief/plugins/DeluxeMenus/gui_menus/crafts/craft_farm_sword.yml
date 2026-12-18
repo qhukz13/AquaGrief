@@ -1,0 +1,54 @@
+menu_title: '%cloudapi_menu_craft_item%'
+size: 54
+items:
+  back:
+    material: BARRIER
+    slot: 8
+    display_name: '&cЗакрыть'
+    click_commands:
+      - '[openguimenu] crafts'
+  
+  required_chain:
+    display_name: "&7Требуется цепочка: &efish"
+    slot: 26
+    material: WRITTEN_BOOK
+    
+  farm_sword:
+    display_name: '&6&lФарм Меч'
+    slot: 24
+    material: NETHERITE_SWORD
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - DAMAGE_ALL;1
+    lore:
+      - '&7Добыча V'
+      - '&7Прочность V'
+      - ''
+      - '&7Можно крафтить &e1 раз в сутки'
+      - '&7Нужно пройти цепочку квестов &efish'
+      - '&eНажмите для просмотра' 
+
+  netherite_sword:
+    material: NETHERITE_SWORD
+    slots: 
+     - 13
+     - 29
+
+  nether_star:
+    material: NETHER_STAR
+    slot: 21
+    
+  bubble_coral:
+    display_name: '&5Осколок Энда'
+    material: BUBBLE_CORAL
+    model_data: 100
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+    - DAMAGE_ALL;1
+    slots:
+     - 11
+     - 12
+     - 20
+     - 22
+     - 30
+     - 31

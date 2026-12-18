@@ -1,0 +1,63 @@
+settings:
+  countdown-seconds: 300
+  final-delay-seconds: 3
+  bossbar: '&4&lВНИМАНИЕ! &fПерезагрузка сервера через &6&l{time} &fсек.'
+  title: '&4&lВНИМАНИЕ!'
+  subtitle: '&fПерезагрузка сервера через &6&l{time} &fсек.'
+  final-title: '&4&lВнимание!'
+  final-subtitle: '&6&lПерезагрузка сервера'
+  notify-times:
+    - 300
+    - 60
+    - 30
+    - 29
+    - 28
+    - 27
+    - 26
+    - 25
+    - 24
+    - 23
+    - 22
+    - 21
+    - 20
+    - 19
+    - 18
+    - 17
+    - 16
+    - 15
+    - 14
+    - 13
+    - 12
+    - 11
+    - 10
+    - 9
+    - 8
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+  pre-shutdown-commands: []
+
+schedule:
+  timezone: 'Europe/Moscow'
+  monday: []
+  tuesday: []
+  wednesday: []
+  thursday: []
+  friday: []
+  saturday: []
+  sunday: []
+
+messages:
+  start-notify: '&bАвто Рестарт &8» &fПерезагрузка сервера через &6{time} &fсек.'
+  stop-notify: '&bАвто Рестарт &8» &6Перезагрузка остановлена'
+  final-notify: '&6Перезагрузка сервера'
+  already-running: '&bАвто Рестарт &8» &cПерезагрузка уже запущена'
+  not-running: '&bАвто Рестарт &8» &cПерезагрузка не запущена'
+  no-perm: '&bАвто Рестарт &8» &cНедостаточно прав'
+  admin-usage: '&bАвто Рестарт &8» &f/cloudrestart <start|stop|reload>'
+  reloaded: '&bАвто Рестарт &8» &aКонфиг перезагружен'
+  reload-failed: '&bАвто Рестарт &8» &cНе удалось перезагрузить config.yml. Подробности в консоли.'

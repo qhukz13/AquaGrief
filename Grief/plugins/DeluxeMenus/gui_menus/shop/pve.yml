@@ -1,0 +1,422 @@
+menu_title: '%cloudapi_menu_shop_pve%'
+size: 54
+items:
+  back:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+  
+  info:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &f%cloudapi_really%'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7у администрации сервера'
+  
+  farm_ball:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWFmMzI4Yzg3YjA2ODUwOWFjYTk4MzRlZmFjZTE5NzcwNWZlNWQ0ZjA4NzE3MzFiN2IyMWNkOTliOWZkZGMifX19
+    slot: 4
+    display_name: '&a&lШар огородника'
+    lore:
+      - '&7Удача III (На растения)'
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&9Выращивает растения вокруг вас'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 319 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 319
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 319'
+      - '[console] cashback give %player_name% points 319'
+      - '[console] si give шар_огородника 1 %player_name%'
+      - '[refresh]' 
+  
+  witch_brewing_stand_2:
+    material: BREWING_STAND
+    slot: 12
+    display_name: '&fЗельеварка ведьмы &62 уровня'
+    lore:
+      - '&7Скорость варки &615 сек'
+      - '&7Тратит в &62 раза больше порошка'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 219 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 219'
+      - '[console] cashback give %player_name% points 219'
+      - '[console] cloudfurnaces give witch_brewing_stand_2 %player_name%'
+      - '[refresh]'
+  
+  witch_brewing_stand_3:
+    material: BREWING_STAND
+    slot: 13
+    display_name: '&fЗельеварка ведьмы &63 уровня'
+    lore:
+      - '&7Скорость варки &610 сек'
+      - '&7Тратит в &63 раза больше порошка'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 274 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 274
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 274'
+      - '[console] cashback give %player_name% points 274'
+      - '[console] cloudfurnaces give witch_brewing_stand_3 %player_name%'
+      - '[refresh]'
+  
+  witch_brewing_stand_4:
+    material: BREWING_STAND
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 14
+    display_name: '&fЗельеварка ведьмы &64 уровня'
+    lore:
+      - '&7Скорость варки &65 сек'
+      - '&7Тратит в &64 раза больше порошка'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 389 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 389
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 389'
+      - '[console] cashback give %player_name% points 389'
+      - '[console] cloudfurnaces give witch_brewing_stand_4 %player_name%'
+      - '[refresh]'
+  
+  speed_furnace:
+    material: FURNACE
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 21
+    display_name: '&5Скоростная Печь'
+    lore:
+      - '&7Работает на &675% &7быстрее'
+      - '&7Потребляет на &c75% &7больше топлива'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 239 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 239
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 239'
+      - '[console] cashback give %player_name% points 239'
+      - '[console] cloudfurnaces give speed_furnace %player_name%'
+      - '[refresh]'
+  
+  lucky_furnace:
+    material: FURNACE
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 22
+    display_name: '&5Везучая Печь'
+    lore:
+      - '&7Имеет &6100% &7шанс удвоить ресурс'
+      - '&7Работает на &c50% &7медленнее'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 249 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 249'
+      - '[console] cashback give %player_name% points 249'
+      - '[console] cloudfurnaces give lucky_furnace %player_name%'
+      - '[refresh]'
+  
+  combination_furnace:
+    material: FURNACE
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 23
+    display_name: '&5Комбинированая Печь'
+    lore:
+      - '&7Имеет &6100% &7шанс удвоить ресурс'
+      - '&7Работает на &630% &7быстрее'
+      - '&7Потребляет &cочень много &7топлива'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 449 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 449
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 449'
+      - '[console] cashback give %player_name% points 449'
+      - '[console] cloudfurnaces give combination_furnace %player_name%'
+      - '[refresh]'
+  
+  speed_smoker:
+    material: SMOKER
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 30
+    display_name: '&5Скоростная Коптильня'
+    lore:
+      - '&7Работает на &675% &7быстрее'
+      - '&7Потребляет на &c75% &7больше топлива'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 239 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 239
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 239'
+      - '[console] cashback give %player_name% points 239'
+      - '[console] cloudfurnaces give speed_smoker %player_name%'
+      - '[refresh]'
+  
+  lucky_smoker:
+    material: SMOKER
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 31
+    display_name: '&5Везучая Коптильня'
+    lore:
+      - '&7Имеет &6100% &7шанс удвоить ресурс'
+      - '&7Работает на &c50% &7медленнее'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 249 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 249'
+      - '[console] cashback give %player_name% points 249'
+      - '[console] cloudfurnaces give lucky_smoker %player_name%'
+      - '[refresh]'
+  
+  combination_smoker:
+    material: SMOKER
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 32
+    display_name: '&5Комбинированая Коптильня'
+    lore:
+      - '&7Имеет &6100% &7шанс удвоить ресурс'
+      - '&7Работает на &630% &7быстрее'
+      - '&7Потребляет &cочень много &7топлива'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 449 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 449
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 449'
+      - '[console] cashback give %player_name% points 449'
+      - '[console] cloudfurnaces give combination_smoker %player_name%'
+      - '[refresh]'
+  
+  speed_blast_furnace:
+    material: BLAST_FURNACE
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 39
+    display_name: '&5Скоростная Плавильня'
+    lore:
+      - '&7Работает на &675% &7быстрее'
+      - '&7Потребляет на &c75% &7больше топлива'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 239 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 239
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 239'
+      - '[console] cashback give %player_name% points 239'
+      - '[console] cloudfurnaces give speed_blast_furnace %player_name%'
+      - '[refresh]'
+  
+  lucky_blast_furnace:
+    material: BLAST_FURNACE
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 40
+    display_name: '&5Везучая Плавильня'
+    lore:
+      - '&7Имеет &6100% &7шанс удвоить ресурс'
+      - '&7Работает на &c50% &7медленнее'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 249 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 249'
+      - '[console] cashback give %player_name% points 249'
+      - '[console] cloudfurnaces give lucky_blast_furnace %player_name%'
+      - '[refresh]'
+  
+  combination_blast_furnace:
+    material: BLAST_FURNACE
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 41
+    display_name: '&5Комбинированая Плавильня'
+    lore:
+      - '&7Имеет &6100% &7шанс удвоить ресурс'
+      - '&7Работает на &630% &7быстрее'
+      - '&7Потребляет &cочень много &7топлива'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 449 &f%cloudapi_really%'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 449
+      deny_commands:
+        - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
+        - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
+    click_commands:
+      - '[message] &bАквики &7» &fУспешная покупка!'
+      - '[console] rubles take %player_name% 449'
+      - '[console] cashback give %player_name% points 449'
+      - '[console] cloudfurnaces give combination_blast_furnace %player_name%'
+      - '[refresh]'

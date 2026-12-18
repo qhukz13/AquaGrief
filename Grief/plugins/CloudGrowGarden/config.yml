@@ -1,0 +1,118 @@
+database:
+  type: "SQLite"
+  host: "localhost"
+  port: 3306
+  username: "admin"
+  password: "admin"
+  playerDatabase: "data"
+
+progression:
+  startingLevel: 0
+  startingExperience: 0
+  rewardUnlockLevel: 1
+  experienceThresholds:
+    tier_1: 100
+    tier_2: 220
+    tier_3: 360
+    tier_4: 520
+    tier_5: 700
+    tier_6: 900
+    tier_7: 1120
+    tier_8: 1360
+    tier_9: 1620
+    tier_10: 1900
+    tier_11: 2200
+    tier_12: 2520
+    tier_13: 2860
+    tier_14: 3220
+    tier_15: 3600
+    tier_16: 4000
+    tier_17: 4420
+    tier_18: 4860
+    tier_19: 5320
+    tier_20: 5800
+
+experienceGain:
+  playtimeMinutes: 10
+  experienceAmount: 10
+
+accessControl:
+  permissionNode: 'quest.easy.complete'
+
+interface:
+  mainMenu:
+    displayTitle: '%cloudapi_menu_growgarden%'
+    inventorySize: 54
+  editorMenu:
+    displayTitle: 'Редактор'
+    inventorySize: 54
+
+displayItems:
+  progressInfo:
+    displayName: '&6&lГроу Гарден Блок'
+    itemType: CLOCK
+    customModel: 10001
+    position: 4
+    description:
+      - '&7Играя на сервере, вы получаете опыт'
+      - '&7за отыгранное время'
+      - '&7Чем больше опыта, тем лучше награда'
+      - ''
+      - '&f✦ &aВаш опыт: &e%exp%'
+      - '&f✦ &aУровень: &6%level% &7(&e%next_lvl_exp% &7опыта)'
+      - ''
+      - '&7▸ Выберите один из трех предметов'
+      - '&7▸ После получения уровень сбрасывается'
+      - ''
+      - '&6⚡ &e&lBattlePass &6квесты дают бонусный опыт'
+      - ''
+      - '&d⟲ &fАссортимент обновляется каждый час'
+      - '&d⟲ &fили при достижении нового уровня'
+
+rewardsConfig:
+  randomizeSelection: true
+  randomizeQuantity: true
+  autoRefresh: true
+  refreshInterval: 60
+  displaySlots:
+    - 30
+    - 31
+    - 32
+  itemDescription:
+    - '&bНажмите, чтобы забрать награду'
+  lockedDisplayName: '&c&lНет доступных наград'
+  lockedDescription:
+    - ''
+    - '&7На данный момент нет подходящих'
+    - '&7наград для вашего уровня опыта'
+    - ''
+    - '&d⟲ &fНаграды обновляются каждый час'
+    - '&d⟲ &fили при достижении нового уровня'
+    - ''
+
+messages:
+  experienceGained: '&b&lГроу-Гарден &7» &fПолучен опыт: &e%expGived%'
+  rewardClaimed: '&b&lГроу-Гарден &7» &fВы получили награду'
+  noRewardsAvailable: '&b&lГроу-Гарден &7» &cНет доступных наград'
+  adminExpGiven: '&b&lГроу-Гарден &7» &fВы выдали игроку &6%player% %amount% &fопыта'
+  expReceived: '&b&lГроу-Гарден &7» &fВам выдано &6%amount% &fопыта'
+  adminExpTaken: '&b&lГроу-Гарден &7» &fВы сняли у игрока &6%player% %amount% &fопыта'
+  expTaken: '&b&lГроу-Гарден &7» &fУ вас снято &6%amount% &fопыта'
+  adminExpSet: '&b&lГроу-Гарден &7» &fВы установили игроку &6%player% %amount% &fопыта'
+  expUpdated: '&b&lГроу-Гарден &7» &fВам установлено &6%amount% &fопыта'
+  configReloaded: '&b&lГроу-Гарден &7» &aКонфиг перезагружен'
+  playerOffline: '&b&lГроу-Гарден &7» &fИгрок &6%player% &fне найден'
+  insufficientPermissions: '&b&lГроу-Гарден &7» &cУ вас нет прав'
+  invalidNumber: '&b&lГроу-Гарден &7» &fНекорректное число'
+  invalidCommand:
+    - '&b&lГроу-Гарден &7» &f/cloudgrowgarden'
+    - '&b&lГроу-Гарден &7» &f/cloudgrowgarden reload'
+    - '&b&lГроу-Гарден &7» &f/cloudgrowgarden edit'
+    - '&b&lГроу-Гарден &7» &f/cloudgrowgarden give exp (игрок) (кол-во)'
+    - '&b&lГроу-Гарден &7» &f/cloudgrowgarden take exp (игрок) (кол-во)'
+    - '&b&lГроу-Гарден &7» &f/cloudgrowgarden set exp (игрок) (кол-во)'
+  questNotCompleted: '&b&lГроу-Гарден &7» &cНеобходимо пройти &2&lДжамшута'
+  consoleMenuBlocked: '&cОткрыть меню можно только игроку'
+  consoleEditorBlocked: '&cМеню можно открыть только игроку'
+  editorSaved: '&b&lГроу-Гарден &7» &aПредметы сохранены'
+  databaseReset: '&b&lГроу-Гарден &7» &aБаза данных очищена'

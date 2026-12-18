@@ -1,0 +1,80 @@
+name: 'far'
+type: DEFAULT
+active_worlds:
+  - 'world'
+teleport_to_first_world: true
+server_to_move: ''
+min_players_to_use: -1
+invulnerable_after_teleport: -1
+specifications:
+  teleport_on_first_join: false
+  void_worlds:
+    - world
+  respawn_worlds: []
+costs:
+  money_type: VAULT
+  money_cost: -1
+  hunger_cost: -1
+  experience_cost: -1
+location_generation_options:
+  shape: SQUARE
+  gen_format: RECTANGULAR
+  min_x: -2500
+  max_x: 2500
+  min_z: -2500
+  max_z: 2500
+  center_x: 0
+  center_z: 0
+  min_near_point_distance: 30
+  max_near_point_distance: 60
+  max_location_attempts: 50
+cooldown:
+  default_cooldown: 60
+  group_cooldowns:
+    default: 60
+  use_last_group_cooldown: true
+  teleport_cooldown: -1
+bossbar:
+  enabled: false
+  title: '&fТелепортация через: &5%time%'
+  color: WHITE
+  style: SEGMENTED_12
+particles:
+  pre_teleport:
+    enabled: false
+    id: FLAME
+    dots: 2
+    radius: 1.25
+    invert: true
+    jumping: false
+    move_near: true
+  after_teleport:
+    enabled: false
+    id: FLAME
+    count: 45
+    radius: 1.25
+    speed: 0.0
+restrictions:
+  move: false
+  damage: false
+avoid:
+  blocks:
+    blacklist: true
+    list:
+      - 'LAVA'
+      - 'WATER'
+      - 'AIR'
+  biomes:
+    blacklist: true
+    list: []
+  regions: true
+  towns: false
+actions:
+  pre_teleport: []
+  on_cooldown: []
+  after_teleport:
+    - '[MESSAGE] &bРтп &7» &aВы были успешно телепортированы, приятной игры!'
+    - '[MESSAGE] &bРтп &7» &fВаши координаты: &6%x% %y% %z%'
+messages:
+  prefix: '&bРтп &7»'
+  no_perms: '%prefix% &cУ вас нет прав на использование данного вида телепортации'
