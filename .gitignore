@@ -1,0 +1,22 @@
+# data of a running server never goes to the repository
+/runtime/*
+!/runtime/README.txt
+/logs/*
+!/logs/README.txt
+/backups/
+/Velocity/forwarding.secret
+/*/logs/
+/*/cache/
+/*/libraries/
+/*/versions/
+.paper-remapped/
+*.db
+*.db-wal
+*.db-shm
+*.mv.db
+usercache.json
+session.lock
+playerdata/
+stats/
+advancements/
+userdata/

@@ -16,7 +16,7 @@ function Save-State { Write-Atomic $StateFile ($state | ConvertTo-Json -Depth 5)
 
 function Get-Arguments($c) {
     $enc = '-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Dstdin.encoding=UTF-8'
-    if ($c.Id -eq 'pack') { return "-Xmx64m -m jdk.httpserver -b 127.0.0.1 -p $($c.Port) -d `"$(Join-Path $Root (Join-Path 'Velocity' 'resourcepack'))`"" }
+    if ($c.Id -eq 'pack') { return "-Xmx64m -m jdk.httpserver -b $(if (Test-Public $settings) { '0.0.0.0' } else { '127.0.0.1' }) -p $($c.Port) -d `"$(Join-Path $Root (Join-Path 'Velocity' 'resourcepack'))`"" }
     $mb = $plan[$c.Id]; $ms = [Math]::Min($mb, [Math]::Max(256, [int]($mb / 2)))
     $base = "-Xms${ms}M -Xmx${mb}M $enc -Dterminal.jline=false -Dterminal.ansi=false -XX:+IgnoreUnrecognizedVMOptions --enable-native-access=ALL-UNNAMED -XX:+UseG1GC -XX:+ParallelRefProcEnabled"
     if ($c.Id -eq 'velocity') { return "$base -XX:G1HeapRegionSize=4M -XX:MaxInlineLevel=15 -jar velocity.jar" }

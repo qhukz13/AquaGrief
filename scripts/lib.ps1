@@ -34,7 +34,7 @@ function New-Dir([string]$Path) { [void][IO.Directory]::CreateDirectory($Path) }
 # ---------- настройки ----------
 function Get-Settings {
     $s = @{ GRIEF_RAM_MB = 'auto'; LOBBY_RAM_MB = 'auto'; VELOCITY_RAM_MB = 'auto'; JAVA_PATH = ''
-            GRIEF_JAVA_PATH = ''; LOBBY_JAVA_PATH = ''; VELOCITY_JAVA_PATH = ''; START_TIMEOUT_SEC = 'auto'; STOP_TIMEOUT_SEC = '180' }
+            GRIEF_JAVA_PATH = ''; LOBBY_JAVA_PATH = ''; VELOCITY_JAVA_PATH = ''; START_TIMEOUT_SEC = 'auto'; STOP_TIMEOUT_SEC = '180'; PUBLIC_ACCESS = 'no'; PUBLIC_ADDRESS = 'auto' }
     $file = Join-Path $Root 'server-settings.conf'
     if ([IO.File]::Exists($file)) {
         foreach ($line in (Read-TextFile $file) -split "`r?`n") {
@@ -42,6 +42,37 @@ function Get-Settings {
         }
     }
     $s
+}
+
+# ---------- сеть ----------
+function Test-Public($Settings) { "$($Settings.PUBLIC_ACCESS)".ToLower() -in 'yes', 'y', 'true', '1', 'да' }
+function Get-LocalAddresses {
+    # IPv4 этого компьютера; первым идёт адрес сети, через которую работает интернет
+    $l = @()
+    foreach ($n in [Net.NetworkInformation.NetworkInterface]::GetAllNetworkInterfaces()) {
+        if ("$($n.OperationalStatus)" -ne 'Up' -or "$($n.NetworkInterfaceType)" -eq 'Loopback') { continue }
+        $p = $n.GetIPProperties(); $gw = @($p.GatewayAddresses | Where-Object { "$($_.Address.AddressFamily)" -eq 'InterNetwork' -and "$($_.Address)" -ne '0.0.0.0' }).Count -gt 0
+        foreach ($a in $p.UnicastAddresses) { if ("$($a.Address.AddressFamily)" -eq 'InterNetwork' -and "$($a.Address)" -notlike '169.254.*') { $l += New-Object PSObject -Property @{ Ip = "$($a.Address)"; Name = $n.Name; Main = $gw } } }
+    }
+    @($l | Where-Object { $_.Main }) + @($l | Where-Object { -not $_.Main })
+}
+function Get-PublicAddress($Settings) {
+    $a = "$($Settings.PUBLIC_ADDRESS)".Trim()
+    if ($a -and $a -ne 'auto') { if ($a -notmatch '^[A-Za-z0-9.-]+$') { throw "PUBLIC_ADDRESS: '$a' не похоже на адрес. Нужен IP или домен без порта и http://" }; return $a }
+    $l = @(Get-LocalAddresses); if ($l.Count) { $l[0].Ip } else { '127.0.0.1' }
+}
+function Set-Network($Settings) {
+    # Lobby и Grief всегда остаются на 127.0.0.1
+    $pub = Test-Public $Settings; $ip = if ($pub) { Get-PublicAddress $Settings } else { '127.0.0.1' }
+    $edits = @(
+        @('Velocity/velocity.toml', '(?m)^bind = "[^"]*"', ('bind = "' + $(if ($pub) { '0.0.0.0' } else { '127.0.0.1' }) + ':25565"')),
+        @('Velocity/plugins/forcepack/config.toml', '(?m)^resourcepack\.urls = \["http://[^/"]+/', ('resourcepack.urls = ["http://' + $ip + ':25568/')),
+        @('Grief/plugins/voicechat/voicechat-server.properties', '(?m)^bind_address=[^\r\n]*', ('bind_address=' + $(if ($pub) { '*' } else { '127.0.0.1' }))))
+    foreach ($e in $edits) {
+        $p = Join-Path $Root $e[0]; if (-not [IO.File]::Exists($p)) { continue }
+        $t = Read-TextFile $p; if ($t -notmatch $e[1]) { throw "Не найдена сетевая настройка в $($e[0])" }
+        $n = [regex]::Replace($t, $e[1], $e[2]); if ($n -cne $t) { Write-TextFile $p $n }
+    }
 }
 
 # ---------- память ----------
@@ -350,6 +381,10 @@ function Invoke-Checks([switch]$Full) {
         catch [Net.WebException] { if ($_.Exception.Response) { Say-Ok 'Интернет есть (первый запуск докачает файлы Mojang и библиотеки)' } else { Say-Warn 'Нет связи с серверами Mojang. Первый запуск требует интернета, дальше можно без него.' } }
         catch { Say-Warn 'Не удалось проверить интернет. Он нужен для первого запуска.' }
     }
+    try {
+        Set-Network $settings
+        if (Test-Public $settings) { Say-Ok "Вход с других компьютеров включён, ресурс-пак по адресу $(Get-PublicAddress $settings). Выключить: PUBLIC_ACCESS=no" } else { Say-Ok 'Вход только с этого компьютера (PUBLIC_ACCESS=no)' }
+    } catch { Say-Err $_.Exception.Message; $ok = $false }
     if (Sync-Secrets) { Say-Ok 'Созданы уникальные секретные ключи (их не нужно никому отправлять)' } else { Say-Ok 'Секретные ключи на месте и совпадают' }
     if (Test-Eula) { Say-Ok 'EULA Minecraft принята' } elseif (-not (Request-Eula)) { $ok = $false }
     $ok

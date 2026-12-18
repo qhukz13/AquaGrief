@@ -18,6 +18,11 @@ Velocity 3.5.0 (LimboAuth: регистрация и вход, MiniMOTD, SkinsRe
 
 Одной Java 25 достаточно для всего.
 
+## Доступ и обновления
+
+- `PUBLIC_ACCESS=yes`: Velocity 25565, ресурс-пак 25568 и голосовой чат 38512 UDP принимают подключения извне. `no`: только этот компьютер. Настройку применяет launcher при каждом запуске.
+- `UPDATE.bat` берёт новые файлы из https://github.com/qhukz13/AquaGrief и при необходимости скачивает переносной Git. Миры, игроков, базы, ключи и EULA не трогает; ваши правки в конфигах объединяет с новыми; прежние файлы складывает в `backups`.
+
 ## Связи и данные
 
 - Вход: игрок попадает в комнату LimboAuth (`/register`, `/login`), затем в Lobby. На Grief ведут компас и NPC.
@@ -33,6 +38,7 @@ Velocity 3.5.0 (LimboAuth: регистрация и вход, MiniMOTD, SkinsRe
 | Адрес | Когда |
 |---|---|
 | piston-data.mojang.com, официальные репозитории Maven | Первый запуск: ядро и библиотеки |
+| github.com | `UPDATE.bat`: обновления и Git |
 | api.adoptium.net, github.com/adoptium | Только если вы согласились скачать Java |
 | Mojang, mineskin.org | SkinsRestorer и NPC: загрузка скинов |
 

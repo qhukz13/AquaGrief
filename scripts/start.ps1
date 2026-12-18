@@ -4,7 +4,15 @@ function Show-Status($s) {
     $line = '=' * 40
     Say ''; Say $line 'Cyan'; Say '            AQUAGRIEF SERVER' 'White'; Say $line 'Cyan'; Say ''
     foreach ($c in 'velocity', 'lobby', 'grief') { $v = & $on $c; Say ('  {0,-10}{1}' -f (@{ velocity = 'Velocity:'; lobby = 'Lobby:'; grief = 'Grief:' }[$c]), $v) $(if ($v -eq 'ONLINE') { 'Green' } else { 'Red' }) }
-    Say ''; Say "  Minecraft: $($s.mcVersion)" 'White'; Say ''; Say '  Подключение:' 'White'; Say '  localhost:25565' 'Cyan'; Say '  127.0.0.1:25565' 'Cyan'; Say ''; Say $line 'Cyan'
+    Say ''; Say "  Minecraft: $($s.mcVersion)" 'White'; Say ''; Say '  Подключение:' 'White'; Say '  localhost:25565' 'Cyan'; Say '  127.0.0.1:25565' 'Cyan'
+    $cfg = Get-Settings
+    if (Test-Public $cfg) {
+        Say ''; Say '  Для друзей:' 'White'
+        if ($cfg.PUBLIC_ADDRESS -and $cfg.PUBLIC_ADDRESS -ne 'auto') { Say "  $($cfg.PUBLIC_ADDRESS):25565" 'Cyan' }
+        foreach ($a in @(Get-LocalAddresses)) { Say "  $($a.Ip):25565   ($($a.Name))" 'Cyan' }
+        Say '  Не получается войти: README.txt, раздел "ИГРАТЬ С ДРУЗЬЯМИ"'
+    }
+    Say ''; Say $line 'Cyan'
     foreach ($w in @($s.warnings)) { if ($w) { Say-Warn $w } }
     Say ''; Say 'Это окно можно закрыть. Окно "AquaGrief: НЕ ЗАКРЫВАЙТЕ" должно остаться.'; Say 'Остановить сервер: STOP.bat     Отправить команду: CONSOLE.bat'
 }
