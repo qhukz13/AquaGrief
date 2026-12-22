@@ -23,6 +23,7 @@ if (Test-Supervisor) {
     Say-Err "Сервер сейчас занят (состояние: $($s.phase)). Подождите или запустите STOP.bat."; exit 1
 }
 if (@(Get-Orphans).Count) { Say-Err 'Остались работающие серверы AquaGrief от прошлого запуска. Сначала запустите STOP.bat.'; exit 1 }
+if ([IO.File]::Exists((Join-Path $Root 'runtime/update.pending'))) { Say-Err 'Обновление или откат прервались на середине, файлы от разных версий. Запустите UPDATE.bat, чтобы закончить, или ROLLBACK.bat, чтобы вернуть прежние.'; exit 1 }
 if (-not (Invoke-Checks)) { Say ''; Say-Err 'Запуск отменён. Исправьте ошибки выше и попробуйте снова.'; exit 1 }
 
 New-Dir $StateDir; if ([IO.File]::Exists($StateFile)) { [IO.File]::Delete($StateFile) }

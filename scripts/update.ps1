@@ -2,11 +2,12 @@
 # Обновление AquaGrief из GitHub. Миры, игроки, ключи и базы данных не изменяются.
 $RepoUrl = if ($env:AQUAGRIEF_REPO) { $env:AQUAGRIEF_REPO } else { 'https://github.com/qhukz13/AquaGrief.git' }
 $Branch = 'main'
-$GitDir = Join-Path $Root 'runtime/repo.git'; $Tmp = Join-Path $Root 'runtime/update-tmp'; $Stamp = Join-Path $Root 'runtime/update.commit'
+$GitDir = Join-Path $Root 'runtime/repo.git'; $Tmp = Join-Path $Root 'runtime/update-tmp'; $Stamp = Join-Path $Root 'runtime/update.commit'; $Pending = Join-Path $Root 'runtime/update.pending'
+function Log([string]$t) { New-Dir $LogDir; [IO.File]::AppendAllText((Join-Path $LogDir 'update.log'), ('{0:yyyy-MM-dd HH:mm:ss} обновление: {1}' -f (Get-Date), $t) + "`r`n", $Utf8) }
 # никогда не трогаем: данные этого сервера
 $Protected = '^(Grief|Lobby)/world[^/]*/|^(logs|runtime|backups)/|^Velocity/(resourcepack/|forwarding\.secret$)|(^|/)(eula\.txt|ops\.json|whitelist\.json|banned-[a-z]+\.json|usercache\.json)$|\.db$|^\.git'
 # код самой сборки: всегда берём новую версию
-$Code = '^(scripts|docs)/|^[A-Z]+\.bat$|^README\.txt$'
+$Code = '^(scripts|docs)/|^[A-Z-]+\.bat$|^(README|TESTING_RU)\.txt$'
 $Text = '\.(yml|yaml|json|conf|toml|properties|txt|md|bbmodel|mcmeta)$'
 
 function Find-Git {
@@ -64,7 +65,12 @@ function Export-Files([string]$Commit, [string[]]$Paths, [string]$Dir) {
 }
 
 Say 'AquaGrief: обновление' 'Cyan'
-if ((Test-Supervisor) -or @(Get-Orphans).Count) { Say-Err 'Сервер работает. Сначала запустите STOP.bat.'; exit 1 }
+if ((Test-Supervisor) -or @(Get-Orphans).Count) {
+    Say-Warn 'Сервер работает, обновлять его можно только выключенным.'
+    if ("$(Read-Host '  Остановить сервер сейчас? Миры сохранятся (y/n)')".Trim().ToLower() -notin 'y', 'yes', 'д', 'да') { Say-Err 'Обновление отменено. Сначала запустите STOP.bat.'; exit 1 }
+    & (Join-Path $PSScriptRoot 'stop.ps1')
+    if ((Test-Supervisor) -or @(Get-Orphans).Count) { Say-Err 'Сервер не остановился. Запустите STOP.bat, затем UPDATE.bat.'; exit 1 }
+}
 try {
     $Git = Find-Git
     if (-not $Git) { Say 'Git не найден, скачиваю переносную версию (права администратора не нужны).'; Install-Git; $Git = Find-Git; if (-not $Git) { throw 'Git не запускается. Проверьте антивирус.' } }
@@ -75,7 +81,7 @@ try {
     try { [void](Invoke-Git "$gitArg fetch -q --no-tags --filter=blob:none origin +refs/heads/${Branch}:refs/remotes/origin/$Branch") }
     catch { throw 'Не удалось получить обновления. Проверьте интернет. Если репозиторий закрытый, нужен вход в аккаунт GitHub, у которого есть к нему доступ.' }
     $new = (Invoke-Git "$gitArg rev-parse refs/remotes/origin/$Branch").Trim()
-    if ([IO.File]::Exists($Stamp) -and (Read-TextFile $Stamp).Trim() -eq $new) { Say-Ok 'У вас последняя версия.'; exit 0 }
+    if (-not [IO.File]::Exists($Pending) -and [IO.File]::Exists($Stamp) -and (Read-TextFile $Stamp).Trim() -eq $new) { Say-Ok 'У вас последняя версия.'; exit 0 }
 
     $treeNew = Get-Tree $new; $commits = @((Invoke-Git "$gitArg rev-list --first-parent --max-count=200 $new").Split("`n") | Where-Object { $_ })
     $trees = @{}; foreach ($c in $commits) { $trees[$c] = Get-Tree $c }
@@ -99,27 +105,57 @@ try {
         if ($b -eq $n) { continue }                                 # меняли только вы
         if ($b -and $p -match $Text) { $merge += $p } else { $keep += $p }
     }
-    if (-not ($put.Count + $merge.Count + $del.Count + $keep.Count)) { Write-TextFile $Stamp $new; Say-Ok 'У вас последняя версия.'; exit 0 }
+    if (-not ($put.Count + $merge.Count + $del.Count + $keep.Count)) { Write-TextFile $Stamp $new; if ([IO.File]::Exists($Pending)) { [IO.File]::Delete($Pending) }; Say-Ok 'У вас последняя версия.'; exit 0 }
     Say "Найдено обновление: новых и изменённых файлов $($put.Count + $merge.Count), удалённых $($del.Count). Скачиваю..."
     $nd = Join-Path $Tmp 'new'; $bd = Join-Path $Tmp 'base'
-    Export-Files $new ($put + $merge + $keep) $nd; Export-Files $base $merge $bd
-
-    $bk = Join-Path $Root ('backups/update-{0:yyyy-MM-dd_HH-mm-ss}' -f (Get-Date))
-    function Backup([string]$p) { $s = Join-Path $Root $p; if ([IO.File]::Exists($s)) { $d = Join-Path $bk $p; New-Dir (Split-Path -Parent $d); [IO.File]::Copy($s, $d, $true) } }
-    function Keep-New([string]$p) { $d = Join-Path $bk "_new/$p"; New-Dir (Split-Path -Parent $d); [IO.File]::Copy((Join-Path $nd $p), $d, $true) }
-    $done = 0
-    foreach ($p in $merge) {
-        $m = Join-Path $Tmp 'merged'; [IO.File]::Copy((Join-Path $Root $p), $m, $true)
-        [void](Invoke-Git "$gitArg merge-file -q `"$m`" `"$(Join-Path $bd $p)`" `"$(Join-Path $nd $p)`"" -AnyCode)
-        if ($GitCode -eq 0) { Backup $p; [IO.File]::Copy($m, (Join-Path $Root $p), $true); $done++ } else { $keep += $p }
+    Export-Files $new (@($put + $merge + $keep) + @('scripts/release.json' | Where-Object { $treeNew.ContainsKey($_) }) | Select-Object -Unique) $nd; Export-Files $base $merge $bd
+    # содержимое сверяется с контрольными суммами Git до первого изменения
+    function Test-Files([string[]]$Paths, [string]$Dir) {
+        if (-not $Paths.Count) { return }
+        $h = (Invoke-Git "$gitArg --work-tree=`"$Dir`" hash-object --no-filters --stdin-paths" ((($Paths | ForEach-Object { "$Dir/$_" }) -join "`n") + "`n")).Split("`n")
+        for ($k = 0; $k -lt $Paths.Count; $k++) { if ($h[$k].Trim() -ne $treeNew[$Paths[$k]]) { throw "Контрольная сумма не совпала: $($Paths[$k])" } }
     }
-    foreach ($p in $put) { Backup $p; $d = Join-Path $Root $p; New-Dir (Split-Path -Parent $d); [IO.File]::Copy((Join-Path $nd $p), $d, $true); $done++ }
-    foreach ($p in $del) { Backup $p; [IO.File]::Delete((Join-Path $Root $p)) }
+    Test-Files $put $nd
+    $ri = Join-Path $nd 'scripts/release.json'; $rel = if ([IO.File]::Exists($ri)) { Read-TextFile $ri | ConvertFrom-Json } else { $null }; $ver = if ($rel) { "$($rel.version)" } else { $new.Substring(0, 7) }
+    $alien = @($rel.core | Where-Object { $_ -and $local.ContainsKey($_) -and -not $known.Contains("$($local[$_]) $_") })
+    if ($alien.Count) {
+        Say-Warn 'Эти плагины у вас другой версии, обновление с ними не проверялось:'; $alien | ForEach-Object { Say "    $_" }
+        if ("$(Read-Host '  Всё равно обновить? (y/n)')".Trim().ToLower() -notin 'y', 'yes', 'д', 'да') { Say 'Отменено, ничего не изменено.'; exit 1 }
+    }
+
+    # прерванное обновление продолжаем в той же резервной копии, чтобы откат вернул самые первые файлы
+    $bk = ''; $wasRep = @(); $wasAdd = @()
+    if ([IO.File]::Exists($Pending)) { $x = (Read-TextFile $Pending).Trim(); if ($x -match '^backups/update-[\d_-]+$' -and [IO.File]::Exists((Join-Path $Root "$x/rollback.json"))) { $bk = Join-Path $Root $x; $j = Read-TextFile (Join-Path $bk 'rollback.json') | ConvertFrom-Json; $wasRep = @($j.replaced); $wasAdd = @($j.added); Say-Warn 'Прошлое обновление прервалось, заканчиваю его.' } }
+    if (-not $bk) { $bk = Join-Path $Root ('backups/update-{0:yyyy-MM-dd_HH-mm-ss}' -f (Get-Date)) }
+    function Backup([string]$p) { $s = Join-Path $Root $p; $d = Join-Path $bk $p; if ([IO.File]::Exists($s) -and -not [IO.File]::Exists($d) -and $wasAdd -notcontains $p) { New-Dir (Split-Path -Parent $d); [IO.File]::Copy($s, $d, $true) } }
+    function Install-File([string]$From, [string]$p) { $d = Join-Path $Root $p; New-Dir (Split-Path -Parent $d); $t = "$d.new~"; [IO.File]::Copy($From, $t, $true); Move-Item -LiteralPath $t -Destination $d -Force }
+    function Keep-New([string]$p) { $d = Join-Path $bk "_new/$p"; New-Dir (Split-Path -Parent $d); [IO.File]::Copy((Join-Path $nd $p), $d, $true) }
+    $ready = @(); $k = 0
+    foreach ($p in $merge) {
+        $m = Join-Path $Tmp ('merged{0}' -f ++$k); [IO.File]::Copy((Join-Path $Root $p), $m, $true)
+        [void](Invoke-Git "$gitArg merge-file -q `"$m`" `"$(Join-Path $bd $p)`" `"$(Join-Path $nd $p)`"" -AnyCode)
+        if ($GitCode -eq 0) { $ready += , @($p, $m) } else { $keep += $p }
+    }
+    # сначала полная копия и список для отката, потом замена файлов
+    $touch = @($put) + @($ready | ForEach-Object { $_[0] }) + @($del); $rep = @($touch | Where-Object { [IO.File]::Exists((Join-Path $Root $_)) -and $wasAdd -notcontains $_ }); $add = @($touch | Where-Object { $rep -notcontains $_ -and $wasAdd -notcontains $_ -and $wasRep -notcontains $_ })
+    foreach ($p in $rep) { Backup $p }
+    if ($touch.Count) {
+        New-Dir $bk; Write-TextFile (Join-Path $bk 'rollback.json') ([ordered]@{ from = $base; to = $new; version = $ver; replaced = @($wasRep + $rep | Select-Object -Unique); added = @($wasAdd + $add) } | ConvertTo-Json -Depth 4)
+        Write-TextFile $Pending ('backups/' + [IO.Path]::GetFileName($bk)); Log "начато, $($base.Substring(0, 7)) -> $ver, копия $bk"
+    }
+    foreach ($x in $ready) { Install-File $x[1] $x[0] }
+    foreach ($p in $put) { Install-File (Join-Path $nd $p) $p }
+    foreach ($p in $del) { [IO.File]::Delete((Join-Path $Root $p)) }
+    Test-Files $put $Root; $done = $ready.Count + $put.Count
     foreach ($p in $keep) { Keep-New $p }
-    Write-TextFile $Stamp $new
-    Say-Ok "Обновлено файлов: $done, удалено: $($del.Count). Миры, игроки и ключи не тронуты."
-    if ([IO.Directory]::Exists($bk)) { Say "  Прежние версии: $bk" }
+    Write-TextFile $Stamp $new; if ([IO.File]::Exists($Pending)) { [IO.File]::Delete($Pending) }; Log "готово, версия $ver, файлов $done, удалено $($del.Count), оставлено ваших $($keep.Count)"
+    Say-Ok "Версия $ver. Обновлено файлов: $done, удалено: $($del.Count). Миры, игроки и ключи не тронуты."
+    if ([IO.Directory]::Exists($bk)) { Say "  Прежние версии: $bk"; Say '  Вернуть их: ROLLBACK.bat' }
     if ($keep.Count) { Say-Warn 'Эти файлы изменены и у вас, и в обновлении. Оставлены ваши, новые лежат в папке _new рядом с прежними:'; $keep | ForEach-Object { Say "    $_" } }
     Say ''; Say 'Готово. Запустите START.bat' 'Green'; exit 0
-} catch { Say ''; Say-Err $_.Exception.Message; Say 'Сервер можно запускать и без обновления.'; exit 1 }
+} catch {
+    Say ''; Say-Err $_.Exception.Message; try { Log "ошибка: $($_.Exception.Message)" } catch { }
+    if ([IO.File]::Exists($Pending)) { Say-Warn 'Обновление прервалось на середине. Запустите UPDATE.bat ещё раз или ROLLBACK.bat, чтобы вернуть прежние файлы.' } else { Say 'Сервер можно запускать и без обновления.' }
+    exit 1
+}
 finally { if ([IO.Directory]::Exists($Tmp)) { try { [IO.Directory]::Delete($Tmp, $true) } catch { } } }
