@@ -276,12 +276,12 @@
 },
 {
 "p": "scripts/rollback.ps1",
-"sha": "0bb663766561f58c03b3e53637bcdc9135d1bb8216c628d545841ad2216c5ac5",
+"sha": "8be4f24aabcd61b9de0b1ec681bc35509cfb26a145ab2c1d273d0ac00e7d4c43",
 "new": true
 },
 {
 "p": "scripts/start.ps1",
-"sha": "8fca5c6baa209ec99e61d9e0a82ca87a25b57cdc17776918d57c28965618e5aa",
+"sha": "5cc8a510e08fcc7a800249c35d4e2b146b78ba38de91af44ffc01e3858d884bb",
 "new": false
 },
 {
@@ -291,7 +291,7 @@
 },
 {
 "p": "scripts/update.ps1",
-"sha": "88bb0f4faf941e7b4502dc4aa4613adc2f1f62fca5d471452cbed8b5c30a3c76",
+"sha": "9ce8085814c9a472a2dc5942fef90c886bf20a989f9e25aca6d3d906165eb318",
 "new": false
 }
 ]

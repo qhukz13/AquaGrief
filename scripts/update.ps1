@@ -81,7 +81,8 @@ try {
     try { [void](Invoke-Git "$gitArg fetch -q --no-tags --filter=blob:none origin +refs/heads/${Branch}:refs/remotes/origin/$Branch") }
     catch { throw 'Не удалось получить обновления. Проверьте интернет. Если репозиторий закрытый, нужен вход в аккаунт GitHub, у которого есть к нему доступ.' }
     $new = (Invoke-Git "$gitArg rev-parse refs/remotes/origin/$Branch").Trim()
-    if (-not [IO.File]::Exists($Pending) -and [IO.File]::Exists($Stamp) -and (Read-TextFile $Stamp).Trim() -eq $new) { Say-Ok 'У вас последняя версия.'; exit 0 }
+    $RelFile = Join-Path $Root 'scripts/release.json'
+    if (-not [IO.File]::Exists($Pending) -and [IO.File]::Exists($RelFile) -and [IO.File]::Exists($Stamp) -and (Read-TextFile $Stamp).Trim() -eq $new) { Say-Ok 'У вас последняя версия.'; exit 0 }
 
     $treeNew = Get-Tree $new; $commits = @((Invoke-Git "$gitArg rev-list --first-parent --max-count=200 $new").Split("`n") | Where-Object { $_ })
     $trees = @{}; foreach ($c in $commits) { $trees[$c] = Get-Tree $c }
@@ -90,8 +91,14 @@ try {
     foreach ($c in $commits) { foreach ($p in $trees[$c].Keys) { if ($p -notmatch $Protected) { [void]$all.Add($p); [void]$known.Add("$($trees[$c][$p]) $p") } } }
     $have = @($all | Where-Object { [IO.File]::Exists((Join-Path $Root $_)) }); $local = New-Object 'Collections.Generic.Dictionary[string,string]' ([StringComparer]::Ordinal)
     if ($have.Count) { $hs = (Invoke-Git "$gitArg --work-tree=`"$Root`" hash-object --no-filters --stdin-paths" (($have -join "`n") + "`n")).Split("`n"); for ($k = 0; $k -lt $have.Count; $k++) { $local[$have[$k]] = $hs[$k].Trim() } }
+    # прерванное обновление продолжаем с той же исходной версии и в той же резервной копии
+    $bk = ''; $wasRep = @(); $wasAdd = @(); $from = ''
+    if ([IO.File]::Exists($Pending)) { $x = (Read-TextFile $Pending).Trim(); if ($x -match '^backups/update-[\d_-]+$' -and [IO.File]::Exists((Join-Path $Root "$x/rollback.json"))) { $bk = Join-Path $Root $x; $j = Read-TextFile (Join-Path $bk 'rollback.json') | ConvertFrom-Json; $wasRep = @($j.replaced); $wasAdd = @($j.added); $from = "$($j.from)"; Say-Warn 'Прошлое обновление прервалось, заканчиваю его.' } }
+    # прежняя программа обновления после обрыва не доставляла часть новых файлов: release.json тогда нет, берём список из выпуска
+    $heal = @{}; if (-not $bk -and $treeNew.ContainsKey('scripts/release.json') -and -not [IO.File]::Exists($RelFile)) { $heal['scripts/release.json'] = 1; foreach ($f in @((Invoke-Git "$gitArg cat-file blob $($treeNew['scripts/release.json'])" | ConvertFrom-Json).changed)) { if ($f.new) { $heal[$f.p] = 1 } } }
     # установленная версия: записанная при прошлом обновлении либо самая похожая (без скриптов: их могли скопировать отдельно; при равенстве старшая)
     $base = if ([IO.File]::Exists($Stamp)) { (Read-TextFile $Stamp).Trim() } else { '' }
+    if ($from) { $base = $from }
     if (-not $trees.ContainsKey($base)) { $best = -1; foreach ($c in $commits) { $n = 0; foreach ($p in $have) { if ($p -notmatch $Code -and (Pick $trees[$c] $p) -eq $local[$p]) { $n++ } }; if ($n -ge $best) { $best = $n; $base = $c } } }
     $treeBase = $trees[$base]
 
@@ -100,11 +107,13 @@ try {
         $n = Pick $treeNew $p; $l = Pick $local $p; $b = Pick $treeBase $p
         if ($n -eq $l) { continue }
         if (-not $n) { if ($l -and $known.Contains("$l $p") -and $b) { $del += $p }; continue }
-        if (-not $l) { if (-not $b) { $put += $p }; continue }      # удалённое вами не возвращаем
+        if (-not $l) { if (-not $b -or $heal[$p] -or $wasAdd -contains $p) { $put += $p }; continue }      # удалённое вами не возвращаем
         if ($known.Contains("$l $p") -or $p -match $Code) { $put += $p; continue }
         if ($b -eq $n) { continue }                                 # меняли только вы
         if ($b -and $p -match $Text) { $merge += $p } else { $keep += $p }
     }
+    # release.json последним: пока его нет, обновление считается неполным
+    if ($put -contains 'scripts/release.json') { $put = @($put | Where-Object { $_ -ne 'scripts/release.json' }) + 'scripts/release.json' }
     if (-not ($put.Count + $merge.Count + $del.Count + $keep.Count)) { Write-TextFile $Stamp $new; if ([IO.File]::Exists($Pending)) { [IO.File]::Delete($Pending) }; Say-Ok 'У вас последняя версия.'; exit 0 }
     Say "Найдено обновление: новых и изменённых файлов $($put.Count + $merge.Count), удалённых $($del.Count). Скачиваю..."
     $nd = Join-Path $Tmp 'new'; $bd = Join-Path $Tmp 'base'
@@ -123,9 +132,6 @@ try {
         if ("$(Read-Host '  Всё равно обновить? (y/n)')".Trim().ToLower() -notin 'y', 'yes', 'д', 'да') { Say 'Отменено, ничего не изменено.'; exit 1 }
     }
 
-    # прерванное обновление продолжаем в той же резервной копии, чтобы откат вернул самые первые файлы
-    $bk = ''; $wasRep = @(); $wasAdd = @()
-    if ([IO.File]::Exists($Pending)) { $x = (Read-TextFile $Pending).Trim(); if ($x -match '^backups/update-[\d_-]+$' -and [IO.File]::Exists((Join-Path $Root "$x/rollback.json"))) { $bk = Join-Path $Root $x; $j = Read-TextFile (Join-Path $bk 'rollback.json') | ConvertFrom-Json; $wasRep = @($j.replaced); $wasAdd = @($j.added); Say-Warn 'Прошлое обновление прервалось, заканчиваю его.' } }
     if (-not $bk) { $bk = Join-Path $Root ('backups/update-{0:yyyy-MM-dd_HH-mm-ss}' -f (Get-Date)) }
     function Backup([string]$p) { $s = Join-Path $Root $p; $d = Join-Path $bk $p; if ([IO.File]::Exists($s) -and -not [IO.File]::Exists($d) -and $wasAdd -notcontains $p) { New-Dir (Split-Path -Parent $d); [IO.File]::Copy($s, $d, $true) } }
     function Install-File([string]$From, [string]$p) { $d = Join-Path $Root $p; New-Dir (Split-Path -Parent $d); $t = "$d.new~"; [IO.File]::Copy($From, $t, $true); Move-Item -LiteralPath $t -Destination $d -Force }
@@ -140,7 +146,8 @@ try {
     $touch = @($put) + @($ready | ForEach-Object { $_[0] }) + @($del); $rep = @($touch | Where-Object { [IO.File]::Exists((Join-Path $Root $_)) -and $wasAdd -notcontains $_ }); $add = @($touch | Where-Object { $rep -notcontains $_ -and $wasAdd -notcontains $_ -and $wasRep -notcontains $_ })
     foreach ($p in $rep) { Backup $p }
     if ($touch.Count) {
-        New-Dir $bk; Write-TextFile (Join-Path $bk 'rollback.json') ([ordered]@{ from = $base; to = $new; version = $ver; replaced = @($wasRep + $rep | Select-Object -Unique); added = @($wasAdd + $add) } | ConvertTo-Json -Depth 4)
+        # при доставке после прежней программы список не нужен: откат разберёт её копии по release.json
+        New-Dir $bk; if (-not $heal.Count -or -not @([IO.Directory]::GetDirectories((Join-Path $Root 'backups'), 'update-*') | Where-Object { $_ -ne $bk -and -not [IO.File]::Exists((Join-Path $_ 'rollback.json')) -and -not [IO.File]::Exists((Join-Path $_ 'rollback-done.json')) }).Count) { Write-TextFile (Join-Path $bk 'rollback.json') ([ordered]@{ from = $base; to = $new; version = $ver; replaced = @($wasRep + $rep | Select-Object -Unique); added = @($wasAdd + $add) } | ConvertTo-Json -Depth 4) }
         Write-TextFile $Pending ('backups/' + [IO.Path]::GetFileName($bk)); Log "начато, $($base.Substring(0, 7)) -> $ver, копия $bk"
     }
     foreach ($x in $ready) { Install-File $x[1] $x[0] }

@@ -28,13 +28,15 @@ try {
     $old = @()
     if ($info) {
         $changed = @{}; foreach ($f in @($info.changed)) { $changed[$f.p] = $f.sha }
-        foreach ($d in $dirs) {
+        # прерванное обновление оставляет несколько копий: самые первые файлы лежат в самой старой
+        foreach ($d in $dirs[($dirs.Count - 1)..0]) {
+            if (-not $d) { continue }
             if ($withList -contains $d -or [IO.Path]::GetFileName($d) -notlike 'update-*') { continue }
             $files = @([IO.Directory]::GetFiles($d, '*', 'AllDirectories') | ForEach-Object { $_.Substring($d.Length + 1).Replace('\', '/') } | Where-Object { $_ -notmatch '^(_new|before-rollback_[^/]*)/' })
             if (@($files | Where-Object { $changed.ContainsKey($_) -and $_ -notmatch '^(scripts|docs)/|^[A-Z-]+\.bat$' }).Count) { $old += , @{ Dir = $d; Files = $files } }
         }
     }
-    if ($withList.Count -and (-not $old.Count -or [array]::IndexOf($dirs, $withList[0]) -lt [array]::IndexOf($dirs, $old[0].Dir))) {
+    if ($withList.Count -and (-not $old.Count -or [array]::IndexOf($dirs, $withList[0]) -lt [array]::IndexOf($dirs, $old[-1].Dir))) {
         $b = $withList[0]; $j = Read-Json (Join-Path $b 'rollback.json'); $use = @($b); $sub = if ([IO.Directory]::Exists((Join-Path $b 'old'))) { Join-Path $b 'old' } else { $b }
         foreach ($p in @($j.replaced)) { if (Test-Inside $p) { $src[$p] = Join-Path $sub $p } }
         $added = @($j.added | Where-Object { Test-Inside $_ })
@@ -55,7 +57,7 @@ try {
     # всё, что заменится или удалится, сначала сохраняем: там могут быть ваши правки после обновления
     $keep = Join-Path $use[0] ('before-rollback_{0:yyyy-MM-dd_HH-mm-ss}' -f (Get-Date))
     foreach ($p in $back + $del) { $c = Join-Path $Root $p; if ([IO.File]::Exists($c)) { $d = Join-Path $keep $p; New-Parent $d; [IO.File]::Copy($c, $d, $true) } }
-    [IO.File]::WriteAllText((Join-Path $Root 'runtime/update.pending'), "rollback $($use[0])", $Utf8)
+    New-Parent (Join-Path $Root 'runtime/x'); [IO.File]::WriteAllText((Join-Path $Root 'runtime/update.pending'), "rollback $($use[0])", $Utf8)
     $rd = Join-Path $Root 'Grief/plugins/AquaGriefRewards'
     if (-not $full -and [IO.File]::Exists("$rd.jar")) { New-Parent (Join-Path $rd 'x'); [IO.File]::WriteAllText((Join-Path $rd 'rollback.pending'), $scope) }
     foreach ($p in $back) { Copy-Atomic $src[$p] (Join-Path $Root $p) }
