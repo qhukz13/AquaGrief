@@ -347,3 +347,48 @@ items:
       - '&7Купить можно только в &6/shop'
     right_click_commands:
       - '[player] kit preview pvp'
+
+  aqua:
+    material: cyan_shulker_box
+    slot: 4
+    display_name: '&7Набор &#7FFFF4&lA&#4FE9EA&lQ&#24D4E0&lU&#08B4CC&lA'
+    lore:
+      - ''
+      - '&7 Доступен: &#7FFFF4&lA&#4FE9EA&lQ&#24D4E0&lU&#08B4CC&lA'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit aqua'
+    right_click_commands:
+      - '[player] kit preview aqua'
+
+  dracula:
+    material: red_shulker_box
+    slot: 11
+    display_name: '&7Набор &#D2010F&lD&#CB010D&lR&#C4010B&lA&#BE0109&lC&#B70007&lU&#B00005&lL&#A90003&lA'
+    lore:
+      - ''
+      - '&7 Доступен: &#D2010F&lD&#CB010D&lR&#C4010B&lA&#BE0109&lC&#B70007&lU&#B00005&lL&#A90003&lA'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit dracula'
+    right_click_commands:
+      - '[player] kit preview dracula'
+
+  vampire:
+    material: black_shulker_box
+    slot: 15
+    display_name: '&7Набор &#B5306E&lV&#AE2C6A&lA&#A72866&lM&#A02462&lP&#99205E&lI&#921C5A&lR&#8B1856&lE'
+    lore:
+      - ''
+      - '&7 Доступен: &#B5306E&lV&#AE2C6A&lA&#A72866&lM&#A02462&lP&#99205E&lI&#921C5A&lR&#8B1856&lE'
+      - ''
+      - '&6Правая &7кнопка для предпросмотра'
+      - '&6Левая &7кнопка для получения'
+    left_click_commands:
+      - '[player] kit vampire'
+    right_click_commands:
+      - '[player] kit preview vampire'

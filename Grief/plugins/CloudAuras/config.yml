@@ -6,6 +6,12 @@ settings:
       max: 5.0
     group-multipliers:
       default: 1.0
+      magister: 1.5
+      imperator: 2.0
+      dragon: 3.0
+      dhelper: 4.0
+      god: 5.0
+      pegas: 5.0
 
     mobs:
       cow:

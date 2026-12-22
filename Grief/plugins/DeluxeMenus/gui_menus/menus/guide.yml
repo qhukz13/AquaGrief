@@ -11,7 +11,7 @@ items:
       - '  &7отыгранное время  '
       - ''
     click_commands:
-      - '[openguimenu] free'
+      - '[player] free'
   
   jobs:
     material: DIAMOND_AXE

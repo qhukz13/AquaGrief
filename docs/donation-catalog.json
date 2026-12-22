@@ -1,0 +1,1032 @@
+{
+ "version": 1,
+ "currency": "RUB",
+ "bonusCurrency": "аквики",
+ "note": "id не меняются. Для переименования меняйте displayName и тексты из relatedConfigs. Каталог только описывает товары: автоматической продажи и публичного API нет.",
+ "relatedConfigs": [
+  "LuckPerms (группы)",
+  "CloudKits/kits/<id>.yml",
+  "CloudApi/config.yml",
+  "DeluxeMenus/gui_menus/menus/donate.yml, donate2.yml, donate3.yml, kits.yml",
+  "DecentHolograms/holograms/donate1.yml, donate2.yml",
+  "TAB/config.yml",
+  "WorldGuard/config.yml",
+  "CloudAuras/config.yml",
+  "CloudCases/config.yml"
+ ],
+ "products": [
+  {
+   "id": "hero",
+   "displayName": "HERO",
+   "type": "rank",
+   "priceRub": 39,
+   "bonusAquiki": 0,
+   "duration": "permanent",
+   "description": "Набор HERO.",
+   "characteristics": {
+    "inherits": [
+     "default"
+    ],
+    "kit": "hero",
+    "kitCooldown": "1d",
+    "auctionSlots": 5,
+    "regions": 2,
+    "homes": 1,
+    "mobMoneyMultiplier": 1,
+    "ownPermissions": [
+     "cloudauction.hero.5",
+     "cloudkits.kit.hero",
+     "cloudutils.commandwhitelist.group.hero",
+     "essentials.getpos",
+     "essentials.workbench",
+     "group.default",
+     "prefix.2.ꔄ",
+     "rtp.channel.far",
+     "weight.2"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add hero"
+    ],
+    "revoke": [
+     "lp user {player} parent remove hero"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "titan",
+   "displayName": "TITAN",
+   "type": "rank",
+   "priceRub": 89,
+   "bonusAquiki": 0,
+   "duration": "permanent",
+   "description": "Набор TITAN и всё из HERO.",
+   "characteristics": {
+    "inherits": [
+     "hero"
+    ],
+    "kit": "titan",
+    "kitCooldown": "1d",
+    "auctionSlots": 7,
+    "regions": 4,
+    "homes": 3,
+    "mobMoneyMultiplier": 1,
+    "ownPermissions": [
+     "cloudauction.titan.7",
+     "cloudkits.kit.titan",
+     "cloudutils.commandwhitelist.group.titan",
+     "essentials.feed",
+     "essentials.hat",
+     "essentials.itemdb",
+     "essentials.sethome.multiple.titan",
+     "group.hero",
+     "prefix.3.ꔈ",
+     "weight.3"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add titan"
+    ],
+    "revoke": [
+     "lp user {player} parent remove titan"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "avenger",
+   "displayName": "AVENGER",
+   "type": "rank",
+   "priceRub": 129,
+   "bonusAquiki": 0,
+   "duration": "permanent",
+   "description": "Набор AVENGER и всё из TITAN.",
+   "characteristics": {
+    "inherits": [
+     "titan"
+    ],
+    "kit": "avenger",
+    "kitCooldown": "1d",
+    "auctionSlots": 9,
+    "regions": 8,
+    "homes": 6,
+    "mobMoneyMultiplier": 1,
+    "ownPermissions": [
+     "cloudauction.avenger.9",
+     "cloudenderchest.open",
+     "cloudkits.kit.avenger",
+     "cloudutils.commandwhitelist.group.avenger",
+     "essentials.clearinventory",
+     "essentials.ext",
+     "essentials.ignore",
+     "essentials.sethome.multiple.avenger",
+     "group.titan",
+     "prefix.4.ꔒ",
+     "weight.4"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add avenger"
+    ],
+    "revoke": [
+     "lp user {player} parent remove avenger"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "overlord",
+   "displayName": "OVERLORD",
+   "type": "rank",
+   "priceRub": 289,
+   "bonusAquiki": 0,
+   "duration": "permanent",
+   "description": "Набор OVERLORD и всё из AVENGER.",
+   "characteristics": {
+    "inherits": [
+     "avenger"
+    ],
+    "kit": "overlord",
+    "kitCooldown": "1d",
+    "auctionSlots": 14,
+    "regions": 16,
+    "homes": 12,
+    "mobMoneyMultiplier": 1,
+    "ownPermissions": [
+     "cloudauction.overlord.14",
+     "cloudkits.kit.overlord",
+     "cloudutils.commandwhitelist.group.overlord",
+     "cloudutils.near",
+     "essentials.ptime",
+     "essentials.repair",
+     "essentials.sethome.multiple.overlord",
+     "group.avenger",
+     "prefix.5.ꔖ",
+     "weight.5"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add overlord"
+    ],
+    "revoke": [
+     "lp user {player} parent remove overlord"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "magister",
+   "displayName": "MAGISTER",
+   "type": "rank",
+   "priceRub": 569,
+   "bonusAquiki": 0,
+   "duration": "permanent",
+   "description": "Набор MAGISTER и всё из OVERLORD.",
+   "characteristics": {
+    "inherits": [
+     "overlord"
+    ],
+    "kit": "magister",
+    "kitCooldown": "1d",
+    "auctionSlots": 22,
+    "regions": 48,
+    "homes": 32,
+    "mobMoneyMultiplier": 1.5,
+    "ownPermissions": [
+     "cloudauction.magister.22",
+     "cloudauras.money.magister",
+     "cloudkits.kit.magister",
+     "cloudutils.commandwhitelist.group.magister",
+     "essentials.heal",
+     "essentials.invsee",
+     "essentials.nick",
+     "essentials.repair.all",
+     "essentials.sethome.multiple.magister",
+     "essentials.tptoggle",
+     "group.overlord",
+     "prefix.6.ꔠ",
+     "weight.6"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add magister"
+    ],
+    "revoke": [
+     "lp user {player} parent remove magister"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "imperator",
+   "displayName": "IMPERATOR",
+   "type": "rank",
+   "priceRub": 989,
+   "bonusAquiki": 0,
+   "duration": "permanent",
+   "description": "Набор IMPERATOR и всё из MAGISTER.",
+   "characteristics": {
+    "inherits": [
+     "magister"
+    ],
+    "kit": "imperator",
+    "kitCooldown": "1d",
+    "auctionSlots": 36,
+    "regions": 96,
+    "homes": 48,
+    "mobMoneyMultiplier": 2,
+    "ownPermissions": [
+     "cloudauction.imperator.36",
+     "cloudauras.money.imperator",
+     "cloudchat.broadcast",
+     "cloudkits.kit.imperator",
+     "cloudkits.kit.plus",
+     "cloudutils.commandwhitelist.group.imperator",
+     "essentials.joinfullserver",
+     "essentials.lightning",
+     "essentials.realname",
+     "essentials.sethome.multiple.imperator",
+     "group.magister",
+     "prefix.7.ꔤ",
+     "rtp.channel.near",
+     "weight.7"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add imperator"
+    ],
+    "revoke": [
+     "lp user {player} parent remove imperator"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "dragon",
+   "displayName": "DRAGON",
+   "type": "rank",
+   "priceRub": 1799,
+   "bonusAquiki": 0,
+   "duration": "permanent",
+   "description": "Набор DRAGON и всё из IMPERATOR.",
+   "characteristics": {
+    "inherits": [
+     "imperator"
+    ],
+    "kit": "dragon",
+    "kitCooldown": "1d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 3,
+    "ownPermissions": [
+     "cloudauction.dragon.999",
+     "cloudauras.money.dragon",
+     "cloudkits.kit.dragon",
+     "cloudkits.kit.pluspro",
+     "cloudutils.commandwhitelist.group.dragon",
+     "essentials.fly",
+     "essentials.sethome.multiple.dragon",
+     "essentials.time",
+     "essentials.time.set",
+     "essentials.weather",
+     "group.imperator",
+     "prefix.8.ꔨ",
+     "weight.8"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add dragon"
+    ],
+    "revoke": [
+     "lp user {player} parent remove dragon"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "bull",
+   "displayName": "BULL",
+   "type": "rank",
+   "priceRub": null,
+   "bonusAquiki": 0,
+   "duration": "permanent",
+   "description": "Набор BULL и всё из DRAGON.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "kit": "bull",
+    "kitCooldown": "1d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 3,
+    "ownPermissions": [
+     "cloudauras.money.bull",
+     "cloudchat.newbie.bypass",
+     "cloudkits.kit.bull",
+     "group.dragon",
+     "prefix.9.ꔲ",
+     "weight.9"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add bull"
+    ],
+    "revoke": [
+     "lp user {player} parent remove bull"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "needs_price",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage",
+    "price_missing"
+   ]
+  },
+  {
+   "id": "tiger",
+   "displayName": "TIGER",
+   "type": "rank",
+   "priceRub": 120,
+   "bonusAquiki": 0,
+   "duration": "permanent",
+   "description": "Базовый донат. Его же бесплатно получает каждый игрок.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "kit": "tiger",
+    "kitCooldown": "7d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 3,
+    "ownPermissions": [
+     "cloudauras.money.tiger",
+     "cloudchat.newbie.bypass",
+     "cloudkits.kit.tiger",
+     "group.dragon",
+     "prefix.10.ꔶ",
+     "weight.10"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add tiger"
+    ],
+    "revoke": [
+     "lp user {player} parent remove tiger"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage",
+    "free_for_every_player"
+   ]
+  },
+  {
+   "id": "dracula",
+   "displayName": "DRACULA",
+   "type": "rank",
+   "priceRub": 220,
+   "bonusAquiki": 2000,
+   "duration": "permanent",
+   "description": "Набор DRACULA и всё из DRAGON.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "kit": "dracula",
+    "kitCooldown": "7d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 3,
+    "ownPermissions": [
+     "cloudauras.money.dracula",
+     "cloudchat.newbie.bypass",
+     "cloudkits.kit.dracula",
+     "group.dragon",
+     "prefix.13.ꕄ",
+     "weight.13"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add dracula",
+     "rubles give {player} 2000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove dracula"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "bunny",
+   "displayName": "BUNNY",
+   "type": "rank",
+   "priceRub": 320,
+   "bonusAquiki": 3000,
+   "duration": "permanent",
+   "description": "Набор BUNNY и всё из DRAGON.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "kit": "bunny",
+    "kitCooldown": "7d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 3,
+    "ownPermissions": [
+     "cloudauras.money.bunny",
+     "cloudchat.newbie.bypass",
+     "cloudkits.kit.bunny",
+     "group.dragon",
+     "prefix.11.ꕖ",
+     "weight.11"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add bunny",
+     "rubles give {player} 3000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove bunny"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "hydra",
+   "displayName": "HYDRA",
+   "type": "rank",
+   "priceRub": 430,
+   "bonusAquiki": 5000,
+   "duration": "permanent",
+   "description": "Набор HYDRA и всё из DRAGON.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "kit": "hydra",
+    "kitCooldown": "7d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 3,
+    "ownPermissions": [
+     "cloudauras.money.hydra",
+     "cloudchat.newbie.bypass",
+     "cloudkits.kit.hydra",
+     "group.dragon",
+     "prefix.12.ꕀ",
+     "weight.12"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add hydra",
+     "rubles give {player} 5000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove hydra"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "rabbit",
+   "displayName": "RABBIT",
+   "type": "rank",
+   "priceRub": 500,
+   "bonusAquiki": 7000,
+   "duration": "permanent",
+   "description": "Набор RABBIT и всё из DRAGON.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "kit": "rabbit",
+    "kitCooldown": "7d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 3,
+    "ownPermissions": [
+     "cloudauras.money.rabbit",
+     "cloudchat.newbie.bypass",
+     "cloudkits.kit.rabbit",
+     "group.dragon",
+     "prefix.18.ꕒ",
+     "weight.18"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add rabbit",
+     "rubles give {player} 7000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove rabbit"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "god",
+   "displayName": "GOD",
+   "type": "rank",
+   "priceRub": 620,
+   "bonusAquiki": 8000,
+   "duration": "permanent",
+   "description": "Набор GOD и всё из DRAGON.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "kit": "god",
+    "kitCooldown": "7d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 5,
+    "ownPermissions": [
+     "cloudauras.money.god",
+     "cloudchat.newbie.bypass",
+     "cloudkits.kit.god",
+     "group.dragon",
+     "prefix.15.ꕁ",
+     "weight.15"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add god",
+     "rubles give {player} 8000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove god"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "dhelper",
+   "displayName": "D.HELPER",
+   "type": "rank",
+   "priceRub": 650,
+   "bonusAquiki": 9000,
+   "duration": "permanent",
+   "description": "Всё из DRAGON, свой набор и право /mute.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "kit": "dhelper",
+    "kitCooldown": "7d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 4,
+    "ownPermissions": [
+     "cloudauras.money.dhelper",
+     "cloudauras.newbie.bypass",
+     "cloudkits.kit.dhelper",
+     "cloudutils.commandwhitelist.group.dhelper",
+     "essentials.ban.notify",
+     "essentials.kick.notify",
+     "essentials.mute",
+     "essentials.mute.notify",
+     "group.dragon",
+     "litebans.group.staff",
+     "litebans.mute",
+     "litebans.notify",
+     "litebans.notify.broadcast",
+     "litebans.notify.muted",
+     "litebans.tempmute",
+     "litebans.unmute.own",
+     "prefix.100.ꕠ",
+     "weight.100"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add dhelper",
+     "rubles give {player} 9000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove dhelper"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage",
+    "staff_moderation_rights"
+   ]
+  },
+  {
+   "id": "vampire",
+   "displayName": "VAMPIRE",
+   "type": "rank",
+   "priceRub": 980,
+   "bonusAquiki": 13000,
+   "duration": "permanent",
+   "description": "Свой набор и плашка. Другие права владелец не назвал.",
+   "characteristics": {
+    "inherits": [
+     "default"
+    ],
+    "kit": "vampire",
+    "kitCooldown": "7d",
+    "auctionSlots": 2,
+    "regions": 999,
+    "homes": 1,
+    "mobMoneyMultiplier": 1,
+    "ownPermissions": [
+     "cloudauras.money.vampire",
+     "cloudkits.kit.vampire",
+     "group.default",
+     "prefix.13.ꕢ",
+     "weight.13"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add vampire",
+     "rubles give {player} 13000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove vampire"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "cobra",
+   "displayName": "COBRA",
+   "type": "rank",
+   "priceRub": 1200,
+   "bonusAquiki": 15000,
+   "duration": "permanent",
+   "description": "Набор COBRA и всё из DRAGON.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "kit": "cobra",
+    "kitCooldown": "7d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 3,
+    "ownPermissions": [
+     "cloudauras.money.cobra",
+     "cloudchat.newbie.bypass",
+     "cloudkits.kit.cobra",
+     "group.dragon",
+     "prefix.14.ꕈ",
+     "weight.14"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add cobra",
+     "rubles give {player} 15000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove cobra"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "pegas",
+   "displayName": "PEGAS",
+   "type": "rank",
+   "priceRub": 1350,
+   "bonusAquiki": 16000,
+   "duration": "permanent",
+   "description": "Набор PEGAS и всё из DRAGON.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "kit": "pegas",
+    "kitCooldown": "7d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 5,
+    "ownPermissions": [
+     "cloudauras.money.pegas",
+     "cloudchat.newbie.bypass",
+     "cloudkits.kit.pegas",
+     "group.dragon",
+     "prefix.17.ꕉ",
+     "weight.17"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add pegas",
+     "rubles give {player} 16000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove pegas"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "diablo",
+   "displayName": "DIABLO",
+   "type": "rank",
+   "priceRub": 1400,
+   "bonusAquiki": 17000,
+   "duration": "permanent",
+   "description": "Набор DIABLO и всё из DRAGON.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "kit": "diablo",
+    "kitCooldown": "7d",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 3,
+    "ownPermissions": [
+     "cloudauras.money.vampire",
+     "cloudchat.newbie.bypass",
+     "cloudkits.kit.diablo",
+     "group.dragon",
+     "prefix.16.ꕅ",
+     "weight.16"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add diablo",
+     "rubles give {player} 17000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove diablo"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "aqua",
+   "displayName": "AQUA",
+   "type": "rank",
+   "priceRub": 1700,
+   "bonusAquiki": 20000,
+   "duration": "permanent",
+   "description": "Всё из DIABLO, набор AQUA раз в 24 часа, Шар Посейдона.",
+   "characteristics": {
+    "inherits": [
+     "diablo"
+    ],
+    "kit": "aqua",
+    "kitCooldown": "24h",
+    "auctionSlots": 999,
+    "regions": 999,
+    "homes": 999,
+    "mobMoneyMultiplier": 3,
+    "ownPermissions": [
+     "cloudkits.kit.aqua",
+     "group.diablo",
+     "prefix.19.ꕡ",
+     "weight.19"
+    ]
+   },
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add aqua",
+     "rubles give {player} 20000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove aqua"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "gameplay_advantage"
+   ]
+  },
+  {
+   "id": "dmoder",
+   "displayName": "Донатный модер",
+   "type": "staff",
+   "priceRub": 1850,
+   "bonusAquiki": 23000,
+   "duration": "permanent",
+   "description": "Права владелец ещё не назвал.",
+   "characteristics": null,
+   "delivery": {
+    "mode": "blocked",
+    "commands": [],
+    "revoke": [],
+    "idempotent": "да"
+   },
+   "status": "needs_rights",
+   "flags": [
+    "minecraft_monetisation_check",
+    "no_automatic_delivery",
+    "rights_undefined"
+   ]
+  },
+  {
+   "id": "dstmoder",
+   "displayName": "Старший модер",
+   "type": "staff",
+   "priceRub": 2100,
+   "bonusAquiki": 26000,
+   "duration": "permanent",
+   "description": "Права владелец ещё не назвал.",
+   "characteristics": null,
+   "delivery": {
+    "mode": "blocked",
+    "commands": [],
+    "revoke": [],
+    "idempotent": "да"
+   },
+   "status": "needs_rights",
+   "flags": [
+    "minecraft_monetisation_check",
+    "no_automatic_delivery",
+    "rights_undefined"
+   ]
+  },
+  {
+   "id": "dadmin",
+   "displayName": "Донатный админ",
+   "type": "staff",
+   "priceRub": 3300,
+   "bonusAquiki": 30000,
+   "duration": "permanent",
+   "description": "Права владелец ещё не назвал.",
+   "characteristics": null,
+   "delivery": {
+    "mode": "blocked",
+    "commands": [],
+    "revoke": [],
+    "idempotent": "да"
+   },
+   "status": "needs_rights",
+   "flags": [
+    "minecraft_monetisation_check",
+    "no_automatic_delivery",
+    "rights_undefined"
+   ]
+  },
+  {
+   "id": "adminop",
+   "displayName": "Админ + OP",
+   "type": "staff",
+   "priceRub": 18000,
+   "bonusAquiki": 0,
+   "duration": "permanent",
+   "description": "Полный контроль над сервером. Выдаёт только владелец.",
+   "characteristics": null,
+   "delivery": {
+    "mode": "owner_only",
+    "commands": [
+     "op {player}"
+    ],
+    "revoke": [
+     "deop {player}"
+    ],
+    "idempotent": "да"
+   },
+   "status": "manual_only",
+   "flags": [
+    "minecraft_monetisation_check",
+    "no_automatic_delivery",
+    "full_server_control"
+   ]
+  }
+ ]
+}

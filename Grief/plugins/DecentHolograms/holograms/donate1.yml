@@ -7,9 +7,9 @@ facing: 0.0
 down-origin: false
 pages:
 - lines:
-  - content: '&rДонат на сервере &6&l%cloudapi_server_1%'
+  - content: '&rДонат на сервере &b&l%cloudapi_server_1%'
     height: 0.6
-  - content: '&7Цены на донат:'
+  - content: '&7Цены навсегда, аквики в подарок:'
     height: 0.3
   - content: '%cloudapi_hero% &f&l39р'
     height: 0.3
@@ -19,26 +19,82 @@ pages:
     height: 0.3
   - content: '%cloudapi_overlord% &f&l289р'
     height: 0.3
-  - content: '%cloudapi_magister% &f&l579р'
+  - content: '%cloudapi_magister% &f&l569р'
     height: 0.3
-  - content: '%cloudapi_imperator% &f&l999р'
+  - content: '%cloudapi_imperator% &f&l989р'
     height: 0.3
-  - content: '%cloudapi_dragon% &f&l1799р'
+  - content: '%cloudapi_dragon% &f&l1 799р'
     height: 0.3
-  - content: '%cloudapi_dhelper% &f&l6666р'
+  - content: '%cloudapi_bull% &7цена у администрации'
     height: 0.3
-  - content: '%cloudapi_god% &f&l4444р'
+  - content: '%cloudapi_tiger% &f&l120р'
     height: 0.3
-  - content: '%cloudapi_pegas% &f&l2126р'
+  - content: '%cloudapi_dracula% &f&l220р &b+2 000 аквиков'
     height: 0.3
-  - content: '%cloudapi_diablo% &f&l3999р'
+  - content: '&b» Нажмите, чтобы листать «  &71 из 3'
+    height: 0.3
+  actions:
+    LEFT:
+    - NEXT_PAGE
+    RIGHT:
+    - NEXT_PAGE
+- lines:
+  - content: '&rДонат на сервере &b&l%cloudapi_server_1%'
     height: 0.6
+  - content: '&7Цены навсегда, аквики в подарок:'
+    height: 0.3
+  - content: '%cloudapi_bunny% &f&l320р &b+3 000 аквиков'
+    height: 0.3
+  - content: '%cloudapi_hydra% &f&l430р &b+5 000 аквиков'
+    height: 0.3
+  - content: '%cloudapi_rabbit% &f&l500р &b+7 000 аквиков'
+    height: 0.3
+  - content: '%cloudapi_god% &f&l620р &b+8 000 аквиков'
+    height: 0.3
+  - content: '%cloudapi_dhelper% &f&l650р &b+9 000 аквиков'
+    height: 0.3
+  - content: '%cloudapi_vampire% &f&l980р &b+13 000 аквиков'
+    height: 0.3
+  - content: '%cloudapi_cobra% &f&l1 200р &b+15 000 аквиков'
+    height: 0.3
+  - content: '%cloudapi_pegas% &f&l1 350р &b+16 000 аквиков'
+    height: 0.3
+  - content: '%cloudapi_diablo% &f&l1 400р &b+17 000 аквиков'
+    height: 0.3
+  - content: '%cloudapi_aqua% &f&l1 700р &b+20 000 аквиков'
+    height: 0.3
+  - content: '&b» Нажмите, чтобы листать «  &72 из 3'
+    height: 0.3
+  actions:
+    LEFT:
+    - NEXT_PAGE
+    RIGHT:
+    - NEXT_PAGE
+- lines:
+  - content: '&rДонат на сервере &b&l%cloudapi_server_1%'
+    height: 0.6
+  - content: '&7Цены навсегда, аквики в подарок:'
+    height: 0.3
+  - content: '&9&lДонатный модер &f&l1 850р &b+23 000 аквиков'
+    height: 0.3
+  - content: '&9&lСтарший модер &f&l2 100р &b+26 000 аквиков'
+    height: 0.3
+  - content: '&c&lДонатный админ &f&l3 300р &b+30 000 аквиков'
+    height: 0.3
+  - content: '&4&lАдмин + OP &f&l18 000р'
+    height: 0.3
+  - content: ' '
+    height: 0.3
   - content: '&7[&63 кейса с донатом&7] - &f&l89р'
     height: 0.3
   - content: '&7[&610 кейсов с донатом&7] - &f&l199р'
     height: 0.3
   - content: '&7[&625 кейсов с донатом&7] - &f&l299р'
-    height: 0.6
-  - content: '&7Покупка на сайте &6&l%cloudapi_server_2%'
     height: 0.3
-  actions: {}
+  - content: '&b» Нажмите, чтобы листать «  &73 из 3'
+    height: 0.3
+  actions:
+    LEFT:
+    - PAGE:1
+    RIGHT:
+    - PAGE:1

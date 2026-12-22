@@ -50,7 +50,7 @@ items:
       - '[message] &bАквики &7» &fУспешная покупка!'
       - '[console] rubles take %player_name% 199'
       - '[console] cashback give %player_name% points 199'
-      - '[console] si give шар_деда_Мороза 1 %player_name%'
+      - '[console] si give шар_деда_мороза 1 %player_name%'
       - '[refresh]'
   2:
     material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTRmMGI3NDc2MjI2OTczYmFlZDllODJmMGNhYzU5NTEzOTRkY2Q0YmUyYzE5Y2EwYzllNzE4MzI3YjIxMmRiZCJ9fX0=
@@ -270,22 +270,19 @@ items:
   3p:
     material: potion
     slot: 32
-    display_name: '&3&lЗимнее пойло'
+    display_name: '&a&lЗелье Гринча'
     lore:
-      - '&9Поглощение III'
-      - ''
-      - '&5При применении:'
-      - '&9Мгновенное исцеление III (∞)'
+      - '&9Сила V (00:40)'
       - '&9Регенерация II (00:15)'
-      - '&9Свечение (00:30)'
+      - '&9Свечение (00:20)'
       - '&9Тошнота (00:07)'
       - '&9Слепота (00:07)'
       - ''
-      - '&fЦена: &649 &f%cloudapi_really%'
+      - '&fЦена: &6250 &f%cloudapi_really%'
       - ''
-    rgb: 1, 50, 32
+    rgb: 76, 175, 80
     potion_effects:
-      - ABSORPTION;2;2
+      - INCREASE_DAMAGE;40;4
     enchantments:
       - DAMAGE_ALL;1
     item_flags:
@@ -295,15 +292,15 @@ items:
         has_rubles:
           type: '>='
           input: '%playerpoints_points%'
-          output: 49
+          output: 250
       deny_commands:
         - '[message] &bАквики &7» &cНедостаточно аквиков для покупки'
         - '[message] &bАквики &7» &fПополнить баланс может администрация сервера'
     click_commands:
       - '[message] &bАквики &7» &fУспешная покупка!'
-      - '[console] rubles take %player_name% 49'
-      - '[console] cashback give %player_name% points 49'
-      - '[console] si give зимнее_пойло 1 %player_name%'
+      - '[console] rubles take %player_name% 250'
+      - '[console] cashback give %player_name% points 250'
+      - '[console] si give зелье_гринча 1 %player_name%'
       - '[refresh]'
   4p:
     material: potion

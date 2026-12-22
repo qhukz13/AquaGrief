@@ -319,7 +319,7 @@ rabbitmq:
 #   => replace      durations will be replaced if the new duration is later than the current
 #                   expiration
 #   => deny         the command will just fail if you try to add another node with the same expiry
-temporary-add-behaviour: deny
+temporary-add-behaviour: accumulate
 
 # Controls how LuckPerms will determine a users "primary" group.
 #
@@ -618,7 +618,7 @@ group-weight:
 # - When set to 'false', all players will be de-opped, and the /op and /deop commands will be
 #   disabled. Note that vanilla features like the spawn-protection require an operator on the
 #   server to work.
-enable-ops: false
+enable-ops: true
 
 # Enables or disables a special permission based system in LuckPerms for controlling OP status.
 #

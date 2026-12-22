@@ -1,0 +1,140 @@
+name: aqua
+cooldown: 24h
+permission: cloudkits.kit.aqua
+items:
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_sword
+    count: 1
+    components:
+      minecraft:unbreakable: '{}'
+      minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Фростморн",underlined:0b}],text:""}'
+      minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:sharpness":6,"minecraft:unbreaking":3}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_axe
+    count: 1
+    components:
+      minecraft:repair_cost: '3'
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:fortune":3,"minecraft:unbreaking":3,"minecraft:vanishing_curse":1}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_pickaxe
+    count: 1
+    components:
+      minecraft:repair_cost: '15'
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:unbreaking":3}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:netherite_shovel
+    count: 1
+    components:
+      minecraft:repair_cost: '3'
+      minecraft:enchantments: '{"minecraft:efficiency":5,"minecraft:unbreaking":3}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:bow
+    count: 1
+    components:
+      minecraft:enchantments: '{"minecraft:flame":1,"minecraft:infinity":1,"minecraft:mending":1,"minecraft:power":5,"minecraft:punch":2,"minecraft:unbreaking":2}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:arrow
+    count: 64
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    components:
+      minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Сохраняет эффекты",underlined:0b}],text:""}]'
+      minecraft:custom_name: '{extra:[{bold:0b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"Тотем Ведьмы",underlined:0b}],text:""}'
+      minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"witch_totem"}}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    components:
+      minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Срабатывает, когда",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"лежит в инвентаре",underlined:0b}],text:""}]'
+      minecraft:custom_name: '{extra:[{bold:0b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"Тотем Драконида",underlined:0b}],text:""}'
+      minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"drakonid_totem"}}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:totem_of_undying
+    count: 1
+    components:
+      minecraft:lore: '["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"Срабатывает, когда",underlined:0b}],text:""},{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"лежит в инвентаре",underlined:0b}],text:""}]'
+      minecraft:custom_name: '{extra:[{bold:0b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"Тотем Драконида",underlined:0b}],text:""}'
+      minecraft:custom_data: '{PublicBukkitValues:{"clouditems:clouditems-item":"drakonid_totem"}}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:cyan_shulker_box
+    count: 1
+    components:
+      minecraft:custom_name: '{bold:1b,color:"aqua",italic:0b,text:"Припасы AQUA"}'
+      minecraft:container: '[{slot:0,item:{id:"minecraft:heart_of_the_sea",count:4,components:{"minecraft:lore":["",{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"При нажатии ПКМ:",underlined:0b}],text:""},{extra:[{bold:0b,color:"blue",italic:0b,obfuscated:0b,strikethrough:0b,text:"Ставит ловушку вокруг игрока",underlined:0b}],text:""}],"minecraft:custom_name":{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"Ловушка",underlined:0b}],text:""},"minecraft:enchantments":{"minecraft:vanishing_curse":1},"minecraft:custom_data":{PublicBukkitValues:{"clouditems:clouditems-item":"trap","cloudshards:ball_meta":"trap","cloudshards:trap_ball":''""''}}}}},{slot:1,item:{id:"minecraft:golden_apple",count:64}},{slot:2,item:{id:"minecraft:golden_apple",count:64}},{slot:3,item:{id:"minecraft:enchanted_golden_apple",count:15}},{slot:4,item:{id:"minecraft:tipped_arrow",count:32,components:{"minecraft:lore":[{extra:[{bold:0b,color:"blue",italic:0b,obfuscated:0b,strikethrough:0b,text:"Очищает все эффекты c врага",underlined:0b}],text:""}],"minecraft:potion_contents":{custom_color:16777215},"minecraft:tooltip_display":{hidden_components:["minecraft:charged_projectiles","minecraft:firework_explosion","minecraft:block_state","minecraft:block_entity_data","minecraft:bees","minecraft:bundle_contents","minecraft:instrument","minecraft:pot_decorations","minecraft:written_book_content","minecraft:potion_contents","minecraft:banner_patterns","minecraft:container_loot","minecraft:fireworks","minecraft:map_id","minecraft:painting/variant","minecraft:jukebox_playable","minecraft:tropical_fish/pattern","minecraft:container"]},"minecraft:custom_name":{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Клирик",underlined:0b}],text:""},"minecraft:custom_data":{PublicBukkitValues:{"clouditems:clouditems-item":"clear_arrow"}}}}},{slot:5,item:{id:"minecraft:end_crystal",count:64}},{slot:6,item:{id:"minecraft:obsidian",count:64}},{slot:7,item:{id:"minecraft:ender_pearl",count:16}},{slot:8,item:{id:"minecraft:ender_pearl",count:16}},{slot:9,item:{id:"minecraft:ender_pearl",count:16}},{slot:10,item:{id:"minecraft:ender_pearl",count:16}},{slot:11,item:{id:"minecraft:ender_pearl",count:16}},{slot:12,item:{id:"minecraft:ender_pearl",count:16}},{slot:13,item:{id:"minecraft:ender_pearl",count:16}},{slot:14,item:{id:"minecraft:ender_pearl",count:16}},{slot:15,item:{id:"minecraft:golden_carrot",count:64}},{slot:16,item:{id:"minecraft:golden_carrot",count:64}},{slot:17,item:{id:"minecraft:potion",count:1,components:{"minecraft:potion_contents":{custom_color:16777215,custom_effects:[{duration:240,id:"minecraft:levitation",show_icon:1b}]},"minecraft:custom_name":{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"Быстрее ветра",underlined:0b}],text:""},"minecraft:custom_data":{"rw_item:id":"levi_potion"}}}},{slot:18,item:{id:"minecraft:potion",count:1,components:{"minecraft:lore":[{color:"blue",italic:0b,text:"Скорость III (00:45)"},{color:"blue",italic:0b,text:"Сила III (00:45)"},{color:"blue",italic:0b,text:"Сопротивление II (00:10)"},{color:"blue",italic:0b,text:"Огнестойкость (05:00)"},{color:"blue",italic:0b,text:"Отравление (00:40)"}],"minecraft:enchantments":{"minecraft:sharpness":1},"minecraft:potion_contents":{custom_color:7048739,custom_effects:[{amplifier:2b,duration:900,id:"minecraft:speed",show_icon:1b},{amplifier:2b,duration:900,id:"minecraft:strength",show_icon:1b},{amplifier:1b,duration:200,id:"minecraft:resistance",show_icon:1b},{duration:6000,id:"minecraft:fire_resistance",show_icon:1b},{duration:800,id:"minecraft:poison",show_icon:1b}]},"minecraft:tooltip_display":{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:potion_contents"]},"minecraft:custom_name":{bold:1b,color:"red",italic:0b,text:"Зимнее чудо"}}}},{slot:19,item:{id:"minecraft:potion",count:1,components:{"minecraft:lore":[{color:"blue",italic:0b,text:"Скорость III (00:45)"},{color:"blue",italic:0b,text:"Сила III (00:45)"},{color:"blue",italic:0b,text:"Сопротивление II (00:10)"},{color:"blue",italic:0b,text:"Огнестойкость (05:00)"},{color:"blue",italic:0b,text:"Отравление (00:40)"}],"minecraft:enchantments":{"minecraft:sharpness":1},"minecraft:potion_contents":{custom_color:7048739,custom_effects:[{amplifier:2b,duration:900,id:"minecraft:speed",show_icon:1b},{amplifier:2b,duration:900,id:"minecraft:strength",show_icon:1b},{amplifier:1b,duration:200,id:"minecraft:resistance",show_icon:1b},{duration:6000,id:"minecraft:fire_resistance",show_icon:1b},{duration:800,id:"minecraft:poison",show_icon:1b}]},"minecraft:tooltip_display":{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:potion_contents"]},"minecraft:custom_name":{bold:1b,color:"red",italic:0b,text:"Зимнее чудо"}}}},{slot:20,item:{id:"minecraft:potion",count:1,components:{"minecraft:lore":[{color:"blue",italic:0b,text:"Скорость III (00:45)"},{color:"blue",italic:0b,text:"Сила III (00:45)"},{color:"blue",italic:0b,text:"Сопротивление II (00:10)"},{color:"blue",italic:0b,text:"Огнестойкость (05:00)"},{color:"blue",italic:0b,text:"Отравление (00:40)"}],"minecraft:enchantments":{"minecraft:sharpness":1},"minecraft:potion_contents":{custom_color:7048739,custom_effects:[{amplifier:2b,duration:900,id:"minecraft:speed",show_icon:1b},{amplifier:2b,duration:900,id:"minecraft:strength",show_icon:1b},{amplifier:1b,duration:200,id:"minecraft:resistance",show_icon:1b},{duration:6000,id:"minecraft:fire_resistance",show_icon:1b},{duration:800,id:"minecraft:poison",show_icon:1b}]},"minecraft:tooltip_display":{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:potion_contents"]},"minecraft:custom_name":{bold:1b,color:"red",italic:0b,text:"Зимнее чудо"}}}},{slot:21,item:{id:"minecraft:sunflower",count:1,components:{"minecraft:lore":[{color:"gray",italic:0b,text:"Увеличивает количество"},{color:"gray",italic:0b,text:"ресурсов с убитого моба"},"",{color:"dark_gray",italic:0b,text:"Одновременно работает только одна аура!"}],"minecraft:custom_name":{bold:1b,color:"yellow",italic:0b,text:"Аура Охотника"},"minecraft:custom_data":{PublicBukkitValues:{"cloudauras:cloudauras-item":"hunter_aura"}}}}},{slot:22,item:{id:"minecraft:clay_ball",count:1,components:{"minecraft:lore":[{color:"gray",italic:0b,text:"Уменьшает входящий урон от игрока"},"",{color:"dark_gray",italic:0b,text:"Одновременно работает только одна аура!"}],"minecraft:custom_name":{color:"aqua",italic:0b,text:"Аура Твердости Брони"},"minecraft:custom_data":{PublicBukkitValues:{"cloudauras:cloudauras-item":"armor_aura"}}}}},{slot:23,item:{id:"minecraft:popped_chorus_fruit",count:1,components:{"minecraft:lore":[{color:"gray",italic:0b,text:"Увеличивает радиус"},{color:"gray",italic:0b,text:"телепортации хоруса"},{extra:[{color:"gray",italic:0b,text:"до "},{color:"gold",italic:0b,text:"16 блоков"}],text:""},"",{color:"dark_gray",italic:0b,text:"Одновременно работает только одна аура!"}],"minecraft:custom_name":{bold:1b,color:"dark_purple",italic:0b,text:"Аура Телепортации"},"minecraft:custom_data":{PublicBukkitValues:{"cloudauras:cloudauras-item":"teleport_aura"}}}}},{slot:24,item:{id:"minecraft:gold_nugget",count:1,components:{"minecraft:lore":[{color:"gray",italic:0b,text:"Увеличивает множитель добычи денег"},{extra:[{color:"gray",italic:0b,text:"с мобов на "},{color:"gold",italic:0b,text:"1.0"}],text:""},"",{color:"dark_gray",italic:0b,text:"Одновременно работает только одна аура!"}],"minecraft:custom_name":{color:"aqua",italic:0b,text:"Аура Богача"},"minecraft:custom_data":{PublicBukkitValues:{"cloudauras:cloudauras-item":"rich_aura"}}}}},{slot:25,item:{id:"minecraft:white_dye",count:1,components:{"minecraft:lore":[{extra:[{color:"gray",italic:0b,text:"Уменьшает урона от падения на "},{color:"gold",italic:0b,text:"80%"}],text:""},"",{color:"dark_gray",italic:0b,text:"Одновременно работает только одна аура!"}],"minecraft:custom_name":{color:"aqua",italic:0b,text:"Аура Защиты От Падения"},"minecraft:custom_data":{PublicBukkitValues:{"cloudauras:cloudauras-item":"fall_protection_aura"}}}}},{slot:26,item:{id:"minecraft:ghast_tear",count:1,components:{"minecraft:lore":[{extra:[{color:"gray",italic:0b,text:"Уменьшает урона от кристаллов на "},{color:"gold",italic:0b,text:"20%"}],text:""},"",{color:"dark_gray",italic:0b,text:"Одновременно работает только одна аура!"}],"minecraft:custom_name":{color:"aqua",italic:0b,text:"Аура Защиты От Кристаллов"},"minecraft:custom_data":{PublicBukkitValues:{"cloudauras:cloudauras-item":"crystal_protection_aura"}}}}}]'
+    schema_version: 1
+  armor:
+    helmet:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;-616224965,1859996591,-1691798990,-735984518],properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTY4Y2NhZDg1MWI3ZGQ2YzJmY2VhNzcyNGI5MGEyMmE5ZGQ0MDFlN2MwMzQwZDRmOWE5NTJjMjQ4N2IzOWE1YyJ9fX0="}]}'
+        minecraft:attribute_modifiers: '[{amount:20.0d,id:"aquagrief:jack_health",operation:"add_value",slot:"head",type:"minecraft:max_health"},{amount:0.01d,id:"aquagrief:jack_speed",operation:"add_value",slot:"head",type:"minecraft:movement_speed"}]'
+        minecraft:lore: '[{color:"gray",italic:0b,text:"Защита IV"},{color:"red",italic:0b,text:"Проклятие утраты"},{italic:0b,text:""},{color:"gray",italic:0b,text:"При экипировке в голове:"},{color:"blue",italic:0b,text:" +20 Макс. здоровье"},{color:"blue",italic:0b,text:" +0.01 Скорость передвижения"}]'
+        minecraft:custom_name: '{bold:1b,color:"gold",italic:0b,text:"Голова Джека"}'
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4}'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers"]}'
+      schema_version: 1
+    chestplate:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:netherite_chestplate
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+        minecraft:custom_data: '{PublicBukkitValues:{}}'
+      schema_version: 1
+    leggings:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:netherite_leggings
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+      schema_version: 1
+    boots:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:netherite_boots
+      count: 1
+      components:
+        minecraft:enchantments: '{"minecraft:depth_strider":3,"minecraft:feather_falling":2,"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
+      schema_version: 1
+  offhand:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:player_head
+    count: 1
+    components:
+      minecraft:profile: '{id:[I;1364903174,-1854322330,-1748318069,-1810937902],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+      minecraft:attribute_modifiers: '[{amount:4.0d,id:"aquagrief:poseidon_damage",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:15.0d,id:"aquagrief:poseidon_health",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:4.0d,id:"aquagrief:poseidon_armor",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+      minecraft:lore: '[{color:"red",italic:0b,text:"Проклятие утраты"},"",{color:"gray",italic:0b,text:"При экипировке в левой руке:"},{color:"blue",italic:0b,text:" +4 Урон атаки"},{color:"blue",italic:0b,text:" +15 Макс. здоровье"},{color:"blue",italic:0b,text:" +4 Броня"},"",{color:"gray",italic:0b,text:"В воде, при нажатии SHIFT:"},{color:"aqua",italic:0b,text:" +25% Макс. здоровья (01:00)"},{color:"aqua",italic:0b,text:" +40% Скорость (01:00)"},{color:"dark_gray",italic:0b,text:" Перезарядка 02:00"}]'
+      minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+      minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers"]}'
+      minecraft:custom_name: '{bold:1b,color:"aqua",italic:0b,text:"Шар Посейдона"}'
+      minecraft:custom_model_data: '{floats:[5012.0f]}'
+      minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"poseidon","cloudshards:poseidon_ball":""}}'
+    schema_version: 1
+claim-access-line: '&fДоступен &b&lAQUA'

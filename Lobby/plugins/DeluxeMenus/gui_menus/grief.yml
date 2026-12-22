@@ -29,8 +29,8 @@ items:
       requirements:
         grief_online:
           type: string equals
-          input: '%pinger_online_127.0.0.1:25567%'
-          output: '&aOnline'
+          input: '%aquagrief_status_grief%'
+          output: 'online'
     click_commands:
       - '[connect] grief'
       - '[refresh]'
@@ -42,18 +42,20 @@ items:
     material: BASEHEAD-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTczYzNiOTFlYTRlZDJjYzljMTRmYzhhOTc1MWZhMGE1ZGQ5ZGEyYmVhOGY1NTZmNjg1NjMyYTUyNTIxZjYyMiJ9fX0=
     lore:
       - ''
-      - '  &cТехнические работы!  '
+      - '  &eГриф сейчас не отвечает  '
       - ''
-      - '  &7Приносим извинения за неудобства  '
+      - '  &7Он запускается или перезапускается.  '
+      - '  &7Нажмите, чтобы попробовать войти.  '
       - ''
     view_requirement:
       requirements:
         grief_offline:
-          type: string equals
-          input: '%pinger_online_127.0.0.1:25567%'
-          output: '&cOffline'
+          type: '!string equals'
+          input: '%aquagrief_status_grief%'
+          output: 'online'
     click_commands:
-      - '[message] &cНе удалось подключиться к серверу Гриф #1: &bAquaGrief &7» &cТехнические работы!'
+      - '[message] &bAquaGrief &7» &fГриф #1 пока не отвечает на проверку, пробую подключить вас...'
+      - '[connect] grief'
       - '[refresh]'
 
   grief2:

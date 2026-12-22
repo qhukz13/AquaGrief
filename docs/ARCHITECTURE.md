@@ -27,6 +27,8 @@ Velocity 3.5.0 (LimboAuth: регистрация и вход, MiniMOTD, SkinsRe
 
 - Вход: игрок попадает в комнату LimboAuth (`/register`, `/login`), затем в Lobby. На Grief ведут компас и NPC.
 - Базы: встроенные SQLite и H2 в папках плагинов. MySQL, Redis и системные службы не нужны.
+- `AquaGriefRewards` (Grief, свой плагин): `/free`, `/codes`, 28 уровней, промокоды, способность Шара Посейдона, бесплатный TIGER, права новых рангов, расстановка кейсов. База: `Grief/plugins/AquaGriefRewards/rewards.db`.
+- `AquaGriefLobby` (Lobby, свой плагин): постоянно проверяет, доступен ли Grief, для меню компаса.
 - LuckPerms стоит только на Grief. Права в лобби: OP.
 - Модели гоблинов и гномов: MythicMobs + BetterModel (`Grief/plugins/BetterModel/models`). BetterModel собирает их текстуры при старте Grief, launcher добавляет их в копию `Velocity/resourcepack-base/AquaGrief-Base.zip` и обновляет хеш в ForcePack. Только после этого открывается Velocity.
 - Модель «Гроу Гарден» на спавне (47, 56, -19): обычный ванильный `item_display` с тегом `aquagrief_growgarden`, плагин ей не нужен.

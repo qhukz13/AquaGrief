@@ -71,7 +71,7 @@ function Wait-Ready($c) {
             throw "$($c.Title) завершился во время запуска (код $($r.P.ExitCode)): $(Get-FailHint ($r.Text + $e))"
         }
         $done = if ($c.Id -eq 'pack') { $true } else { $r.Text -match 'Done \([\d.,]+ ?s\)' }
-        if ($done -and (Test-Tcp $c.Port)) { break }
+        if ($done -and $(if ($c.Id -eq 'pack') { Test-Tcp $c.Port } else { Test-Minecraft $c.Port })) { break }
         if ($sw.Elapsed.TotalSeconds -gt $limit) { throw "$($c.Title) не ответил за $limit сек: $(Get-FailHint $r.Text)" }
         if (Test-StopRequested) { throw 'Запуск отменён пользователем' }
         Start-Sleep -Milliseconds 400
@@ -86,9 +86,16 @@ function Wait-Ready($c) {
     foreach ($m in [regex]::Matches($r.Text, "Could not load (?:plugin )?'(?:[^']*[\\/])?([^'\\/]+\.jar)'|Error occurred while enabling (\S+)")) {
         $w = "$($c.Title): не загрузился плагин " + $m.Groups[1].Value + $m.Groups[2].Value; if ($state.warnings -notcontains $w) { $state.warnings += $w }
     }
+    Send-Pending $c
     $r.Ready = $true; $r.Text = ''; $state.components[$c.Id].status = 'online'; Save-State; Note ('{0}: готов за {1:N0} сек' -f $c.Title, $sw.Elapsed.TotalSeconds)
 }
 $script:StopFlag = $false; $script:ForceFlag = $false
+function Send-Pending($c) {
+    # op и deop, введённые, пока этот сервер был выключен
+    $p = Join-Path $StateDir "pending-$($c.Id).txt"; if (-not [IO.File]::Exists($p)) { return }
+    foreach ($l in (Read-TextFile $p) -split "`r?`n") { if ($l -match '^(op|deop) [A-Za-z0-9_]{2,16}$') { Send-Line $run[$c.Id] $l; Note "$($c.Title): выполнено отложенное: $l" } }
+    [IO.File]::Delete($p)
+}
 function Read-Requests {
     foreach ($f in ([IO.Directory]::GetFiles($ReqDir, '*.json') | Sort-Object)) {
         try { $q = Read-TextFile $f | ConvertFrom-Json } catch { continue }

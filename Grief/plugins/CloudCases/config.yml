@@ -7,22 +7,32 @@ database:
   playerDatabase: cases
 
 holograms:
-  donate:
-  - '&7&l&k||| &2&lКЕЙС С ДОНАТОМ &7&l&k|||'
-  money:
-  - '&7&l&k||| &5&lКЕЙС С ВАЛЮТОЙ &7&l&k|||'
+  kits:
+  - '&c&lКЕЙС'
+  - '&c&lС КИТАМИ'
+  donateitems:
+  - '&6&lКЕЙС'
+  - '&6&lС ДОНАТ ВЕЩАМИ'
   really:
-  - '&7&l&k||| &e&lКЕЙС С АКВИКАМИ &7&l&k|||'
+  - '&e&lКЕЙС'
+  - '&e&lС АКВИКАМИ'
+  donate:
+  - '&a&lКЕЙС'
+  - '&a&lС ДОНАТОМ'
+  superdonate:
+  - '&b&lКЕЙС'
+  - '&b&lС СУПЕРДОНАТОМ'
+  freedonate:
+  - '&d&lКЕЙС'
+  - '&d&lС ФРИ-ДОНАТОМ'
+  money:
+  - '&5&lКЕЙС'
+  - '&5&lС ВАЛЮТОЙ'
+  prefix:
+  - '&9&lКЕЙС'
+  - '&9&lС ПРЕФИКСАМИ'
   jamshut:
   - '&7&l&k||| &d&lКЕЙС ДЖАМШУТА &7&l&k|||'
-  domer:
-  - '&7&l&k||| &b&lКЕЙС ДОМЕРА &7&l&k|||'
-  prefix:
-  - '&7&l&k||| &1&lКЕЙС С ПРЕФИКСАМИ &7&l&k|||'
-  kits:
-  - '&7&l&k||| &4&lКЕЙС С КИТАМИ &7&l&k|||'
-  donateitems:
-  - '&7&l&k||| &6&lКЕЙС С ДОНАТ ВЕЩАМИ &7&l&k|||'
 
 messages:
   
@@ -68,1221 +78,15 @@ messages:
   - '&bКейсы &7» &fВы получили &6%amount% &fкейсов типа &6%case%'
 
 cases:
-  donate:
-    title: donate
-    type: cmd
-    animation_direction: x
-    location:
-      world: world_spawn
-      x: 49
-      y: 57
-      z: 0
-    animation_info:
-      sound: UI_BUTTON_CLICK
-      endSound: ENTITY_ITEM_PICKUP
-      radius: 1.5
-      rotateTime: 3
-      itemsSpeed: 11.5
-      particleSpeed: 8
-      itemsOnRound: 8
-    hero:
-      title: '&9&lHERO'
-      material: BLUE_SHULKER_BOX
-      chance: 25
-      command:
-      - lp user %player% parent add hero
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &9&lHERO
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    titan:
-      title: '&e&lTITAN'
-      material: YELLOW_SHULKER_BOX
-      chance: 20
-      command:
-      - lp user %player% parent add titan
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &e&lTITAN
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    avenger:
-      title: '&a&lAVENGER'
-      material: LIME_SHULKER_BOX
-      chance: 17
-      command:
-      - lp user %player% parent add avenger
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&lAVENGER
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    overlord:
-      title: '&b&lOVERLORD'
-      material: CYAN_SHULKER_BOX
-      chance: 14
-      command:
-      - lp user %player% parent add overlord
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &b&lOVERLORD
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    magister:
-      title: '&6&lMAGISTER'
-      material: ORANGE_SHULKER_BOX
-      chance: 10
-      command:
-      - lp user %player% parent add magister
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lMAGISTER
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    dragon:
-      title: '&d&lDRAGON'
-      material: MAGENTA_SHULKER_BOX
-      chance: 6
-      command:
-      - lp user %player% parent add dragon
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &d&lDRAGON
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    imperator:
-      title: '&c&lIMPERATOR'
-      modelData: 10001
-      material: RED_SHULKER_BOX
-      chance: 8
-      command:
-      - lp user %player% parent add imperator
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&lIMPERATOR
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-  money:
-    title: money
-    type: cmd
-    animation_direction: x
-    location:
-      world: world_spawn
-      x: 52
-      y: 57
-      z: 6
-    animation_info:
-      sound: UI_BUTTON_CLICK
-      endSound: ENTITY_ITEM_PICKUP
-      radius: 1.5
-      rotateTime: 3
-      itemsSpeed: 11.5
-      particleSpeed: 8
-      itemsOnRound: 7
-    '15000':
-      title: '&x&F&C&F&C&0&0&l15.000 &f%rel_cloudapi_scoreboard_money%'
-      material: GOLD_INGOT
-      chance: 30
-      command:
-      - eco give %player% 15000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&F&C&F&C&0&0&l15.000
-        &f%rel_cloudapi_money%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '25000':
-      title: '&x&7&E&F&C&0&0&l25.000 &f%rel_cloudapi_scoreboard_money%'
-      material: GOLD_INGOT
-      chance: 20
-      command:
-      - eco give %player% 25000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&7&E&F&C&0&0&l25.000
-        &f%rel_cloudapi_money%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '50000':
-      title: '&x&0&0&F&C&0&0&l50.000 &f%rel_cloudapi_scoreboard_money%'
-      material: GOLD_INGOT
-      chance: 10
-      command:
-      - eco give %player% 50000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&0&0&F&C&0&0&l50.000
-        &f%rel_cloudapi_money%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '75000':
-      title: '&x&0&7&F&C&0&0&l75.000 &f%rel_cloudapi_scoreboard_money%'
-      material: GOLD_INGOT
-      chance: 10
-      command:
-      - eco give %player% 75000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&0&7&F&C&0&0&l75.000
-        &f%rel_cloudapi_money%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '150000':
-      title: '&x&F&C&7&E&0&0&l150.000 &f%rel_cloudapi_scoreboard_money%'
-      material: GOLD_INGOT
-      chance: 10
-      command:
-      - eco give %player% 150000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&F&C&7&E&0&0&l150.000
-        &f%rel_cloudapi_money%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '250000':
-      title: '&x&F&C&3&9&0&0&l250.000 &f%rel_cloudapi_scoreboard_money%'
-      material: GOLD_INGOT
-      chance: 10
-      command:
-      - eco give %player% 250000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&F&C&3&9&0&0&l250.000
-        &f%rel_cloudapi_money%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '500000':
-      title: '&x&F&C&2&3&0&0&l500.000 &f%rel_cloudapi_scoreboard_money%'
-      material: GOLD_INGOT
-      chance: 9
-      command:
-      - eco give %player% 500000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&F&C&2&3&0&0&l500.000
-        &f%rel_cloudapi_money%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '1000000':
-      title: '&x&F&C&0&0&F&C&l1.000.000 &f%rel_cloudapi_scoreboard_money%'
-      material: GOLD_INGOT
-      chance: 1
-      command:
-      - eco give %player% 1000000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&F&C&0&0&F&C&l1.000.000
-        &f%rel_cloudapi_money%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-  really:
-    title: really
-    type: cmd
-    animation_direction: x
-    location:
-      world: world_spawn
-      x: 49
-      y: 57
-      z: -2
-    animation_info:
-      sound: UI_BUTTON_CLICK
-      endSound: ENTITY_ITEM_PICKUP
-      radius: 1.5
-      rotateTime: 3
-      itemsSpeed: 11.5
-      particleSpeed: 8
-      itemsOnRound: 7
-    '10':
-      title: '&a&l10 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 10
-      command:
-      - rubles give %player% 10
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&l10 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '30':
-      title: '&a&l30 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 11
-      command:
-      - rubles give %player% 30
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&l30 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '45':
-      title: '&a&l45 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 11
-      command:
-      - rubles give %player% 45
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&l45 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '60':
-      title: '&6&l60 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 13
-      command:
-      - rubles give %player% 60
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&l60 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '80':
-      title: '&6&l80 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 11
-      command:
-      - rubles give %player% 80
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&l80 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '100':
-      title: '&6&l100 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 11
-      command:
-      - rubles give %player% 100
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&l100 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '150':
-      title: '&6&l150 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 14
-      command:
-      - rubles give %player% 150
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&l150 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '300':
-      title: '&c&l300 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 11
-      command:
-      - rubles give %player% 300
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&l300 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '500':
-      title: '&c&l500 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 9
-      command:
-      - rubles give %player% 500
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&l500 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '1000':
-      title: '&c&l1000 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rubles give %player% 1000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&l1000 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '3000':
-      title: '&4&l3000 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 1
-      command:
-      - rubles give %player% 3000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &4&l3000 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '6000':
-      title: '&4&l6000 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 0
-      command:
-      - rubles give %player% 6000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &4&l6000 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    '15000':
-      title: '&4&l15000 &f%rel_cloudapi_scoreboard_really%'
-      material: GOLD_NUGGET
-      chance: 0
-      command:
-      - rubles give %player% 15000
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &4&l15000 &f%rel_cloudapi_really%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-  jamshut:
-    title: jamshut
-    type: cmd
-    animation_direction: x
-    location:
-      world: world_spawn
-      x: 1
-      y: 65
-      z: -22
-    animation_info:
-      sound: UI_BUTTON_CLICK
-      endSound: ENTITY_ITEM_PICKUP
-      radius: 1.5
-      rotateTime: 3
-      itemsSpeed: 11.5
-      particleSpeed: 8
-      itemsOnRound: 8
-    hero:
-      title: '&9&lHERO &e(25д)'
-      material: BLUE_SHULKER_BOX
-      chance: 22
-      command:
-      - lp user %player% parent addtemp hero 25d
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &9&lHERO &e(25д)
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    titan:
-      title: '&e&lTITAN &e(25д)'
-      material: YELLOW_SHULKER_BOX
-      chance: 18
-      command:
-      - lp user %player% parent addtemp titan 25d
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &e&lTITAN &e(25д)
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    avenger:
-      title: '&a&lAVENGER &e(25д)'
-      material: LIME_SHULKER_BOX
-      chance: 15
-      command:
-      - lp user %player% parent addtemp avenger 25d
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&lAVENGER
-        &e(25д)
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    overlord:
-      title: '&b&lOVERLORD &e(25д)'
-      material: LIGHT_BLUE_SHULKER_BOX
-      chance: 12
-      command:
-      - lp user %player% parent addtemp overlord 25d
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &b&lOVERLORD
-        &e(25д)
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    magister:
-      title: '&6&lMAGISTER &e(25д)'
-      material: ORANGE_SHULKER_BOX
-      chance: 10
-      command:
-      - lp user %player% parent addtemp magister 25d
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lMAGISTER
-        &e(25д)
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    imperator:
-      title: '&c&lIMPERATOR &e(25д)'
-      modelData: 10001
-      material: RED_SHULKER_BOX
-      chance: 8
-      command:
-      - lp user %player% parent addtemp imperator 25d
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&lIMPERATOR
-        &e(25д)
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    dragon:
-      title: '&d&lDRAGON &e(25д)'
-      material: MAGENTA_SHULKER_BOX
-      chance: 6
-      command:
-      - lp user %player% parent addtemp dragon 25d
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &d&lDRAGON
-        &e(25д)
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    hydra:
-      title: '&2&lHYDRA &e(25д)'
-      material: GREEN_SHULKER_BOX
-      chance: 5
-      command:
-      - lp user %player% parent addtemp hydra 25d
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2&lHYDRA &e(25д)
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    god:
-      title: '&6&lGOD &e(25д)'
-      material: ORANGE_SHULKER_BOX
-      chance: 4
-      command:
-      - lp user %player% parent addtemp god 25d
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lGOD &e(25д)
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-  domer:
-    title: domer
-    type: cmd
-    animation_direction: x
-    location:
-      world: world_spawn
-      x: 49
-      y: 57
-      z: 2
-    animation_info:
-      sound: UI_BUTTON_CLICK
-      endSound: ENTITY_ITEM_PICKUP
-      radius: 1.5
-      rotateTime: 3
-      itemsSpeed: 11.5
-      particleSpeed: 8
-      itemsOnRound: 8
-    random_1:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_2:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_3:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_4:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_5:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_6:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_7:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_8:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_9:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_10:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_11:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_12:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_13:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_14:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_15:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_16:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_17:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_18:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_19:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_20:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_21:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_22:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_23:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_24:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_25:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_26:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_27:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_28:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_29:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_30:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_31:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_32:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_33:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_34:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_35:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_36:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_37:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_38:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_39:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_40:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_41:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_42:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_43:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_44:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_45:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_46:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_47:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_48:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_49:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    random_50:
-      title: '&2Случайный предмет'
-      material: AIR
-      chance: 25
-      command:
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2Случайный
-        предмет
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс Домера
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-  prefix:
-    title: prefix
-    type: cmd
-    animation_direction: x
-    location:
-      world: world_spawn
-      x: 50
-      y: 57
-      z: 4
-    animation_info:
-      sound: UI_BUTTON_CLICK
-      endSound: ENTITY_ITEM_PICKUP
-      radius: 1.5
-      rotateTime: 3
-      itemsSpeed: 11.5
-      particleSpeed: 8
-      itemsOnRound: 8
-    geograf:
-      title: '&6&lГЕОГРАФ'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &6&lГЕОГРАФ
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lГЕОГРАФ
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    antropolog:
-      title: '&e&lАНТРОПОЛОГ'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &e&lАНТРОПОЛОГ
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &e&lАНТРОПОЛОГ
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    brawler:
-      title: '&b&lБРАВЛЕР'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &b&lБРАВЛЕР
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &b&lБРАВЛЕР
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    leon:
-      title: '&f&lЛЕОН'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &f&lЛЕОН
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &f&lЛЕОН
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    sutener:
-      title: '&d&lСУТЕНЁР'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &d&lСУТЕНЁР
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &d&lСУТЕНЁР
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    heiter:
-      title: '&6&lХЕЙТЕР'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &6&lХЕЙТЕР
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lХЕЙТЕР
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    voron:
-      title: '&9&lВОРОН'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &9&lВОРОН
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &9&lВОРОН
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    anarchyst:
-      title: '&e&lАНАРХИСТ'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &e&lАНАРХИСТ
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &e&lАНАРХИСТ
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    supreme:
-      title: '&c&lSUPREME'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &c&lSUPREME
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&lSUPREME
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    povelitel:
-      title: '&a&lПОВЕЛИТЕЛЬ'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &a&lПОВЕЛИТЕЛЬ
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&lПОВЕЛИТЕЛЬ
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    marvel:
-      title: '&c&l&nMARVERL'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &c&l&nMARVEL
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&l&nMARVEL
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
-    minecrafter:
-      title: '&a&lМАЙНКРАФТЕР'
-      material: GOLD_NUGGET
-      chance: 8
-      command:
-      - rwprefix give %player% &a&lМАЙНКРАФТЕР
-      - bc;&6 %rel_cloudapi_scoreboard_1%
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&lМАЙНКРАФТЕР
-      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
-      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
-      - bc;&6 %rel_cloudapi_scoreboard_2%
   kits:
     title: kits
     type: cmd
     animation_direction: x
     location:
       world: world_spawn
-      x: 52
+      x: 49
       y: 57
-      z: -6
+      z: -7
     animation_info:
       sound: UI_BUTTON_CLICK
       endSound: ENTITY_ITEM_PICKUP
@@ -1452,9 +256,9 @@ cases:
     animation_direction: x
     location:
       world: world_spawn
-      x: 50
+      x: 49
       y: 57
-      z: -4
+      z: -5
     animation_info:
       sound: UI_BUTTON_CLICK
       endSound: ENTITY_ITEM_PICKUP
@@ -1564,5 +368,909 @@ cases:
       - bc;&6 %rel_cloudapi_scoreboard_1%
       - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&lШар огородника
       - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с донат вещами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    осколок_посейдона:
+      title: '&b&lОсколок Шара Посейдона'
+      material: PRISMARINE_CRYSTALS
+      chance: 6
+      command:
+      - 'si give осколок_посейдона 1 %player%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &b&lОсколок Шара Посейдона'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с донат вещами'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+  really:
+    title: really
+    type: cmd
+    animation_direction: x
+    location:
+      world: world_spawn
+      x: 49
+      y: 57
+      z: -3
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 7
+    '10':
+      title: '&a&l10 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 10
+      command:
+      - rubles give %player% 10
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&l10 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '30':
+      title: '&a&l30 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 11
+      command:
+      - rubles give %player% 30
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&l30 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '45':
+      title: '&a&l45 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 11
+      command:
+      - rubles give %player% 45
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&l45 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '60':
+      title: '&6&l60 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 13
+      command:
+      - rubles give %player% 60
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&l60 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '80':
+      title: '&6&l80 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 11
+      command:
+      - rubles give %player% 80
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&l80 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '100':
+      title: '&6&l100 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 11
+      command:
+      - rubles give %player% 100
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&l100 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '150':
+      title: '&6&l150 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 14
+      command:
+      - rubles give %player% 150
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&l150 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '300':
+      title: '&c&l300 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 11
+      command:
+      - rubles give %player% 300
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&l300 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '500':
+      title: '&c&l500 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 9
+      command:
+      - rubles give %player% 500
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&l500 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '1000':
+      title: '&c&l1000 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - rubles give %player% 1000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&l1000 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '3000':
+      title: '&4&l3000 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 1
+      command:
+      - rubles give %player% 3000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &4&l3000 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '6000':
+      title: '&4&l6000 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 0
+      command:
+      - rubles give %player% 6000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &4&l6000 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '15000':
+      title: '&4&l15000 &f%rel_cloudapi_scoreboard_really%'
+      material: GOLD_NUGGET
+      chance: 0
+      command:
+      - rubles give %player% 15000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &4&l15000 &f%rel_cloudapi_really%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с аквиками
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+  donate:
+    title: donate
+    type: cmd
+    animation_direction: x
+    location:
+      world: world_spawn
+      x: 49
+      y: 57
+      z: -1
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 8
+    hero:
+      title: '&9&lHERO'
+      material: BLUE_SHULKER_BOX
+      chance: 25
+      command:
+      - lp user %player% parent add hero
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &9&lHERO
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    titan:
+      title: '&e&lTITAN'
+      material: YELLOW_SHULKER_BOX
+      chance: 20
+      command:
+      - lp user %player% parent add titan
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &e&lTITAN
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    avenger:
+      title: '&a&lAVENGER'
+      material: LIME_SHULKER_BOX
+      chance: 17
+      command:
+      - lp user %player% parent add avenger
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&lAVENGER
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    overlord:
+      title: '&b&lOVERLORD'
+      material: CYAN_SHULKER_BOX
+      chance: 14
+      command:
+      - lp user %player% parent add overlord
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &b&lOVERLORD
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    magister:
+      title: '&6&lMAGISTER'
+      material: ORANGE_SHULKER_BOX
+      chance: 10
+      command:
+      - lp user %player% parent add magister
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lMAGISTER
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    dragon:
+      title: '&d&lDRAGON'
+      material: MAGENTA_SHULKER_BOX
+      chance: 6
+      command:
+      - lp user %player% parent add dragon
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &d&lDRAGON
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    imperator:
+      title: '&c&lIMPERATOR'
+      modelData: 10001
+      material: RED_SHULKER_BOX
+      chance: 8
+      command:
+      - lp user %player% parent add imperator
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&lIMPERATOR
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    bull:
+      title: '&5&lBULL'
+      material: PURPLE_SHULKER_BOX
+      chance: 5
+      command:
+      - 'lp user %player% parent add bull'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &5&lBULL'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+  superdonate:
+    title: superdonate
+    type: cmd
+    animation_direction: x
+    location:
+      world: world_spawn
+      x: 49
+      y: 57
+      z: 1
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 8
+    tiger:
+      title: '&6&lTIGER'
+      material: ORANGE_SHULKER_BOX
+      chance: 22
+      command:
+      - 'lp user %player% parent add tiger'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lTIGER'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &bКейс с супердонатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    dracula:
+      title: '&4&lDRACULA'
+      material: RED_SHULKER_BOX
+      chance: 16
+      command:
+      - 'lp user %player% parent add dracula'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &4&lDRACULA'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &bКейс с супердонатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    bunny:
+      title: '&d&lBUNNY'
+      material: PINK_SHULKER_BOX
+      chance: 13
+      command:
+      - 'lp user %player% parent add bunny'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &d&lBUNNY'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &bКейс с супердонатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    hydra:
+      title: '&2&lHYDRA'
+      material: GREEN_SHULKER_BOX
+      chance: 11
+      command:
+      - 'lp user %player% parent add hydra'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2&lHYDRA'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &bКейс с супердонатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    rabbit:
+      title: '&f&lRABBIT'
+      material: WHITE_SHULKER_BOX
+      chance: 10
+      command:
+      - 'lp user %player% parent add rabbit'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &f&lRABBIT'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &bКейс с супердонатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    god:
+      title: '&6&lGOD'
+      material: YELLOW_SHULKER_BOX
+      chance: 9
+      command:
+      - 'lp user %player% parent add god'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lGOD'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &bКейс с супердонатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    vampire:
+      title: '&5&lVAMPIRE'
+      material: BLACK_SHULKER_BOX
+      chance: 5
+      command:
+      - 'lp user %player% parent add vampire'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &5&lVAMPIRE'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &bКейс с супердонатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    cobra:
+      title: '&a&lCOBRA'
+      material: LIME_SHULKER_BOX
+      chance: 3
+      command:
+      - 'lp user %player% parent add cobra'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&lCOBRA'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &bКейс с супердонатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    pegas:
+      title: '&6&lPEGAS'
+      material: ORANGE_SHULKER_BOX
+      chance: 2
+      command:
+      - 'lp user %player% parent add pegas'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lPEGAS'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &bКейс с супердонатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    diablo:
+      title: '&4&lDIABLO'
+      material: RED_SHULKER_BOX
+      chance: 2
+      command:
+      - 'lp user %player% parent add diablo'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &4&lDIABLO'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &bКейс с супердонатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    aqua:
+      title: '&b&lAQUA'
+      material: CYAN_SHULKER_BOX
+      chance: 1
+      command:
+      - 'lp user %player% parent add aqua'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &b&lAQUA'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &bКейс с супердонатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+  freedonate:
+    title: freedonate
+    type: cmd
+    animation_direction: x
+    location:
+      world: world_spawn
+      x: 49
+      y: 57
+      z: 3
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 8
+    hero:
+      title: '&9&lHERO'
+      material: BLUE_SHULKER_BOX
+      chance: 22
+      command:
+      - 'lp user %player% parent add hero'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &9&lHERO'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &dКейс с фри-донатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    titan:
+      title: '&e&lTITAN'
+      material: YELLOW_SHULKER_BOX
+      chance: 18
+      command:
+      - 'lp user %player% parent add titan'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &e&lTITAN'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &dКейс с фри-донатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    avenger:
+      title: '&a&lAVENGER'
+      material: LIME_SHULKER_BOX
+      chance: 15
+      command:
+      - 'lp user %player% parent add avenger'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&lAVENGER'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &dКейс с фри-донатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    overlord:
+      title: '&b&lOVERLORD'
+      material: CYAN_SHULKER_BOX
+      chance: 12
+      command:
+      - 'lp user %player% parent add overlord'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &b&lOVERLORD'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &dКейс с фри-донатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    magister:
+      title: '&6&lMAGISTER'
+      material: ORANGE_SHULKER_BOX
+      chance: 9
+      command:
+      - 'lp user %player% parent add magister'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lMAGISTER'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &dКейс с фри-донатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    imperator:
+      title: '&c&lIMPERATOR'
+      material: RED_SHULKER_BOX
+      chance: 7
+      command:
+      - 'lp user %player% parent add imperator'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&lIMPERATOR'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &dКейс с фри-донатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    dragon:
+      title: '&d&lDRAGON'
+      material: MAGENTA_SHULKER_BOX
+      chance: 5
+      command:
+      - 'lp user %player% parent add dragon'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &d&lDRAGON'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &dКейс с фри-донатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+    bull:
+      title: '&5&lBULL'
+      material: PURPLE_SHULKER_BOX
+      chance: 12
+      command:
+      - 'lp user %player% parent add bull'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &5&lBULL'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &dКейс с фри-донатом'
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - 'bc;&6 %rel_cloudapi_scoreboard_2%'
+  money:
+    title: money
+    type: cmd
+    animation_direction: x
+    location:
+      world: world_spawn
+      x: 49
+      y: 57
+      z: 5
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 7
+    '15000':
+      title: '&x&F&C&F&C&0&0&l15.000 &f%rel_cloudapi_scoreboard_money%'
+      material: GOLD_INGOT
+      chance: 30
+      command:
+      - eco give %player% 15000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&F&C&F&C&0&0&l15.000
+        &f%rel_cloudapi_money%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '25000':
+      title: '&x&7&E&F&C&0&0&l25.000 &f%rel_cloudapi_scoreboard_money%'
+      material: GOLD_INGOT
+      chance: 20
+      command:
+      - eco give %player% 25000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&7&E&F&C&0&0&l25.000
+        &f%rel_cloudapi_money%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '50000':
+      title: '&x&0&0&F&C&0&0&l50.000 &f%rel_cloudapi_scoreboard_money%'
+      material: GOLD_INGOT
+      chance: 10
+      command:
+      - eco give %player% 50000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&0&0&F&C&0&0&l50.000
+        &f%rel_cloudapi_money%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '75000':
+      title: '&x&0&7&F&C&0&0&l75.000 &f%rel_cloudapi_scoreboard_money%'
+      material: GOLD_INGOT
+      chance: 10
+      command:
+      - eco give %player% 75000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&0&7&F&C&0&0&l75.000
+        &f%rel_cloudapi_money%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '150000':
+      title: '&x&F&C&7&E&0&0&l150.000 &f%rel_cloudapi_scoreboard_money%'
+      material: GOLD_INGOT
+      chance: 10
+      command:
+      - eco give %player% 150000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&F&C&7&E&0&0&l150.000
+        &f%rel_cloudapi_money%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '250000':
+      title: '&x&F&C&3&9&0&0&l250.000 &f%rel_cloudapi_scoreboard_money%'
+      material: GOLD_INGOT
+      chance: 10
+      command:
+      - eco give %player% 250000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&F&C&3&9&0&0&l250.000
+        &f%rel_cloudapi_money%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '500000':
+      title: '&x&F&C&2&3&0&0&l500.000 &f%rel_cloudapi_scoreboard_money%'
+      material: GOLD_INGOT
+      chance: 9
+      command:
+      - eco give %player% 500000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&F&C&2&3&0&0&l500.000
+        &f%rel_cloudapi_money%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    '1000000':
+      title: '&x&F&C&0&0&F&C&l1.000.000 &f%rel_cloudapi_scoreboard_money%'
+      material: GOLD_INGOT
+      chance: 1
+      command:
+      - eco give %player% 1000000
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &x&F&C&0&0&F&C&l1.000.000
+        &f%rel_cloudapi_money%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с валютой
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+  prefix:
+    title: prefix
+    type: cmd
+    animation_direction: x
+    location:
+      world: world_spawn
+      x: 49
+      y: 57
+      z: 7
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 8
+    geograf:
+      title: '&6&lГЕОГРАФ'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &6&lГЕОГРАФ
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lГЕОГРАФ
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    antropolog:
+      title: '&e&lАНТРОПОЛОГ'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &e&lАНТРОПОЛОГ
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &e&lАНТРОПОЛОГ
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    brawler:
+      title: '&b&lБРАВЛЕР'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &b&lБРАВЛЕР
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &b&lБРАВЛЕР
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    leon:
+      title: '&f&lЛЕОН'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &f&lЛЕОН
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &f&lЛЕОН
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    sutener:
+      title: '&d&lСУТЕНЁР'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &d&lСУТЕНЁР
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &d&lСУТЕНЁР
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    heiter:
+      title: '&6&lХЕЙТЕР'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &6&lХЕЙТЕР
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lХЕЙТЕР
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    voron:
+      title: '&9&lВОРОН'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &9&lВОРОН
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &9&lВОРОН
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    anarchyst:
+      title: '&e&lАНАРХИСТ'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &e&lАНАРХИСТ
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &e&lАНАРХИСТ
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    supreme:
+      title: '&c&lSUPREME'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &c&lSUPREME
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&lSUPREME
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    povelitel:
+      title: '&a&lПОВЕЛИТЕЛЬ'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &a&lПОВЕЛИТЕЛЬ
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&lПОВЕЛИТЕЛЬ
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    marvel:
+      title: '&c&l&nMARVEL'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &c&l&nMARVEL
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&l&nMARVEL
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    minecrafter:
+      title: '&a&lМАЙНКРАФТЕР'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - cloudprefix give %player% &a&lМАЙНКРАФТЕР
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&lМАЙНКРАФТЕР
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aКейс с префиксами
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+  jamshut:
+    title: jamshut
+    type: cmd
+    animation_direction: x
+    location:
+      world: world_spawn
+      x: 1
+      y: 65
+      z: -22
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 8
+    hero:
+      title: '&9&lHERO &e(25д)'
+      material: BLUE_SHULKER_BOX
+      chance: 22
+      command:
+      - lp user %player% parent addtemp hero 25d
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &9&lHERO &e(25д)
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    titan:
+      title: '&e&lTITAN &e(25д)'
+      material: YELLOW_SHULKER_BOX
+      chance: 18
+      command:
+      - lp user %player% parent addtemp titan 25d
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &e&lTITAN &e(25д)
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    avenger:
+      title: '&a&lAVENGER &e(25д)'
+      material: LIME_SHULKER_BOX
+      chance: 15
+      command:
+      - lp user %player% parent addtemp avenger 25d
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &a&lAVENGER
+        &e(25д)
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    overlord:
+      title: '&b&lOVERLORD &e(25д)'
+      material: LIGHT_BLUE_SHULKER_BOX
+      chance: 12
+      command:
+      - lp user %player% parent addtemp overlord 25d
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &b&lOVERLORD
+        &e(25д)
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    magister:
+      title: '&6&lMAGISTER &e(25д)'
+      material: ORANGE_SHULKER_BOX
+      chance: 10
+      command:
+      - lp user %player% parent addtemp magister 25d
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lMAGISTER
+        &e(25д)
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    imperator:
+      title: '&c&lIMPERATOR &e(25д)'
+      modelData: 10001
+      material: RED_SHULKER_BOX
+      chance: 8
+      command:
+      - lp user %player% parent addtemp imperator 25d
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &c&lIMPERATOR
+        &e(25д)
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    dragon:
+      title: '&d&lDRAGON &e(25д)'
+      material: MAGENTA_SHULKER_BOX
+      chance: 6
+      command:
+      - lp user %player% parent addtemp dragon 25d
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &d&lDRAGON
+        &e(25д)
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    hydra:
+      title: '&2&lHYDRA &e(25д)'
+      material: GREEN_SHULKER_BOX
+      chance: 5
+      command:
+      - lp user %player% parent addtemp hydra 25d
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &2&lHYDRA &e(25д)
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
+      - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
+      - bc;&6 %rel_cloudapi_scoreboard_2%
+    god:
+      title: '&6&lGOD &e(25д)'
+      material: ORANGE_SHULKER_BOX
+      chance: 4
+      command:
+      - lp user %player% parent addtemp god 25d
+      - bc;&6 %rel_cloudapi_scoreboard_1%
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fИгрок &6%player% &fвыиграл &6&lGOD &e(25д)
+      - bc;&6 %rel_cloudapi_scoreboard_1% &fОткрыв &aДонат кейс
       - 'bc;&6 %rel_cloudapi_scoreboard_1% &fПокупка кейсов на сайте: &6%cloudapi_server_case_2%'
       - bc;&6 %rel_cloudapi_scoreboard_2%

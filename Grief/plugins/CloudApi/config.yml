@@ -75,6 +75,69 @@ symbols:
     enable: 'ꕅ'
     disable: '&4&lDIABLO'
 
+  bull:
+    enable: 'ꔲ'
+    disable: '&#8A0091&lB&#AA0FB2&lU&#CB1DD4&lL&#EB2CF5&lL'
+  menu_bull:
+    enable: 'ꔲ'
+    disable: '&#8A0091&lB&#AA0FB2&lU&#CB1DD4&lL&#EB2CF5&lL'
+  tiger:
+    enable: 'ꔶ'
+    disable: '&#F95B0E&lT&#F7630B&lI&#F56B07&lG&#F27304&lE&#F07B00&lR'
+  menu_tiger:
+    enable: 'ꔶ'
+    disable: '&#F95B0E&lT&#F7630B&lI&#F56B07&lG&#F27304&lE&#F07B00&lR'
+  bunny:
+    enable: 'ꕖ'
+    disable: '&#090909&lB&#1E1E1E&lU&#333333&lN&#484848&lN&#5D5D5D&lY'
+  menu_bunny:
+    enable: 'ꕖ'
+    disable: '&#090909&lB&#1E1E1E&lU&#333333&lN&#484848&lN&#5D5D5D&lY'
+  hydra:
+    enable: 'ꕀ'
+    disable: '&#06611F&lH&#086C18&lY&#0B7712&lD&#0D820B&lR&#0F8D04&lA'
+  menu_hydra:
+    enable: 'ꕀ'
+    disable: '&#06611F&lH&#086C18&lY&#0B7712&lD&#0D820B&lR&#0F8D04&lA'
+  dracula:
+    enable: 'ꕄ'
+    disable: '&#D2010F&lD&#CB010D&lR&#C4010B&lA&#BE0109&lC&#B70007&lU&#B00005&lL&#A90003&lA'
+  menu_dracula:
+    enable: 'ꕄ'
+    disable: '&#D2010F&lD&#CB010D&lR&#C4010B&lA&#BE0109&lC&#B70007&lU&#B00005&lL&#A90003&lA'
+  cobra:
+    enable: 'ꕈ'
+    disable: '&#00FC00&lC&#1CFC1C&lO&#39FC39&lB&#55FC55&lR&#71FC71&lA'
+  menu_cobra:
+    enable: 'ꕈ'
+    disable: '&#00FC00&lC&#1CFC1C&lO&#39FC39&lB&#55FC55&lR&#71FC71&lA'
+  rabbit:
+    enable: 'ꕒ'
+    disable: '&#CECECE&lR&#D7D7D7&lA&#E0E0E0&lB&#E8E8E8&lB&#F1F1F1&lI&#FAFAFA&lT'
+  menu_rabbit:
+    enable: 'ꕒ'
+    disable: '&#CECECE&lR&#D7D7D7&lA&#E0E0E0&lB&#E8E8E8&lB&#F1F1F1&lI&#FAFAFA&lT'
+  vampire:
+    enable: 'ꕢ'
+    disable: '&#B5306E&lV&#AE2C6A&lA&#A72866&lM&#A02462&lP&#99205E&lI&#921C5A&lR&#8B1856&lE'
+  menu_vampire:
+    enable: 'ꕢ'
+    disable: '&#B5306E&lV&#AE2C6A&lA&#A72866&lM&#A02462&lP&#99205E&lI&#921C5A&lR&#8B1856&lE'
+  aqua:
+    enable: 'ꕡ'
+    disable: '&#7FFFF4&lA&#4FE9EA&lQ&#24D4E0&lU&#08B4CC&lA'
+  menu_aqua:
+    enable: 'ꕡ'
+    disable: '&#7FFFF4&lA&#4FE9EA&lQ&#24D4E0&lU&#08B4CC&lA'
+  menu_diablo:
+    enable: 'ꕅ'
+    disable: '&4&lDIABLO'
+  menu_donate2:
+    enable: '&fꈁꀀꈂꍘꈂꀁꈃꄁ'
+    disable: 'Донат, страница 2'
+  menu_donate3:
+    enable: '&fꈁꀀꈂꍙꈂꀁꈃꄁ'
+    disable: 'Донат, страница 3'
   menu_hero:
     enable: 'ꔄ'
     disable: '&#0121F9&lH&#1436FA&lE&#284AFB&lR&#3B5FFC&lO'
@@ -119,7 +182,7 @@ symbols:
     enable: '&fꈁꀀꈂꌅꈂꀁꈃꄃ'
     disable: 'Крафты'     
   menu_donate:
-    enable: '&fꈁꀀꈂꍖꈂꀁꈃꄁ'
+    enable: '&fꈁꀀꈂꍗꈂꀁꈃꄁ'
     disable: 'Донат'     
   menu_end_warderer:
     enable: '&fꈁꀀꈂꍓꈂꀁꈃꄅ'
@@ -137,7 +200,7 @@ symbols:
     enable: '&fꈁꀀꈂꌕꈂꀁꈃꄉ'
     disable: 'Работы'      
   menu_kits:
-    enable: '&fꈁꀀꈂꌹꈂꀁꈃꄑ'
+    enable: '&fꈁꀀꈂꍡꈂꀁꈃꄑ'
     disable: 'Наборы'      
   menu_main:
     enable: '&fꈁꀀꈂꍔꈂꀁꈃꄀ'
@@ -383,8 +446,8 @@ prefix:
       enable: 'ꕁ'
       disable: '&6&lGOD'
     vampire:
-      enable: 'ꕅ'
-      disable: '&c&lVAMPIRE'    
+      enable: 'ꕢ'
+      disable: '&#B5306E&lV&#AE2C6A&lA&#A72866&lM&#A02462&lP&#99205E&lI&#921C5A&lR&#8B1856&lE'    
     pegas:
       enable: 'ꕉ'
       disable: '&6&lPEGAS'
@@ -445,3 +508,9 @@ prefix:
     admin:
       enable: 'ꔷ'
       disable: '&#E1011C&lA&#E31323&lD&#E5262A&lM&#E73830&lI&#E94A37&lN'
+    diablo:
+      enable: 'ꕅ'
+      disable: '&4&lDIABLO'
+    aqua:
+      enable: 'ꕡ'
+      disable: '&#7FFFF4&lA&#4FE9EA&lQ&#24D4E0&lU&#08B4CC&lA'

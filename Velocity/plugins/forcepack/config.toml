@@ -39,7 +39,7 @@ enable = false
 
 [servers.lobby]
 resourcepack.urls = ["http://127.0.0.1:25568/AquaGrief-ResourcePack.zip"]
-resourcepack.hashes = ["1fdfc5937a8fb8172a57d3d7981064d7c14a30be"]
+resourcepack.hashes = ["58abcf952bae96ccba3a54ce762191811709204e"]
 resourcepack.generate-hash = false
 resourcepack.prompt = "Ресурс-пак AquaGrief: меню, иконки и предметы. Рекомендуем принять."
 
@@ -82,7 +82,7 @@ commands = []
 
 [servers.grief]
 resourcepack.urls = ["http://127.0.0.1:25568/AquaGrief-ResourcePack.zip"]
-resourcepack.hashes = ["1fdfc5937a8fb8172a57d3d7981064d7c14a30be"]
+resourcepack.hashes = ["58abcf952bae96ccba3a54ce762191811709204e"]
 resourcepack.generate-hash = false
 resourcepack.prompt = "Ресурс-пак AquaGrief: меню, иконки и предметы. Рекомендуем принять."
 

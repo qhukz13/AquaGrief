@@ -15,6 +15,10 @@ gui_menus:
     file: menus/shop.yml
   donate:
     file: menus/donate.yml
+  donate2:
+    file: menus/donate2.yml
+  donate3:
+    file: menus/donate3.yml
   cases:
     file: menus/cases.yml
   kits:

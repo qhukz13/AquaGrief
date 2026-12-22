@@ -1,0 +1,24 @@
+﻿AQUAGRIEF: ГЛАВНЫЕ КОМАНДЫ (вводить в CONSOLE.bat)
+===================================================
+op НИК                                    дать полный OP
+deop НИК                                  снять OP, донат останется
+grief lp user НИК parent add ID           выдать донат
+grief lp user НИК parent remove ID        забрать донат
+grief rubles give НИК 100                 выдать аквики
+grief cloudcases give НИК ID 1            выдать ключ от кейса
+grief si give шар_посейдона 1 НИК         выдать предмет
+grief aqg time НИК                        активное время игрока
+grief aqg pending                         прерванные выдачи
+grief aqg wipe НОМЕР confirm              начать новый вайп
+lobby griefstatus                         почему не пускает на Гриф
+status  /  log grief  /  stop             состояние, лог, выключение
+
+Донаты:  hero titan avenger overlord magister imperator dragon
+         bull tiger dracula bunny hydra rabbit god
+         dhelper vampire cobra pegas diablo aqua
+Кейсы:   kits donateitems really donate superdonate
+         freedonate money prefix jamshut
+
+В игре:  /free   /codes   /code НАЗВАНИЕ
+НЕ вводите "parent set": она стирает все донаты игрока.
+Полный список: docs\COMMANDS_RU.md

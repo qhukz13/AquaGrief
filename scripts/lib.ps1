@@ -231,6 +231,20 @@ function Test-Tcp([int]$Port) {
     $c = New-Object Net.Sockets.TcpClient
     try { $r = $c.BeginConnect('127.0.0.1', $Port, $null, $null); if (-not $r.AsyncWaitHandle.WaitOne(1500)) { return $false }; $c.EndConnect($r); return $true } catch { return $false } finally { $c.Close() }
 }
+function Test-Minecraft([int]$Port) {
+    # настоящий запрос статуса: открытый порт ещё не значит, что сервер принимает игроков
+    $c = New-Object Net.Sockets.TcpClient
+    try {
+        $r = $c.BeginConnect('127.0.0.1', $Port, $null, $null); if (-not $r.AsyncWaitHandle.WaitOne(1500)) { return $false }; $c.EndConnect($r)
+        $s = $c.GetStream(); $s.ReadTimeout = 3000; $s.WriteTimeout = 3000
+        # рукопожатие: протокол 774 (1.21.11), адрес 127.0.0.1, следующий этап 1 (статус), затем сам запрос
+        $b = [byte[]](@(16, 0, 0x86, 0x06, 9) + [Text.Encoding]::ASCII.GetBytes('127.0.0.1') + @([byte]($Port -shr 8), [byte]($Port -band 255), 1, 1, 0))
+        $b[0] = [byte]($b.Length - 3); $s.Write($b, 0, $b.Length); $s.Flush()
+        $buf = New-Object byte[] 512; $t = ''
+        while ($t.Length -lt 8192 -and $t -notmatch '"(version|players|description)"') { $n = $s.Read($buf, 0, $buf.Length); if ($n -le 0) { return $false }; $t += [Text.Encoding]::ASCII.GetString($buf, 0, $n) }
+        return $t -match '"(version|players|description)"'
+    } catch { return $false } finally { $c.Close() }
+}
 function Test-OwnProcess($Rec) {
     # PID в Windows переиспользуются, поэтому сверяем ещё и время старта
     if (-not $Rec -or -not $Rec.pid) { return $false }

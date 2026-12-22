@@ -1899,3 +1899,72 @@ hard_4:
       minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers"]}'
       minecraft:enchantments: '{"minecraft:sharpness":1,"minecraft:vanishing_curse":1}'
     schema_version: 1
+зелье_гринча:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:potion
+    count: 1
+    components:
+      minecraft:lore: '[{color:"blue",italic:0b,text:"Сила V (00:40)"},{color:"blue",italic:0b,text:"Регенерация II (00:15)"},{color:"blue",italic:0b,text:"Свечение (00:20)"},{color:"blue",italic:0b,text:"Тошнота (00:07)"},{color:"blue",italic:0b,text:"Слепота (00:07)"}]'
+      minecraft:enchantments: '{"minecraft:sharpness":1}'
+      minecraft:potion_contents: '{custom_color:5025616,custom_effects:[{duration:140,id:"minecraft:nausea",show_icon:1b},{duration:140,id:"minecraft:blindness",show_icon:1b},{duration:400,id:"minecraft:glowing",show_icon:1b},{amplifier:4b,duration:800,id:"minecraft:strength",show_icon:1b},{amplifier:1b,duration:300,id:"minecraft:regeneration",show_icon:1b}]}'
+      minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:potion_contents"]}'
+      minecraft:custom_name: '{bold:1b,color:"green",italic:0b,text:"Зелье Гринча"}'
+    schema_version: 1
+шар_посейдона:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:player_head
+    count: 1
+    components:
+      minecraft:profile: '{id:[I;1364903174,-1854322330,-1748318069,-1810937902],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+      minecraft:attribute_modifiers: '[{amount:4.0d,id:"aquagrief:poseidon_damage",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:15.0d,id:"aquagrief:poseidon_health",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:4.0d,id:"aquagrief:poseidon_armor",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+      minecraft:lore: '[{color:"red",italic:0b,text:"Проклятие утраты"},"",{color:"gray",italic:0b,text:"При экипировке в левой руке:"},{color:"blue",italic:0b,text:" +4 Урон атаки"},{color:"blue",italic:0b,text:" +15 Макс. здоровье"},{color:"blue",italic:0b,text:" +4 Броня"},"",{color:"gray",italic:0b,text:"В воде, при нажатии SHIFT:"},{color:"aqua",italic:0b,text:" +25% Макс. здоровья (01:00)"},{color:"aqua",italic:0b,text:" +40% Скорость (01:00)"},{color:"dark_gray",italic:0b,text:" Перезарядка 02:00"}]'
+      minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+      minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers"]}'
+      minecraft:custom_name: '{bold:1b,color:"aqua",italic:0b,text:"Шар Посейдона"}'
+      minecraft:custom_model_data: '{floats:[5012.0f]}'
+      minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"poseidon","cloudshards:poseidon_ball":""}}'
+    schema_version: 1
+осколок_посейдона:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:ghast_tear
+    count: 1
+    components:
+      minecraft:lore: '[{color:"gray",italic:0b,text:"Осколок разрушенного предмета"},"",{color:"aqua",italic:0b,text:"⚡ Соберите 4 осколка, чтобы"},{color:"aqua",italic:0b,text:"⚡ восстановить Шар Посейдона"},"",{color:"dark_gray",italic:0b,text:"Используйте верстак для крафта"}]'
+      minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,text:"Шар Посейдона "},{color:"gray",italic:0b,text:"(Осколок)"}],text:""}'
+      minecraft:custom_model_data: '{floats:[5008.0f]}'
+      minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:shard_meta":"poseidon"}}'
+    schema_version: 1
+farm_1:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:pink_shulker_box
+    count: 1
+    schema_version: 1
+farm_2:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:lime_shulker_box
+    count: 1
+    schema_version: 1
+farm_3:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:yellow_shulker_box
+    count: 1
+    schema_version: 1
+farm_4:
+  item:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4671
+    id: minecraft:light_blue_shulker_box
+    count: 1
+    schema_version: 1

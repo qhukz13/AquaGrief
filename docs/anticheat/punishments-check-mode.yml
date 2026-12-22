@@ -1,0 +1,413 @@
+# Режим проверки: античит всё проверяет, возвращает нарушителя назад и пишет предупреждения, но не банит и не выгоняет.
+# %check_name% - название проверки
+# %description% - description of the check
+# %vl% - нарушения
+# %verbose% - дополнительная информация
+# %player% - имя игрока
+# [alert] - специальная команда для оповещения
+# [webhook] - специальная команда для оповещения на discord webhook
+# [proxy] - специальная команда для оповещения других серверов, подключенных к вашему прокси (BungeeCord/Velocity)
+Punishments:
+  ProtocolBan:
+    remove-violations-after: 300
+    checks:
+      - "BadPacketsD"
+      - "BadPacketsS"
+      - "BadPacketsY"
+      - "SelfInteract"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "1:0 [webhook]"
+      - "1:0 [proxy]"
+      # - "1:0 ban %player% [GroundedGrim] Protocol violation (%check_name%)"
+  BehaviorAAlert:
+    remove-violations-after: 300
+    checks:
+      - "BehaviorA"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+  BlockFlyGhostAlert:
+    remove-violations-after: 300
+    checks:
+      - "BlockFlyGhost"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+  CrashBan:
+    remove-violations-after: 300
+    checks:
+      - "Crash"
+      - "!CrashB"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "1:0 [webhook]"
+      - "1:0 [proxy]"
+      # - "5:0 ban %player% [GroundedGrim] Crash exploit (%check_name%)"
+  CrashBAlert:
+    remove-violations-after: 300
+    checks:
+      - "CrashB"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+  ExploitBan:
+    remove-violations-after: 300
+    checks:
+      - "ExploitA"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+      # - "10:0 ban %player% [GroundedGrim] Exploit (%check_name%)"
+  PlaceBan:
+    remove-violations-after: 300
+    checks:
+      - "InvalidPlaceA"
+      - "InvalidPlaceB"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "1:0 [webhook]"
+      # - "1:0 ban %player% [GroundedGrim] Invalid placement (%check_name%)"
+  BadPacketsWKick:
+    remove-violations-after: 300
+    checks:
+      - "BadPacketsW"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "5:0 [webhook]"
+      # - "10:0 kick %player% [GroundedGrim] Protocol violation (%check_name%)"
+  BadPacketsFKick:
+    remove-violations-after: 300
+    checks:
+      - "BadPacketsF"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "10:0 [webhook]"
+      # - "100:0 kick %player% [GroundedGrim] Protocol violation (%check_name%)"
+  ProtocolKick:
+    remove-violations-after: 300
+    checks:
+      - "BadPacketsG"
+      - "BadPacketsI"
+      - "BadPacketsK"
+      - "BadPacketsL"
+      - "BadPacketsO"
+      - "BadPacketsH"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "10:0 [webhook]"
+      - "10:0 [proxy]"
+      # - "20:0 kick %player% [GroundedGrim] Protocol violation (%check_name%)"
+  Place:
+    remove-violations-after: 300
+    checks:
+      - "FarPlace"
+      - "AirLiquidPlace"
+      - "AirLiquidBreak"
+    commands:
+      - "1:1 [alert]"
+      - "5:10 [log]"
+      - "5:0 [webhook]"
+  Timer:
+    remove-violations-after: 300
+    checks:
+      - "Timer"
+      - "TimerLimit"
+      - "TickTimer"
+    commands:
+      - "20:20 [alert]"
+      - "20:20 [log]"
+      - "40:0 [webhook]"
+      - "40:0 [proxy]"
+  CombatKick:
+    remove-violations-after: 300
+    checks:
+      - "Reach"
+      - "Hitboxes"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "5:0 [webhook]"
+      - "5:0 [proxy]"
+      # - "60:0 kick %player% [GroundedGrim] Combat violation (%check_name%)"
+  WallHit:
+    remove-violations-after: 300
+    checks:
+      - "WallHit"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "5:0 [webhook]"
+      - "5:0 [proxy]"
+  NoRotKick:
+    remove-violations-after: 300
+    checks:
+      - "BehaviorD"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "1:0 [webhook]"
+      # - "7:0 kick %player% [GroundedGrim] Combat violation (%check_name%)"
+  TriggerKick:
+    remove-violations-after: 300
+    checks:
+      - "BehaviorE"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "1:0 [webhook]"
+      # - "7:0 kick %player% [GroundedGrim] Combat violation (%check_name%)"
+  TriggerbotKick:
+    remove-violations-after: 300
+    checks:
+      - "TriggerA"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "5:0 [webhook]"
+      # - "30:0 kick %player% [GroundedGrim] Combat violation (%check_name%)"
+  AutoTotemKick:
+    remove-violations-after: 300
+    checks:
+      - "AutoTotem"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+      # - "10:0 kick %player% [GroundedGrim] AutoTotem (%check_name%)"
+  AirStuck:
+    remove-violations-after: 300
+    checks:
+      - "AirStuck"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+  InventoryKick:
+    remove-violations-after: 300
+    checks:
+      - "Inventory"
+      - "!InventoryD"
+      - "!InventoryE"
+      - "AutoSwapC"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+      # - "7:0 kick %player% [GroundedGrim] Inventory violation (%check_name%)"
+  InventoryDKick:
+    remove-violations-after: 300
+    checks:
+      - "InventoryD"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "5:0 [webhook]"
+      # - "30:0 kick %player% [GroundedGrim] Inventory violation (%check_name%)"
+  InventoryE:
+    remove-violations-after: 300
+    checks:
+      - "InventoryE"
+    commands:
+      - "5:5 [alert]"
+      - "5:5 [log]"
+  Simulation:
+    remove-violations-after: 300
+    checks:
+      - "Simulation"
+      - "GroundSpoof"
+      - "NoFall"
+    commands:
+      - "100:40 [alert]"
+      - "1:1 [log]"
+      - "100:100 [webhook]"
+      - "100:100 [proxy]"
+  Knockback:
+    remove-violations-after: 300
+    checks:
+      - "Knockback"
+      - "Explosion"
+    commands:
+      - "5:5 [alert]"
+      - "1:1 [log]"
+      - "20:20 [webhook]"
+      - "20:20 [proxy]"
+  Post:
+    remove-violations-after: 300
+    checks:
+      - "Post"
+    commands:
+      - "20:20 [alert]"
+      - "1:1 [log]"
+      - "40:40 [webhook]"
+      - "40:40 [proxy]"
+  BadPackets:
+    remove-violations-after: 300
+    checks:
+      - "BadPackets"
+      - "!BadPacketsD"
+      - "!BadPacketsF"
+      - "!BadPacketsG"
+      - "!BadPacketsH"
+      - "!BadPacketsI"
+      - "!BadPacketsK"
+      - "!BadPacketsL"
+      - "!BadPacketsO"
+      - "!BadPacketsS"
+      - "!BadPacketsW"
+      - "!BadPacketsY"
+      - "PacketOrder"
+    commands:
+      - "20:20 [alert]"
+      - "1:1 [log]"
+      - "40:40 [webhook]"
+      - "40:40 [proxy]"
+  ElytraKick:
+    remove-violations-after: 300
+    checks:
+      - "ElytraA"
+      - "ElytraB"
+      - "ElytraC"
+      - "ElytraD"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+      # - "7:0 kick %player% [GroundedGrim] Elytra violation (%check_name%)"
+  ElytraJKick:
+    remove-violations-after: 300
+    checks:
+      - "ElytraJ"
+    commands:
+      - "5:3 [alert]"
+      - "1:1 [log]"
+      - "5:3 [webhook]"
+      - "5:3 [proxy]"
+  ElytraMKick:
+    remove-violations-after: 300
+    checks:
+      - "ElytraM"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+      # - "10:0 kick %player% [GroundedGrim] Elytra violation (%check_name%)"
+  ElytraOAlert:
+    remove-violations-after: 300
+    checks:
+      - "ElytraO"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+  ElytraPAlert:
+    remove-violations-after: 300
+    checks:
+      - "ElytraP"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+  FreezeAttackAlert:
+    remove-violations-after: 300
+    checks:
+      - "FreezeAttack"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "3:0 [webhook]"
+  Elytra:
+    remove-violations-after: 300
+    checks:
+      - "Elytra"
+      - "!ElytraA"
+      - "!ElytraB"
+      - "!ElytraC"
+      - "!ElytraD"
+      - "!ElytraJ"
+      - "!ElytraL"
+      - "!ElytraM"
+      - "!ElytraO"
+      - "!ElytraP"
+    commands:
+      - "10:5 [alert]"
+      - "10:5 [log]"
+      - "20:10 [webhook]"
+  SprintKick:
+    remove-violations-after: 300
+    checks:
+      - "SprintA"
+      - "SprintC"
+    commands:
+      - "1:1 [alert]"
+      - "1:1 [log]"
+      - "10:0 [webhook]"
+      # - "50:0 kick %player% [GroundedGrim] Sprint violation (%check_name%)"
+  Misc:
+    remove-violations-after: 300
+    checks:
+      - "Vehicle"
+      - "NoSlow"
+      - "Sprint"
+      - "!SprintA"
+      - "!SprintC"
+      - "MultiActions"
+      - "Place"
+      - "!InvalidPlaceA"
+      - "!InvalidPlaceB"
+      - "!FarPlace"
+      - "!AirLiquidPlace"
+      - "!AirLiquidBreak"
+      - "Baritone"
+      - "Break"
+      - "TransactionOrder"
+      - "Chat"
+      - "ExploitB"
+    commands:
+      - "10:5 [alert]"
+      - "1:1 [log]"
+      - "20:10 [webhook]"
+      - "20:10 [proxy]"
+  Combat:
+    remove-violations-after: 300
+    checks:
+      - "Interact"
+      - "Aim"
+    commands:
+      - "20:40 [alert]"
+      - "1:1 [log]"
+  AuraSnapBack:
+    remove-violations-after: 600
+    checks:
+      - "AuraSnapBack"
+    commands:
+      - "5:10 [alert]"
+      - "5:10 [log]"
+      - "10:0 [webhook]"
+  # As of 2.2.10, there are no AutoClicker checks and this is a placeholder. Grim will include AutoClicker checks in the future.
+  Autoclicker:
+    remove-violations-after: 300
+    checks:
+      - "Autoclicker"
+    commands:
+      - "20:40 [alert]"
+      - "1:1 [log]"
+  EntityPierce:
+    remove-violations-after: 300
+    checks:
+      - "EntityPierce"
+    commands:
+      - "10:5 [alert]"
+      - "10:5 [webhook]"
+      - "10:5 [proxy]"
+      - "10:5 [log]"

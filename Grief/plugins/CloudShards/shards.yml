@@ -934,3 +934,30 @@ shards:
     - ''
     - '&8Используйте верстак для крафта'
     meta: diablo
+  poseidon:
+    name: §b§lШар Посейдона
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4671
+      id: minecraft:player_head
+      count: 1
+      components:
+        minecraft:profile: '{id:[I;1364903174,-1854322330,-1748318069,-1810937902],name:"",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI0MDcwYzliNjY1OWVkMjViMmNhMTI2OTE1ZjRkODgyMGZhZmNlNDMyNGVkOWE4ZjRiOGE1MDYzNDUzMDdmIn19fQ=="}]}'
+        minecraft:attribute_modifiers: '[{amount:4.0d,id:"aquagrief:poseidon_damage",operation:"add_value",slot:"offhand",type:"minecraft:attack_damage"},{amount:15.0d,id:"aquagrief:poseidon_health",operation:"add_value",slot:"offhand",type:"minecraft:max_health"},{amount:4.0d,id:"aquagrief:poseidon_armor",operation:"add_value",slot:"offhand",type:"minecraft:armor"}]'
+        minecraft:lore: '[{color:"red",italic:0b,text:"Проклятие утраты"},"",{color:"gray",italic:0b,text:"При экипировке в левой руке:"},{color:"blue",italic:0b,text:" +4 Урон атаки"},{color:"blue",italic:0b,text:" +15 Макс. здоровье"},{color:"blue",italic:0b,text:" +4 Броня"},"",{color:"gray",italic:0b,text:"В воде, при нажатии SHIFT:"},{color:"aqua",italic:0b,text:" +25% Макс. здоровья (01:00)"},{color:"aqua",italic:0b,text:" +40% Скорость (01:00)"},{color:"dark_gray",italic:0b,text:" Перезарядка 02:00"}]'
+        minecraft:enchantments: '{"minecraft:vanishing_curse":1}'
+        minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers"]}'
+        minecraft:custom_name: '{bold:1b,color:"aqua",italic:0b,text:"Шар Посейдона"}'
+        minecraft:custom_model_data: '{floats:[5012.0f]}'
+        minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:ball_meta":"poseidon","cloudshards:poseidon_ball":""}}'
+      schema_version: 1
+    modelData: 5008
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите 4 осколка, чтобы'
+    - '&b⚡ восстановить Шар Посейдона'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: poseidon
