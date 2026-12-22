@@ -1,0 +1,298 @@
+{
+"version": "v2026.12.22-beta.1",
+"previous": "54d66fb1a0e0d9dd194dabfc7801205a5b4b963d",
+"core": [
+"Grief/plugins/CloudCases.jar",
+"Grief/plugins/CloudKits.jar",
+"Grief/plugins/CloudShards.jar",
+"Grief/plugins/LuckPerms.jar",
+"Lobby/plugins/DeluxeMenus.jar"
+],
+"changed": [
+{
+"p": "ANTICHEAT.bat",
+"sha": "aa96594ef7439cba6c6cc65771b13884c93409c895be0545924ab6c381f13b2e",
+"new": true
+},
+{
+"p": "COLLECT-LOGS.bat",
+"sha": "5c67020ea18f83c9f63166c3aab7400a46fb7bc444eaad45177eebb841efce18",
+"new": true
+},
+{
+"p": "COMMANDS.txt",
+"sha": "1f95475d3ad4a386d21ebe86c71f2ac96daea188af18abbbf56388b643cdc5ff",
+"new": true
+},
+{
+"p": "Grief/bukkit.yml",
+"sha": "a0fd79219a320030508d78d065d1fc7ad121c723775a85cd597a8ce2f67d17ca",
+"new": false
+},
+{
+"p": "Grief/plugins/AquaGriefRewards.jar",
+"sha": "b2266cb400a864a83e10ece42eb9e123a8c2f189e494177b38f328797b1c1f51",
+"new": true
+},
+{
+"p": "Grief/plugins/CloudApi/config.yml",
+"sha": "0bfb676bea255573440bcec6d9db5d39b560ae314e71c93cb98314aa52a763a3",
+"new": false
+},
+{
+"p": "Grief/plugins/CloudAuras/config.yml",
+"sha": "175527ce29b0c6e8dcbde04fb1d36adaa10515c04ca5db112ce8dd7575125343",
+"new": false
+},
+{
+"p": "Grief/plugins/CloudCases/admin.yml",
+"sha": "c8c8a34a554bf99f0b11aaf9f7ed966cc5c7fb4d17476e9b59cbd068836c10f9",
+"new": false
+},
+{
+"p": "Grief/plugins/CloudCases/config.yml",
+"sha": "1ec1e98e0888463dd77fa14b56d2cf661995f8ac22538088a24480091f393153",
+"new": false
+},
+{
+"p": "Grief/plugins/CloudChat/config.yml",
+"sha": "9fbb3b5eef374733ebde4d8700fa14646160c6b94515954adf1958f44b60dbc1",
+"new": false
+},
+{
+"p": "Grief/plugins/CloudKits/kits/aqua.yml",
+"sha": "102685b718ba611d782a31229d6236f86c007488f2ab55e45011c17137523977",
+"new": true
+},
+{
+"p": "Grief/plugins/CloudQuests/quests/farm/rewards.yml",
+"sha": "33ce7cd52d715738240ea00b40eebd122ef21fea8867c4aff09b6fa8e328383a",
+"new": false
+},
+{
+"p": "Grief/plugins/CloudShards/shards.yml",
+"sha": "f1ec94778bb6e68f991bad453f75a4552c500963b8701a3c36ec8db79a2028b4",
+"new": false
+},
+{
+"p": "Grief/plugins/CloudUtils/commands.yml",
+"sha": "1b1f9379a8a7c47b80334e656f1bbe8b1306a8f9989058653b670812e33562e6",
+"new": false
+},
+{
+"p": "Grief/plugins/DecentHolograms/holograms/donate1.yml",
+"sha": "31e9b0cec176da990b658ac6a418a9110f6b4693ea34bd2393a34c2b7d97fa48",
+"new": false
+},
+{
+"p": "Grief/plugins/DecentHolograms/holograms/donate2.yml",
+"sha": "2e3a2b4b5ef5a8b384a570d0fab048d5756320ce96e57e02a96227aefabe3cca",
+"new": false
+},
+{
+"p": "Grief/plugins/DeluxeMenus/config.yml",
+"sha": "d437ad398828af20ceb8715291ba324072f919da52eb629eda7b162bd60b165e",
+"new": false
+},
+{
+"p": "Grief/plugins/DeluxeMenus/gui_menus/menus/cases.yml",
+"sha": "82361e47b98822d942c0b462db0aad1579c87a2956700b8c218b71d0b3f58189",
+"new": false
+},
+{
+"p": "Grief/plugins/DeluxeMenus/gui_menus/menus/donate.yml",
+"sha": "e059f3b24c87cb2b87b19140c1603ef788b7468c4d0970bbf09df9db44c9be96",
+"new": false
+},
+{
+"p": "Grief/plugins/DeluxeMenus/gui_menus/menus/donate2.yml",
+"sha": "3acc04150a4e36f2b82e92806dfedf4c5995ac7e733a83ae52a46860fcfcd995",
+"new": true
+},
+{
+"p": "Grief/plugins/DeluxeMenus/gui_menus/menus/donate3.yml",
+"sha": "cc14867685916ec457cac92157d157e934d2e636d4f4c609007ccc5583a451c6",
+"new": true
+},
+{
+"p": "Grief/plugins/DeluxeMenus/gui_menus/menus/guide.yml",
+"sha": "c9da4092b4c5132e1d80d3c7bb289bfa1915e9ce74ec41604400cdfaa9f4d905",
+"new": false
+},
+{
+"p": "Grief/plugins/DeluxeMenus/gui_menus/menus/kits.yml",
+"sha": "58cd120b7a1fe09bcbe398a706e6b2c6ab5f1ef4391aa537b2accccccba66044",
+"new": false
+},
+{
+"p": "Grief/plugins/DeluxeMenus/gui_menus/shop/season.yml",
+"sha": "36cfb38b241aaa89454040dd3e78acb732223adbd9f978fb988ee2d19b8fd339",
+"new": false
+},
+{
+"p": "Grief/plugins/GroundedGrim/punishments.yml",
+"sha": "9160c962bb511ef73f71857bb9e92c5cdac58aa96274304defd2317184f5fd80",
+"new": false
+},
+{
+"p": "Grief/plugins/ItemEdit/database/server-database.yml",
+"sha": "854185a7d1a3d1c7fc8717d6cdcbe44c646dd2d22ab56882feddc5c856b9e1d7",
+"new": false
+},
+{
+"p": "Grief/plugins/LuckPerms/config.yml",
+"sha": "57a8c7d179783c2058e802012967af1872df909911145b98ad6003104213ea04",
+"new": false
+},
+{
+"p": "Grief/plugins/TAB/config.yml",
+"sha": "2ef5e9eeb84387c76c78863a865b85f5f06d27ff2fecc5062f420c6195ad457e",
+"new": false
+},
+{
+"p": "Grief/plugins/WorldGuard/config.yml",
+"sha": "dff159d0226fd2a66d9f7fae821ecf89fd85c156a2f890c896e1fca06eb45d2f",
+"new": false
+},
+{
+"p": "Lobby/bukkit.yml",
+"sha": "83c4335194345322501d1d6bd6e19ef998fcc6bf8225533d5510af28bbcb64f3",
+"new": false
+},
+{
+"p": "Lobby/plugins/AquaGriefLobby.jar",
+"sha": "c6d929b19533305453ff39e3a5e303c6458c11938faae9086d5234f3dce3a168",
+"new": true
+},
+{
+"p": "Lobby/plugins/DeluxeMenus/gui_menus/grief.yml",
+"sha": "cd62de04caaeb074d08f7063fc6ed4c5d2aeac49dd0f433791b54620889fceca",
+"new": false
+},
+{
+"p": "README.txt",
+"sha": "f292730befb5bd3934c05a367430bcf993eb141ea7a36feea88be56833ebb9f8",
+"new": false
+},
+{
+"p": "ROLLBACK.bat",
+"sha": "92a716ce786974460d7aa694dfc35c1149affed1fc0278bdc81d61757d0bc41e",
+"new": true
+},
+{
+"p": "TESTING_RU.txt",
+"sha": "0aa98457e740c6051aff1b75019c2246b842707cad95d32e55bcf7aa968a53ca",
+"new": true
+},
+{
+"p": "Velocity/plugins/forcepack/config.toml",
+"sha": "df191a3b2ceea3c31c1bb6252478ca1d1bb7006dd1d2bbf5b8c8f426b76e7f0e",
+"new": false
+},
+{
+"p": "Velocity/resourcepack-base/AquaGrief-Base.zip",
+"sha": "4d55f1d35e1353804aa90be3a8d16397d78e0b5a3e6809fa61d599b47c6f07d3",
+"new": false
+},
+{
+"p": "docs/ARCHITECTURE.md",
+"sha": "66fdfe633fe3dfac051c67b56173f2644901896170e4f11da8366b30f30712b2",
+"new": false
+},
+{
+"p": "docs/CHANGELOG.md",
+"sha": "f2326a9ce5c37d04e7b73f24e8dd09af0229e55f5d82c9404639eab90798a197",
+"new": true
+},
+{
+"p": "docs/COMMANDS_RU.md",
+"sha": "deddb238de806503576c24bbd9b73001c6ae11ac7ea83361545a58e8f36e1599",
+"new": true
+},
+{
+"p": "docs/CRATES_CATALOG.md",
+"sha": "fca3ba2e7c61addc5b805d9f4b1053febe1be90294960f7e5d9fc55e6daf37b6",
+"new": true
+},
+{
+"p": "docs/DONATION_CATALOG.md",
+"sha": "8ce3ff0715654a55f3aaa2874d74a5c18e71c40ec752085cff2f2e64a9220b85",
+"new": true
+},
+{
+"p": "docs/TROUBLESHOOTING.md",
+"sha": "a798cfb7f8a6e27eab1632e2d71ef05ae70b54935b8c97ad8ffbbd87ab350ed6",
+"new": false
+},
+{
+"p": "docs/VALIDATION_REPORT.md",
+"sha": "d87adc3949b8afda89b364c69c950a23bd8863a5fbf525880913bd450a5d1b84",
+"new": false
+},
+{
+"p": "docs/WINDOWS_TEST_CHECKLIST.md",
+"sha": "eda66d4d99b4373d1955a9e828b36b35cdf8d0d51ebd5bcb7294954890f2e3bd",
+"new": true
+},
+{
+"p": "docs/anticheat/normal.yml",
+"sha": "8cfa54a42cb041f69b5bcc5120db930834bed09879300e9fca7f2bb759a51543",
+"new": true
+},
+{
+"p": "docs/anticheat/test.yml",
+"sha": "9160c962bb511ef73f71857bb9e92c5cdac58aa96274304defd2317184f5fd80",
+"new": true
+},
+{
+"p": "docs/donation-catalog.json",
+"sha": "0b8b191ba05aefad8d05ce1ec70287437d4439f13a6781dfbf582b776a0cf375",
+"new": true
+},
+{
+"p": "scripts/anticheat.ps1",
+"sha": "9dcd2af6381a367c1f98956ff4a2eb7b8db1c3795dc06935d64df6ecf5c20d37",
+"new": true
+},
+{
+"p": "scripts/collect-logs.ps1",
+"sha": "1ea413dbd663239b70f825eb1173e0ebd37045ab7e9f77a989611a0578fe9689",
+"new": true
+},
+{
+"p": "scripts/console.ps1",
+"sha": "65f2900635de479f3af73842210d0f8e03cd93de5b8761f9799d8eaf95d06d37",
+"new": false
+},
+{
+"p": "scripts/files.sha256",
+"sha": "0242b62ea591f1b2f6594377710c2a9025880d9990cb596dbdb93db72b4a546a",
+"new": false
+},
+{
+"p": "scripts/lib.ps1",
+"sha": "e6686a2fbec7cef9ae2c3f9f8feb7c08c0a014128d63b762d1dd1c31cfed9015",
+"new": false
+},
+{
+"p": "scripts/rollback.ps1",
+"sha": "0bb663766561f58c03b3e53637bcdc9135d1bb8216c628d545841ad2216c5ac5",
+"new": true
+},
+{
+"p": "scripts/start.ps1",
+"sha": "8fca5c6baa209ec99e61d9e0a82ca87a25b57cdc17776918d57c28965618e5aa",
+"new": false
+},
+{
+"p": "scripts/supervisor.ps1",
+"sha": "dcaa51ce968f883eb73ad37629c646f1c4ff01638e0d7acd9174f109ddebcb6f",
+"new": false
+},
+{
+"p": "scripts/update.ps1",
+"sha": "88bb0f4faf941e7b4502dc4aa4613adc2f1f62fca5d471452cbed8b5c30a3c76",
+"new": false
+}
+]
+}

@@ -16,6 +16,7 @@ status  /  log grief  /  stop             состояние, лог, выклю
 Донаты:  hero titan avenger overlord magister imperator dragon
          bull tiger dracula bunny hydra rabbit god
          dhelper vampire cobra pegas diablo aqua
+         dmoder dstmoder dadmin (на проверке, не продавать)
 Кейсы:   kits donateitems really donate superdonate
          freedonate money prefix jamshut
 

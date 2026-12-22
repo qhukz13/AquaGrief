@@ -24,7 +24,7 @@ scoreboard-teams:
   invisible-nametags: false
   # https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist
   sorting-types:
-    - GROUPS:admin,curator,mladmin,glmoder,offglmoder,stmoder,offstmoder,moderplus,offmoderplus,moder,offmoder,mlmoder,offmlmoder,helper,offhelper,dhelper,youtube,media,aqua,rabbit,diablo,pegas,god,cobra,dracula,vampire,hydra,bunny,tiger,bull,dragon,imperator,magister,overlord,avenger,titan,hero,default
+    - GROUPS:admin,curator,mladmin,glmoder,offglmoder,stmoder,offstmoder,moderplus,offmoderplus,moder,offmoder,mlmoder,offmlmoder,helper,offhelper,dadmin,dstmoder,dmoder,dhelper,youtube,media,aqua,rabbit,diablo,pegas,god,cobra,dracula,vampire,hydra,bunny,tiger,bull,dragon,imperator,magister,overlord,avenger,titan,hero,default
     - "PLACEHOLDER_A_TO_Z:%player%"
   case-sensitive-sorting: true
   can-see-friendly-invisibles: false

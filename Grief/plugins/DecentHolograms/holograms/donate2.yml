@@ -25,7 +25,7 @@ pages:
     height: 0.3
   - content: '%cloudapi_dragon% &f&l1 799р'
     height: 0.3
-  - content: '%cloudapi_bull% &7цена у администрации'
+  - content: '%cloudapi_bull% &7только из кейсов'
     height: 0.3
   - content: '%cloudapi_tiger% &f&l120р'
     height: 0.3
@@ -84,6 +84,8 @@ pages:
   - content: '&4&lАдмин + OP &f&l18 000р'
     height: 0.3
   - content: ' '
+    height: 0.3
+  - content: '&7[&b1 кейс с супердонатом&7] - &f&l200р'
     height: 0.3
   - content: '&7[&63 кейса с донатом&7] - &f&l89р'
     height: 0.3

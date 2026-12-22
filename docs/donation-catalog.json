@@ -1,8 +1,8 @@
 {
- "version": 1,
+ "version": 2,
  "currency": "RUB",
  "bonusCurrency": "аквики",
- "note": "id не меняются. Для переименования меняйте displayName и тексты из relatedConfigs. Каталог только описывает товары: автоматической продажи и публичного API нет.",
+ "note": "id не меняются. Для переименования меняйте displayName и тексты из relatedConfigs. Каталог только описывает товары: автоматической продажи и публичного API нет, поэтому purchasable у всех false. status: ready = можно продавать вручную; testing = работает, продавать после проверки; not_for_sale = цены нет, только из кейсов; manual_only = выдаёт только владелец.",
  "relatedConfigs": [
   "LuckPerms (группы)",
   "CloudKits/kits/<id>.yml",
@@ -59,7 +59,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "titan",
@@ -106,7 +107,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "avenger",
@@ -154,7 +156,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "overlord",
@@ -201,7 +204,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "magister",
@@ -251,7 +255,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "imperator",
@@ -302,7 +307,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "dragon",
@@ -352,7 +358,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "bull",
@@ -391,12 +398,13 @@
     ],
     "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
    },
-   "status": "needs_price",
+   "status": "not_for_sale",
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage",
     "price_missing"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "tiger",
@@ -440,7 +448,8 @@
     "minecraft_monetisation_check",
     "gameplay_advantage",
     "free_for_every_player"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "dracula",
@@ -484,7 +493,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "bunny",
@@ -528,7 +538,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "hydra",
@@ -572,7 +583,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "rabbit",
@@ -616,7 +628,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "god",
@@ -660,7 +673,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "dhelper",
@@ -717,7 +731,8 @@
     "minecraft_monetisation_check",
     "gameplay_advantage",
     "staff_moderation_rights"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "vampire",
@@ -760,7 +775,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "cobra",
@@ -804,7 +820,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "pegas",
@@ -848,7 +865,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "diablo",
@@ -892,7 +910,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "aqua",
@@ -934,7 +953,8 @@
    "flags": [
     "minecraft_monetisation_check",
     "gameplay_advantage"
-   ]
+   ],
+   "purchasable": false
   },
   {
    "id": "dmoder",
@@ -943,19 +963,45 @@
    "priceRub": 1850,
    "bonusAquiki": 23000,
    "duration": "permanent",
-   "description": "Права владелец ещё не назвал.",
-   "characteristics": null,
-   "delivery": {
-    "mode": "blocked",
-    "commands": [],
-    "revoke": [],
-    "idempotent": "да"
+   "description": "/mute, /unmute, /kick; /reports: жалобы игроков.",
+   "characteristics": {
+    "inherits": [
+     "dragon"
+    ],
+    "ownPermissions": [
+     "cloudauras.newbie.bypass",
+     "cloudchat.newbie.bypass",
+     "cloudreports.staff",
+     "cloudutils.commandwhitelist.group.dmoder",
+     "essentials.ban.notify",
+     "essentials.kick",
+     "essentials.kick.notify",
+     "essentials.mute",
+     "essentials.mute.notify",
+     "group.dragon",
+     "prefix.97.ꕣ",
+     "weight.97"
+    ],
+    "cannotPunish": "равных, старших, команду сервера и OP"
    },
-   "status": "needs_rights",
+   "purchasable": false,
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add dmoder",
+     "rubles give {player} 23000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove dmoder"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "testing",
    "flags": [
     "minecraft_monetisation_check",
     "no_automatic_delivery",
-    "rights_undefined"
+    "staff_moderation_rights",
+    "rights_chosen_by_developer"
    ]
   },
   {
@@ -965,19 +1011,41 @@
    "priceRub": 2100,
    "bonusAquiki": 26000,
    "duration": "permanent",
-   "description": "Права владелец ещё не назвал.",
-   "characteristics": null,
-   "delivery": {
-    "mode": "blocked",
-    "commands": [],
-    "revoke": [],
-    "idempotent": "да"
+   "description": "Всё, что у донатного модера; /tempban и /unban своих банов; /tp к игроку, /vanish.",
+   "characteristics": {
+    "inherits": [
+     "dmoder"
+    ],
+    "ownPermissions": [
+     "cloudutils.commandwhitelist.group.dstmoder",
+     "essentials.tempban",
+     "essentials.tp",
+     "essentials.unban",
+     "essentials.vanish",
+     "group.dmoder",
+     "prefix.98.ꕤ",
+     "weight.98"
+    ],
+    "cannotPunish": "равных, старших, команду сервера и OP"
    },
-   "status": "needs_rights",
+   "purchasable": false,
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add dstmoder",
+     "rubles give {player} 26000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove dstmoder"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "testing",
    "flags": [
     "minecraft_monetisation_check",
     "no_automatic_delivery",
-    "rights_undefined"
+    "staff_moderation_rights",
+    "rights_chosen_by_developer"
    ]
   },
   {
@@ -987,19 +1055,43 @@
    "priceRub": 3300,
    "bonusAquiki": 30000,
    "duration": "permanent",
-   "description": "Права владелец ещё не назвал.",
-   "characteristics": null,
-   "delivery": {
-    "mode": "blocked",
-    "commands": [],
-    "revoke": [],
-    "idempotent": "да"
+   "description": "Всё, что у старшего модера; /ban, /tphere; /gamemode survival и spectator; /salert: объявление.",
+   "characteristics": {
+    "inherits": [
+     "dstmoder"
+    ],
+    "ownPermissions": [
+     "cloudchat.salert",
+     "cloudutils.commandwhitelist.group.dadmin",
+     "essentials.ban",
+     "essentials.gamemode",
+     "essentials.gamemode.spectator",
+     "essentials.gamemode.survival",
+     "essentials.tphere",
+     "group.dstmoder",
+     "prefix.99.ꕥ",
+     "weight.99"
+    ],
+    "cannotPunish": "равных, старших, команду сервера и OP"
    },
-   "status": "needs_rights",
+   "purchasable": false,
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "lp user {player} parent add dadmin",
+     "rubles give {player} 30000"
+    ],
+    "revoke": [
+     "lp user {player} parent remove dadmin"
+    ],
+    "idempotent": "Ранг: да. Аквики: нет, выдавать один раз на покупку."
+   },
+   "status": "testing",
    "flags": [
     "minecraft_monetisation_check",
     "no_automatic_delivery",
-    "rights_undefined"
+    "staff_moderation_rights",
+    "rights_chosen_by_developer"
    ]
   },
   {
@@ -1011,6 +1103,7 @@
    "duration": "permanent",
    "description": "Полный контроль над сервером. Выдаёт только владелец.",
    "characteristics": null,
+   "purchasable": false,
    "delivery": {
     "mode": "owner_only",
     "commands": [
@@ -1026,6 +1119,35 @@
     "minecraft_monetisation_check",
     "no_automatic_delivery",
     "full_server_control"
+   ]
+  },
+  {
+   "id": "superdonate_key",
+   "displayName": "Ключ от кейса с супердонатом",
+   "type": "crate_key",
+   "priceRub": 200,
+   "bonusAquiki": null,
+   "duration": "one_use",
+   "description": "Открывает кейс один раз.",
+   "characteristics": {
+    "crate": "superdonate",
+    "quantity": 1
+   },
+   "purchasable": false,
+   "delivery": {
+    "mode": "manual_trusted_console",
+    "commands": [
+     "cloudcases give {player} superdonate 1"
+    ],
+    "revoke": [
+     "cloudcases take {player} superdonate 1"
+    ],
+    "idempotent": "нет, выдавать один раз на покупку"
+   },
+   "status": "ready",
+   "flags": [
+    "minecraft_monetisation_check",
+    "random_reward"
    ]
   }
  ]

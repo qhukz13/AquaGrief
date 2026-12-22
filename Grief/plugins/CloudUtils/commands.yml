@@ -193,6 +193,23 @@ groups:
     - tempmute
     - mute
     - unmute
+  dmoder:
+    - mute
+    - unmute
+    - kick
+    - reports
+  dstmoder:
+    - tempban
+    - unban
+    - v
+    - vanish
+  dadmin:
+    - ban
+    - tphere
+    - s
+    - gm
+    - gamemode
+    - salert
   staff:
     - salert
     - tempmute

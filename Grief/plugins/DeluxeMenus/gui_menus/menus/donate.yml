@@ -217,7 +217,7 @@ items:
     material: structure_void
     slots: 
       - 23-26
-    display_name: '&f%cloudapi_menu_bull% &f%player_name% &8| &7Цену уточняйте у администрации'
+    display_name: '&f%cloudapi_menu_bull% &f%player_name% &8| &7Сейчас не продаётся'
     lore:
       - '&7&l┇ &fУникальный кит - &5&l/kit bull'
       - '&7&l┇ &fВсе возможности &d&lDRAGON'
@@ -229,9 +229,9 @@ items:
       - '&7&l┇&7▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪▪'
       - '&7&l┇ &fПрефикс &7[&5&lBULL&7] &fв чате и табе'
       - ''
-      - '&5➥ &fВыдаёт администрация сервера'
+      - '&5➥ &fМожно выиграть в кейсах с донатом'
     click_commands:
-      - '[message] &fЭту услугу выдаёт администрация сервера'
+      - '[message] &fЭтот донат сейчас не продаётся. Его можно выиграть в кейсах с донатом'
 
   tiger:
     material: structure_void

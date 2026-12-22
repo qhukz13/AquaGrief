@@ -31,7 +31,16 @@
    - Долгий ответ или `timed out`: Grief перегружен. Добавьте память в `server-settings.conf`.
 3. Меню показывает «онлайн», но вход не удаётся: `log velocity`. Ошибка со словом `forwarding` лечится так: `STOP.bat`, `SETUP.bat`, `START.bat`.
 
+## Обновление
+
+- «Обновление или откат прервались на середине»: запустите `UPDATE.bat` ещё раз или `ROLLBACK.bat`.
+- `UPDATE.bat` не работает: скачайте пакет `AquaGrief-Update-…zip` со страницы https://github.com/qhukz13/AquaGrief/releases и запустите из него `UPDATE-SERVER.bat`.
+- После обновления стало хуже: `STOP.bat`, `ROLLBACK.bat`, `START.bat`. Журнал: `logs\update.log`.
+- Не перенеслись ключи Домера: `COMMANDS_RU.md`, раздел «Старые ключи Домера».
+
 ## Логи
+
+`COLLECT-LOGS.bat` соберёт всё нужное в один ZIP для разработчика.
 
 - `logs\launcher.log`: что делал launcher
 - `logs\lobby-console.log`, `grief-console.log`, `velocity-console.log`: вывод серверов

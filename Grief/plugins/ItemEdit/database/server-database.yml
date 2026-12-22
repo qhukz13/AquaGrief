@@ -1940,31 +1940,3 @@ hard_4:
       minecraft:custom_model_data: '{floats:[5008.0f]}'
       minecraft:custom_data: '{PublicBukkitValues:{"cloudshards:shard_meta":"poseidon"}}'
     schema_version: 1
-farm_1:
-  item:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:pink_shulker_box
-    count: 1
-    schema_version: 1
-farm_2:
-  item:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:lime_shulker_box
-    count: 1
-    schema_version: 1
-farm_3:
-  item:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:yellow_shulker_box
-    count: 1
-    schema_version: 1
-farm_4:
-  item:
-    ==: org.bukkit.inventory.ItemStack
-    DataVersion: 4671
-    id: minecraft:light_blue_shulker_box
-    count: 1
-    schema_version: 1

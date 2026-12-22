@@ -514,3 +514,12 @@ prefix:
     aqua:
       enable: 'ꕡ'
       disable: '&#7FFFF4&lA&#4FE9EA&lQ&#24D4E0&lU&#08B4CC&lA'
+    dmoder:
+      enable: 'ꕣ'
+      disable: '&#2E78D6&lD.MODER'
+    dstmoder:
+      enable: 'ꕤ'
+      disable: '&#5654DC&lD.STMOD'
+    dadmin:
+      enable: 'ꕥ'
+      disable: '&#CE3442&lD.ADMIN'

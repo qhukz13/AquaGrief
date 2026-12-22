@@ -85,6 +85,9 @@ salert:
   format: '&8[&c&lОбъявление&8] &r%rel_cloudapi_prefix% &7%player_name% &8» &r%message%'
 
 donate-suffix:
+  dmoder: '&#2E78D6&l'
+  dstmoder: '&#5654DC&l'
+  dadmin: '&#CE3442&l'
   helper: '&#f2e326&l'
   mlmoder: '&#00a8a8&l'
   moder: '&#4872e0&l'

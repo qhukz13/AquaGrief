@@ -37,7 +37,8 @@
   Все команды                 docs\COMMANDS_RU.md, коротко: COMMANDS.txt
   Донаты и цены               docs\DONATION_CATALOG.md
   Кейсы, шансы, 28 наград     docs\CRATES_CATALOG.md
-  Полная проверка сервера     docs\WINDOWS_TEST_CHECKLIST.md
+  Как проверить новую версию  TESTING_RU.txt, подробно: docs\WINDOWS_TEST_CHECKLIST.md
+  Что изменилось              docs\CHANGELOG.md
 
 ЧТО ПРОВЕРИТЬ В ПЕРВЫЙ РАЗ
   [ ] SETUP.bat закончился словами "Всё готово"
@@ -67,7 +68,14 @@
   Закрыть вход другим: PUBLIC_ACCESS=no в server-settings.conf
 
 ОБНОВИТЬ СБОРКУ
-  STOP.bat, затем UPDATE.bat. Git скачается сам, если его нет. Миры, игроки и ключи сохранятся.
+  UPDATE.bat. Git скачается сам, если его нет. Миры, игроки и ключи сохранятся.
+  Вернуть прежнюю версию: STOP.bat, ROLLBACK.bat, START.bat.
+
+НУЖНА ПОМОЩЬ РАЗРАБОТЧИКА
+  COLLECT-LOGS.bat соберёт логи в один ZIP. Пароли, токены, IP и переписка в нём скрыты.
+
+АНТИЧИТ
+  Сейчас включён режим проверки: без банов. Перед открытием сервера: ANTICHEAT.bat, пункт 2.
 
 ЛИЦЕНЗИИ
   Плагины Cloud* закрытые, лицензии к ним в архивах не было: не выкладывайте сборку публично.
